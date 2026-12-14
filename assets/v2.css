@@ -307,3 +307,7 @@ footer .copy a { display: inline; color: #a3958d; }
   .end { padding-bottom: 150px; }
   footer { padding-bottom: 110px; }
 }
+.hero .jump { margin: 14px 0 0; font-weight: 700; }
+.hero .jump a { color: var(--brown); text-decoration: none; border-bottom: 2px solid var(--gold); padding-bottom: 2px; }
+.hero .jump a:hover { color: var(--red); }
+@media (max-width: 960px) { .hero .jump { text-align: center; } }
