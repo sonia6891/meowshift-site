@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Meowshift: Vagtplan｜Vagter, overtid, lønningsdag</title>
-  <meta name="description" content="Arbejdet er hårdt nok, så lad Miav klare vagtplanen! Meowshift er lavet til dig, der arbejder i vagter: sygeplejersker, plejepersonale, ansatte i fabrik, butik, sikkerhed, hotel og restaurant samt deltidsansatte. Læg dine vagter ind, og se hvilke dage du arbejder, hvornår du har fyraften, og cirka hvad du tjener denne måned.">
+  <meta name="description" content="Vagtplan-app til dig, der arbejder i vagter: læg vagter ind, få vagtalarm, se overarbejde og cirka løn, og tjek lønsedlen med et foto. iPhone og Android.">
   <meta name="theme-color" content="#8b4e2d">
   <link rel="canonical" href="https://meowshift.pocketjoystudio.com/da/">
   <link rel="alternate" hreflang="zh-Hant" href="https://meowshift.pocketjoystudio.com/">
@@ -30,7 +30,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Meowshift: Vagtplan">
   <meta property="og:title" content="Meowshift: Vagtplan｜Vagter, overtid, lønningsdag">
-  <meta property="og:description" content="Arbejdet er hårdt nok, så lad Miav klare vagtplanen! Meowshift er lavet til dig, der arbejder i vagter: sygeplejersker, plejepersonale, ansatte i fabrik, butik, sikkerhed, hotel og restaurant samt deltidsansatte. Læg dine vagter ind, og se hvilke dage du arbejder, hvornår du har fyraften, og cirka hvad du tjener denne måned.">
+  <meta property="og:description" content="Vagtplan-app til dig, der arbejder i vagter: læg vagter ind, få vagtalarm, se overarbejde og cirka løn, og tjek lønsedlen med et foto. iPhone og Android.">
   <meta property="og:image" content="https://meowshift.pocketjoystudio.com/assets/img/og-da.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -39,6 +39,106 @@
   <link rel="icon" href="../assets/img/favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
   <link rel="stylesheet" href="../assets/v2.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Meowshift: Vagtplan",
+  "alternateName": "Meowshift",
+  "description": "Vagtplan-app til dig, der arbejder i vagter: læg vagter ind, få vagtalarm, se overarbejde og cirka løn, og tjek lønsedlen med et foto. iPhone og Android.",
+  "url": "https://meowshift.pocketjoystudio.com/da/",
+  "inLanguage": "da",
+  "operatingSystem": "iOS, Android",
+  "applicationCategory": "BusinessApplication",
+  "image": "https://meowshift.pocketjoystudio.com/assets/img/icon-192.png",
+  "screenshot": "https://meowshift.pocketjoystudio.com/assets/shots/en/04-schedule.webp",
+  "downloadUrl": [
+    "https://apps.apple.com/app/id6817588985",
+    "https://play.google.com/store/apps/details?id=com.lumilab.meowwork&hl=da"
+  ],
+  "sameAs": [
+    "https://apps.apple.com/app/id6817588985",
+    "https://play.google.com/store/apps/details?id=com.lumilab.meowwork&hl=da"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "Pocket Joy Studio",
+    "url": "https://pocketjoystudio.com/"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Hvad er Meowshift?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Meowshift er en vagtplan-app til iPhone og Android for dig, der arbejder i vagter. Vagtplan, alarm, overarbejde og løn er samlet ét sted, så du kan se hvilke dage du arbejder, hvornår du har fyraften, og cirka hvad du tjener denne måned."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Koster prøveperioden noget?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nej. Efter download er alle PRO-funktioner åbne i 7 dage, uden betaling og uden automatisk træk."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hvad sker der efter de 7 dage?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Bagefter skal du have et PRO-abonnement for at bruge appen videre; der findes ingen version, der er gratis for altid. Dine data gemmes, og alt er der igen, så snart du abonnerer."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Regner appen efter min arbejdsplads’ regler?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ja. Når du sætter appen op, skriver du, hvad der gælder på din arbejdsplads: feriedage, sygedage, lønningsdag, timer om dagen og hvordan overarbejde betales. Appen regner med det, og du kan ændre det hele senere."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hovedjob og bijob: kan jeg holde vagtplan og løn adskilt?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ja. Hvert job har sine egne vagter, sin egen lønningsdag og sine egne lønindstillinger. Overarbejde og fravær registreres hver for sig, lønnen beregnes hver for sig og lægges derefter sammen. Hvis to job overlapper, får du besked på forhånd."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hvordan fungerer tjekket af lønsedlen?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tag et billede af din lønseddel, eller vælg et billede eller en fil. AI aflæser grundløn, overarbejde og fradrag og sammenligner dem linje for linje med det, appen har beregnet ud fra din vagtplan. Du ser, hvor meget der mangler, og hvilken linje der ikke passer."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hvad er forskellen fra et almindeligt vækkeur?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Vagtalarmen følger din vagtplan: den sætter vækketiden efter næste dags vagt, er stille på fridage og kan ringe tidligere på dage med overarbejde. Du skal ikke ændre noget, før du går i seng."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hvordan opsiger jeg abonnementet?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Abonnementet kører via App Store eller Google Play. Du kan opsige det når som helst i abonnementsindstillingerne på din telefon."
+      }
+    }
+  ]
+}
+  </script>
 </head>
 <body>
   <header class="top" id="top">
@@ -77,7 +177,7 @@
       </div>
       <div class="stage" aria-hidden="true">
         <div class="disc"></div>
-        <div class="phone"><img src="../assets/shots/en/01-wall.webp" alt="" width="540" height="1173"></div>
+        <div class="phone"><img src="../assets/shots/en/01-wall.webp" alt="Meowshift" width="540" height="1173"></div>
         <img class="cat" src="../assets/img/cat-tie.webp" alt="" width="420" height="505">
         <div class="sticker s1"><b>⏰</b>Alarm efter vagtplanen</div>
         <div class="sticker s2"><b>💰</b>Overarbejde regnet med</div>
@@ -198,9 +298,9 @@
         <h2>Andre praktiske småting</h2>
       </div>
       <div class="minis">
-        <a class="mini reveal" href="features.html#attendance"><div class="pic"><img src="../assets/shots/en/07-swaps.webp" alt="" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>Vagtbyttebog</h4><p>Hvilken dag du byttede, og hvem der skylder hvem en vagt.</p></div></a>
-        <a class="mini reveal" href="features.html#attendance"><div class="pic"><img src="../assets/shots/en/06-realwage.webp" alt="" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>Tjek før vagtbytte</h4><p>Før du tager en vagt for en anden, kan du se, hvor meget mere du tjener.</p></div></a>
-        <a class="mini reveal" href="features.html#more"><div class="pic"><img src="../assets/shots/en/08-moodbadge.webp" alt="" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>Humørkort og præstationer</h4><p>På dage med overarbejde dukker et kort op, som du kan dele med dine venner.</p></div></a>
+        <a class="mini reveal" href="features.html#attendance"><div class="pic"><img src="../assets/shots/en/07-swaps.webp" alt="Vagtbyttebog" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>Vagtbyttebog</h4><p>Hvilken dag du byttede, og hvem der skylder hvem en vagt.</p></div></a>
+        <a class="mini reveal" href="features.html#attendance"><div class="pic"><img src="../assets/shots/en/06-realwage.webp" alt="Tjek før vagtbytte" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>Tjek før vagtbytte</h4><p>Før du tager en vagt for en anden, kan du se, hvor meget mere du tjener.</p></div></a>
+        <a class="mini reveal" href="features.html#more"><div class="pic"><img src="../assets/shots/en/08-moodbadge.webp" alt="Humørkort og præstationer" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>Humørkort og præstationer</h4><p>På dage med overarbejde dukker et kort op, som du kan dele med dine venner.</p></div></a>
       </div>
     </div>
   </section>
@@ -278,6 +378,7 @@
         <h2>Ofte stillede spørgsmål</h2>
       </div>
       <div class="faq reveal">
+        <details><summary>Hvad er Meowshift?</summary><p>Meowshift er en vagtplan-app til iPhone og Android for dig, der arbejder i vagter. Vagtplan, alarm, overarbejde og løn er samlet ét sted, så du kan se hvilke dage du arbejder, hvornår du har fyraften, og cirka hvad du tjener denne måned.</p></details>
         <details><summary>Koster prøveperioden noget?</summary><p>Nej. Efter download er alle PRO-funktioner åbne i 7 dage, uden betaling og uden automatisk træk.</p></details>
         <details><summary>Hvad sker der efter de 7 dage?</summary><p>Bagefter skal du have et PRO-abonnement for at bruge appen videre; der findes ingen version, der er gratis for altid. Dine data gemmes, og alt er der igen, så snart du abonnerer.</p></details>
         <details><summary>Regner appen efter min arbejdsplads’ regler?</summary><p>Ja. Når du sætter appen op, skriver du, hvad der gælder på din arbejdsplads: feriedage, sygedage, lønningsdag, timer om dagen og hvordan overarbejde betales. Appen regner med det, og du kan ændre det hele senere.</p></details>

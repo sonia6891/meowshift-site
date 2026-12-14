@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Meowshift: Lịch làm ca｜Lịch ca, lương tăng ca</title>
-  <meta name="description" content="Đi làm đã đủ mệt rồi, cứ để Meo lo lịch ca! Meowshift dành cho người làm theo ca: điều dưỡng, người chăm sóc, công nhân nhà máy, nhân viên bán lẻ, bảo vệ, nhà hàng khách sạn và người làm bán thời gian. Xếp ca xong là biết ngày nào đi làm, mấy giờ tan ca và tháng này nhận khoảng bao nhiêu.">
+  <meta name="description" content="Ứng dụng lịch làm ca cho điều dưỡng, công nhân, bán lẻ, bảo vệ: xếp lịch ca, báo thức theo ca, tính tiền tăng ca, ước tính lương và đối chiếu phiếu lương.">
   <meta name="theme-color" content="#8b4e2d">
   <link rel="canonical" href="https://meowshift.pocketjoystudio.com/vi/">
   <link rel="alternate" hreflang="zh-Hant" href="https://meowshift.pocketjoystudio.com/">
@@ -30,7 +30,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Meowshift: Lịch làm ca">
   <meta property="og:title" content="Meowshift: Lịch làm ca｜Lịch ca, lương tăng ca">
-  <meta property="og:description" content="Đi làm đã đủ mệt rồi, cứ để Meo lo lịch ca! Meowshift dành cho người làm theo ca: điều dưỡng, người chăm sóc, công nhân nhà máy, nhân viên bán lẻ, bảo vệ, nhà hàng khách sạn và người làm bán thời gian. Xếp ca xong là biết ngày nào đi làm, mấy giờ tan ca và tháng này nhận khoảng bao nhiêu.">
+  <meta property="og:description" content="Ứng dụng lịch làm ca cho điều dưỡng, công nhân, bán lẻ, bảo vệ: xếp lịch ca, báo thức theo ca, tính tiền tăng ca, ước tính lương và đối chiếu phiếu lương.">
   <meta property="og:image" content="https://meowshift.pocketjoystudio.com/assets/img/og-vi.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -39,6 +39,106 @@
   <link rel="icon" href="../assets/img/favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
   <link rel="stylesheet" href="../assets/v2.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Meowshift: Lịch làm ca",
+  "alternateName": "Meowshift",
+  "description": "Ứng dụng lịch làm ca cho điều dưỡng, công nhân, bán lẻ, bảo vệ: xếp lịch ca, báo thức theo ca, tính tiền tăng ca, ước tính lương và đối chiếu phiếu lương.",
+  "url": "https://meowshift.pocketjoystudio.com/vi/",
+  "inLanguage": "vi",
+  "operatingSystem": "iOS, Android",
+  "applicationCategory": "BusinessApplication",
+  "image": "https://meowshift.pocketjoystudio.com/assets/img/icon-192.png",
+  "screenshot": "https://meowshift.pocketjoystudio.com/assets/shots/en/04-schedule.webp",
+  "downloadUrl": [
+    "https://apps.apple.com/app/id6817588985",
+    "https://play.google.com/store/apps/details?id=com.lumilab.meowwork&hl=vi"
+  ],
+  "sameAs": [
+    "https://apps.apple.com/app/id6817588985",
+    "https://play.google.com/store/apps/details?id=com.lumilab.meowwork&hl=vi"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "Pocket Joy Studio",
+    "url": "https://pocketjoystudio.com/"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Meowshift là ứng dụng gì?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Meowshift là ứng dụng lịch làm ca trên iPhone và Android, dành cho người làm theo ca. Lịch ca, báo thức, tiền tăng ca và đối chiếu phiếu lương ở cùng một chỗ: xếp ca xong là biết ngày nào đi làm, mấy giờ tan ca và tháng này nhận khoảng bao nhiêu."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "7 ngày đầu có mất tiền không?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Không. Trong 7 ngày sau khi tải về, mọi tính năng PRO đều mở, không cần thanh toán và không tự động trừ tiền."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hết 7 ngày thì sao?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Muốn dùng tiếp, bạn cần đăng ký PRO; không có bản miễn phí để dùng lâu dài. Dữ liệu của bạn vẫn còn nguyên, đăng ký xong là dùng tiếp được hết."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "App có tính theo quy định ở chỗ tôi làm không?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Bạn tự đặt hệ số tăng ca, phép năm, ngày nghỉ ốm, ngày nhận lương và số giờ làm theo đúng công ty, rồi app tính dựa trên đó. Kết quả là ước tính; phiếu lương mới là con số cuối cùng."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Tôi có việc chính và việc phụ, tách riêng lịch ca và lương được không?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Được. Mỗi việc có loại ca, ngày nhận lương và cài đặt lương riêng. Lịch ca, chấm công và tăng ca ghi riêng, lương tính riêng rồi mới cộng lại, và app nhắc khi giờ của hai việc bị trùng."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Đối chiếu phiếu lương hoạt động thế nào?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Chụp phiếu lương hoặc chọn ảnh có sẵn. AI đọc lương cơ bản, tiền tăng ca và các khoản trừ, so từng khoản với số app tính từ lịch ca của bạn, rồi cho biết lệch bao nhiêu và khoản nào không khớp."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Báo thức ca khác báo thức thường ở đâu?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nó chạy theo lịch ca: giờ thức dậy được đặt theo ca của ngày hôm sau, nghỉ cả ngày thì không kêu, ngày tăng ca có thể kêu sớm hơn, nên bạn không phải chỉnh báo thức mỗi tối."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hủy gói đăng ký thế nào?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Gói đăng ký do App Store hoặc Google Play quản lý, bạn có thể hủy bất cứ lúc nào trong phần cài đặt gói đăng ký của điện thoại."
+      }
+    }
+  ]
+}
+  </script>
   <style>
     /* Per-language additions: fonts and line wrapping (v2.css defaults to Traditional Chinese fonts) */
     :root { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
@@ -83,7 +183,7 @@
       </div>
       <div class="stage" aria-hidden="true">
         <div class="disc"></div>
-        <div class="phone"><img src="../assets/shots/en/01-wall.webp" alt="" width="540" height="1173"></div>
+        <div class="phone"><img src="../assets/shots/en/01-wall.webp" alt="Meowshift" width="540" height="1173"></div>
         <img class="cat" src="../assets/img/cat-tie.webp" alt="" width="420" height="505">
         <div class="sticker s1"><b>⏰</b>Báo thức theo lịch ca</div>
         <div class="sticker s2"><b>💰</b>Tự tính tiền tăng ca</div>
@@ -200,9 +300,9 @@
         <h2>Vài tính năng nhỏ mà tiện</h2>
       </div>
       <div class="minis">
-        <a class="mini reveal" href="features.html#attendance"><div class="pic"><img src="../assets/shots/en/07-swaps.webp" alt="" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>Sổ đổi ca</h4><p>Đổi ca ngày nào, ai còn nợ ai một ca, ghi gọn trong một cuốn sổ.</p></div></a>
-        <a class="mini reveal" href="features.html#pay"><div class="pic"><img src="../assets/shots/en/06-realwage.webp" alt="" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>Tính trước khi nhận ca thay</h4><p>Trước khi nhận làm thay, tính thử xem được bao nhiêu, tính cả thời gian đi lại.</p></div></a>
-        <a class="mini reveal" href="features.html#more"><div class="pic"><img src="../assets/shots/en/08-moodbadge.webp" alt="" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>Thẻ tâm trạng và thành tích</h4><p>Ngày tăng ca sẽ hiện thẻ động “Hôm nay tăng ca vất vả rồi”, có thể chia sẻ cho bạn bè.</p></div></a>
+        <a class="mini reveal" href="features.html#attendance"><div class="pic"><img src="../assets/shots/en/07-swaps.webp" alt="Sổ đổi ca" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>Sổ đổi ca</h4><p>Đổi ca ngày nào, ai còn nợ ai một ca, ghi gọn trong một cuốn sổ.</p></div></a>
+        <a class="mini reveal" href="features.html#pay"><div class="pic"><img src="../assets/shots/en/06-realwage.webp" alt="Tính trước khi nhận ca thay" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>Tính trước khi nhận ca thay</h4><p>Trước khi nhận làm thay, tính thử xem được bao nhiêu, tính cả thời gian đi lại.</p></div></a>
+        <a class="mini reveal" href="features.html#more"><div class="pic"><img src="../assets/shots/en/08-moodbadge.webp" alt="Thẻ tâm trạng và thành tích" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>Thẻ tâm trạng và thành tích</h4><p>Ngày tăng ca sẽ hiện thẻ động “Hôm nay tăng ca vất vả rồi”, có thể chia sẻ cho bạn bè.</p></div></a>
       </div>
     </div>
   </section>
@@ -281,6 +381,7 @@
         <h2>Câu hỏi thường gặp</h2>
       </div>
       <div class="faq reveal">
+        <details><summary>Meowshift là ứng dụng gì?</summary><p>Meowshift là ứng dụng lịch làm ca trên iPhone và Android, dành cho người làm theo ca. Lịch ca, báo thức, tiền tăng ca và đối chiếu phiếu lương ở cùng một chỗ: xếp ca xong là biết ngày nào đi làm, mấy giờ tan ca và tháng này nhận khoảng bao nhiêu.</p></details>
         <details><summary>7 ngày đầu có mất tiền không?</summary><p>Không. Trong 7 ngày sau khi tải về, mọi tính năng PRO đều mở, không cần thanh toán và không tự động trừ tiền.</p></details>
         <details><summary>Hết 7 ngày thì sao?</summary><p>Muốn dùng tiếp, bạn cần đăng ký PRO; không có bản miễn phí để dùng lâu dài. Dữ liệu của bạn vẫn còn nguyên, đăng ký xong là dùng tiếp được hết.</p></details>
         <details><summary>App có tính theo quy định ở chỗ tôi làm không?</summary><p>Bạn tự đặt hệ số tăng ca, phép năm, ngày nghỉ ốm, ngày nhận lương và số giờ làm theo đúng công ty, rồi app tính dựa trên đó. Kết quả là ước tính; phiếu lương mới là con số cuối cùng.</p></details>

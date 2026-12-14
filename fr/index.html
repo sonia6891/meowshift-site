@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Meowshift: planning de postes｜Planning, heures sup., paie</title>
-  <meta name="description" content="Le travail fatigue assez comme ça, laisse Miaou gérer le planning ! Meowshift est fait pour le travail en horaires décalés : soignants, aides à domicile, usine, commerce, sécurité, hôtellerie-restauration et temps partiel. Ajoute tes postes et vois quels jours tu travailles, à quelle heure tu finis et combien tu gagneras à peu près ce mois-ci.">
+  <meta name="description" content="Appli de planning pour le travail posté (soignants, usine, commerce, hôtellerie) : postes, alarme de poste, heures sup., estimation de la paie, fiche de paie.">
   <meta name="theme-color" content="#8b4e2d">
   <link rel="canonical" href="https://meowshift.pocketjoystudio.com/fr/">
   <link rel="alternate" hreflang="zh-Hant" href="https://meowshift.pocketjoystudio.com/">
@@ -30,7 +30,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Meowshift: planning de postes">
   <meta property="og:title" content="Meowshift: planning de postes｜Planning, heures sup., paie">
-  <meta property="og:description" content="Le travail fatigue assez comme ça, laisse Miaou gérer le planning ! Meowshift est fait pour le travail en horaires décalés : soignants, aides à domicile, usine, commerce, sécurité, hôtellerie-restauration et temps partiel. Ajoute tes postes et vois quels jours tu travailles, à quelle heure tu finis et combien tu gagneras à peu près ce mois-ci.">
+  <meta property="og:description" content="Appli de planning pour le travail posté (soignants, usine, commerce, hôtellerie) : postes, alarme de poste, heures sup., estimation de la paie, fiche de paie.">
   <meta property="og:image" content="https://meowshift.pocketjoystudio.com/assets/img/og-fr.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -39,6 +39,106 @@
   <link rel="icon" href="../assets/img/favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
   <link rel="stylesheet" href="../assets/v2.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Meowshift: planning de postes",
+  "alternateName": "Meowshift",
+  "description": "Appli de planning pour le travail posté (soignants, usine, commerce, hôtellerie) : postes, alarme de poste, heures sup., estimation de la paie, fiche de paie.",
+  "url": "https://meowshift.pocketjoystudio.com/fr/",
+  "inLanguage": "fr",
+  "operatingSystem": "iOS, Android",
+  "applicationCategory": "BusinessApplication",
+  "image": "https://meowshift.pocketjoystudio.com/assets/img/icon-192.png",
+  "screenshot": "https://meowshift.pocketjoystudio.com/assets/shots/en/04-schedule.webp",
+  "downloadUrl": [
+    "https://apps.apple.com/app/id6817588985",
+    "https://play.google.com/store/apps/details?id=com.lumilab.meowwork&hl=fr"
+  ],
+  "sameAs": [
+    "https://apps.apple.com/app/id6817588985",
+    "https://play.google.com/store/apps/details?id=com.lumilab.meowwork&hl=fr"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "Pocket Joy Studio",
+    "url": "https://pocketjoystudio.com/"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Qu’est-ce que Meowshift ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Meowshift est une appli de planning pour iPhone et Android, faite pour le travail en horaires décalés. Planning, alarmes, heures sup. et paie au même endroit : tu vois quels jours tu travailles, à quelle heure tu finis et combien tu gagneras à peu près ce mois-ci."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "L’essai est-il payant ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Non. Après le téléchargement, toutes les fonctions PRO sont ouvertes pendant 7 jours, sans paiement ni prélèvement automatique."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Que se passe-t-il après les 7 jours ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Il faut ensuite un abonnement PRO pour continuer à utiliser l’app ; il n’y a pas de version gratuite durable. Tes données sont gardées et tout revient dès que tu t’abonnes."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "L’app calcule-t-elle selon les règles de mon entreprise ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui. À la configuration, tu indiques ce qui s’applique chez toi : jours de congés, jours de maladie, jour de paie, heures par jour et paiement des heures sup. L’app calcule avec ça, et tu peux tout modifier plus tard."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Emploi principal et job à côté : je peux séparer planning et paie ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui. Chaque emploi a ses propres postes, son jour de paie et ses réglages de salaire. Les heures sup. et les absences sont comptées à part, la paie est estimée à part puis additionnée. Si deux emplois se chevauchent, tu reçois une alerte à l’avance."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Comment fonctionne le contrôle de la fiche de paie ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Prends ta fiche de paie en photo ou choisis une image ou un fichier. L’IA lit le salaire de base, les heures sup. et les retenues, puis les compare ligne par ligne avec ce que l’app a estimé à partir de ton planning. Tu vois combien il manque et quelle ligne ne colle pas."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quelle différence avec un réveil normal ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "L’alarme de poste suit ton planning : elle règle l’heure du réveil selon le poste du lendemain, reste muette les jours de repos et peut sonner plus tôt les jours d’heures sup. Plus besoin de changer ton réveil avant de dormir."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Comment résilier l’abonnement ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "L’abonnement passe par l’App Store ou Google Play. Tu peux le résilier à tout moment dans les réglages d’abonnement de ton téléphone."
+      }
+    }
+  ]
+}
+  </script>
 </head>
 <body>
   <header class="top" id="top">
@@ -77,7 +177,7 @@
       </div>
       <div class="stage" aria-hidden="true">
         <div class="disc"></div>
-        <div class="phone"><img src="../assets/shots/en/01-wall.webp" alt="" width="540" height="1173"></div>
+        <div class="phone"><img src="../assets/shots/en/01-wall.webp" alt="Meowshift" width="540" height="1173"></div>
         <img class="cat" src="../assets/img/cat-tie.webp" alt="" width="420" height="505">
         <div class="sticker s1"><b>⏰</b>Alarme selon le planning</div>
         <div class="sticker s2"><b>💰</b>Heures sup. comptées</div>
@@ -198,9 +298,9 @@
         <h2>D’autres petits outils pratiques</h2>
       </div>
       <div class="minis">
-        <a class="mini reveal" href="features.html#attendance"><div class="pic"><img src="../assets/shots/en/07-swaps.webp" alt="" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>Carnet d’échanges</h4><p>Quel jour tu as échangé et qui doit un poste à qui.</p></div></a>
-        <a class="mini reveal" href="features.html#attendance"><div class="pic"><img src="../assets/shots/en/06-realwage.webp" alt="" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>Calcul avant remplacement</h4><p>Avant de remplacer quelqu’un, vois combien tu gagneras en plus.</p></div></a>
-        <a class="mini reveal" href="features.html#more"><div class="pic"><img src="../assets/shots/en/08-moodbadge.webp" alt="" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>Cartes d’humeur et succès</h4><p>Les jours d’heures sup., une carte apparaît, à partager avec tes amis.</p></div></a>
+        <a class="mini reveal" href="features.html#attendance"><div class="pic"><img src="../assets/shots/en/07-swaps.webp" alt="Carnet d’échanges" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>Carnet d’échanges</h4><p>Quel jour tu as échangé et qui doit un poste à qui.</p></div></a>
+        <a class="mini reveal" href="features.html#attendance"><div class="pic"><img src="../assets/shots/en/06-realwage.webp" alt="Calcul avant remplacement" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>Calcul avant remplacement</h4><p>Avant de remplacer quelqu’un, vois combien tu gagneras en plus.</p></div></a>
+        <a class="mini reveal" href="features.html#more"><div class="pic"><img src="../assets/shots/en/08-moodbadge.webp" alt="Cartes d’humeur et succès" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>Cartes d’humeur et succès</h4><p>Les jours d’heures sup., une carte apparaît, à partager avec tes amis.</p></div></a>
       </div>
     </div>
   </section>
@@ -278,6 +378,7 @@
         <h2>Questions fréquentes</h2>
       </div>
       <div class="faq reveal">
+        <details><summary>Qu’est-ce que Meowshift ?</summary><p>Meowshift est une appli de planning pour iPhone et Android, faite pour le travail en horaires décalés. Planning, alarmes, heures sup. et paie au même endroit : tu vois quels jours tu travailles, à quelle heure tu finis et combien tu gagneras à peu près ce mois-ci.</p></details>
         <details><summary>L’essai est-il payant ?</summary><p>Non. Après le téléchargement, toutes les fonctions PRO sont ouvertes pendant 7 jours, sans paiement ni prélèvement automatique.</p></details>
         <details><summary>Que se passe-t-il après les 7 jours ?</summary><p>Il faut ensuite un abonnement PRO pour continuer à utiliser l’app ; il n’y a pas de version gratuite durable. Tes données sont gardées et tout revient dès que tu t’abonnes.</p></details>
         <details><summary>L’app calcule-t-elle selon les règles de mon entreprise ?</summary><p>Oui. À la configuration, tu indiques ce qui s’applique chez toi : jours de congés, jours de maladie, jour de paie, heures par jour et paiement des heures sup. L’app calcule avec ça, et tu peux tout modifier plus tard.</p></details>

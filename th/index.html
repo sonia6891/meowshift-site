@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Meowshift: ตารางกะ｜ตารางกะ ค่าโอที วันเงินเดือน</title>
-  <meta name="description" content="แค่ทำงานก็เหนื่อยพอแล้ว เรื่องตารางกะยกให้เหมียวจัดการ! Meowshift ทำมาเพื่อคนทำงานเป็นกะ ทั้งพยาบาล ผู้ดูแล พนักงานโรงงานและร้านค้า รปภ. พนักงานโรงแรมหรือร้านอาหาร และคนทำงานพาร์ทไทม์ ใส่กะแล้วก็รู้ว่าวันไหนทำงาน เลิกงานกี่โมง และเดือนนี้จะได้เงินประมาณเท่าไร">
+  <meta name="description" content="แอปตารางกะสำหรับคนทำงานเป็นกะ ทั้งพยาบาล โรงงาน ร้านค้า รปภ. ลงตารางเวร นาฬิกาปลุกตามกะ คำนวณค่าโอทีและเงินเดือนโดยประมาณ ตรวจสลิปจากรูปถ่าย">
   <meta name="theme-color" content="#8b4e2d">
   <link rel="canonical" href="https://meowshift.pocketjoystudio.com/th/">
   <link rel="alternate" hreflang="zh-Hant" href="https://meowshift.pocketjoystudio.com/">
@@ -30,7 +30,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Meowshift: ตารางกะ">
   <meta property="og:title" content="Meowshift: ตารางกะ｜ตารางกะ ค่าโอที วันเงินเดือน">
-  <meta property="og:description" content="แค่ทำงานก็เหนื่อยพอแล้ว เรื่องตารางกะยกให้เหมียวจัดการ! Meowshift ทำมาเพื่อคนทำงานเป็นกะ ทั้งพยาบาล ผู้ดูแล พนักงานโรงงานและร้านค้า รปภ. พนักงานโรงแรมหรือร้านอาหาร และคนทำงานพาร์ทไทม์ ใส่กะแล้วก็รู้ว่าวันไหนทำงาน เลิกงานกี่โมง และเดือนนี้จะได้เงินประมาณเท่าไร">
+  <meta property="og:description" content="แอปตารางกะสำหรับคนทำงานเป็นกะ ทั้งพยาบาล โรงงาน ร้านค้า รปภ. ลงตารางเวร นาฬิกาปลุกตามกะ คำนวณค่าโอทีและเงินเดือนโดยประมาณ ตรวจสลิปจากรูปถ่าย">
   <meta property="og:image" content="https://meowshift.pocketjoystudio.com/assets/img/og-th.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -39,6 +39,106 @@
   <link rel="icon" href="../assets/img/favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
   <link rel="stylesheet" href="../assets/v2.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Meowshift: ตารางกะ",
+  "alternateName": "Meowshift",
+  "description": "แอปตารางกะสำหรับคนทำงานเป็นกะ ทั้งพยาบาล โรงงาน ร้านค้า รปภ. ลงตารางเวร นาฬิกาปลุกตามกะ คำนวณค่าโอทีและเงินเดือนโดยประมาณ ตรวจสลิปจากรูปถ่าย",
+  "url": "https://meowshift.pocketjoystudio.com/th/",
+  "inLanguage": "th",
+  "operatingSystem": "iOS, Android",
+  "applicationCategory": "BusinessApplication",
+  "image": "https://meowshift.pocketjoystudio.com/assets/img/icon-192.png",
+  "screenshot": "https://meowshift.pocketjoystudio.com/assets/shots/en/04-schedule.webp",
+  "downloadUrl": [
+    "https://apps.apple.com/app/id6817588985",
+    "https://play.google.com/store/apps/details?id=com.lumilab.meowwork&hl=th"
+  ],
+  "sameAs": [
+    "https://apps.apple.com/app/id6817588985",
+    "https://play.google.com/store/apps/details?id=com.lumilab.meowwork&hl=th"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "Pocket Joy Studio",
+    "url": "https://pocketjoystudio.com/"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Meowshift คือแอปอะไร",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Meowshift คือแอปตารางกะบน iPhone และ Android สำหรับคนทำงานเป็นกะ ตารางกะ นาฬิกาปลุก ค่าโอที และการตรวจสลิปเงินเดือนอยู่ในที่เดียว ใส่กะแล้วก็รู้ว่าวันไหนทำงาน เลิกงานกี่โมง และเดือนนี้จะได้เงินประมาณเท่าไร"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "7 วันแรกต้องจ่ายเงินไหม",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ไม่ต้อง หลังดาวน์โหลด 7 วันแรกใช้ฟีเจอร์ PRO ได้ทั้งหมด ไม่ต้องจ่ายเงิน และไม่มีการตัดเงินอัตโนมัติ"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "ครบ 7 วันแล้วจะเป็นอย่างไร",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ถ้าจะใช้ต่อต้องสมัคร PRO ไม่มีเวอร์ชันฟรีสำหรับใช้ระยะยาว ข้อมูลของคุณยังอยู่ครบ และใช้ต่อได้ทั้งหมดเมื่อสมัคร"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "คิดตามกฎของที่ทำงานฉันไหม",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "คุณตั้งอัตราค่าโอที วันลาพักร้อน วันลาป่วย วันเงินเดือนออก และชั่วโมงทำงานให้ตรงกับบริษัทได้เอง แล้วแอปจะคิดจากค่าเหล่านั้น ผลลัพธ์เป็นการประมาณ ยึดตามสลิปเงินเดือนเป็นหลัก"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "มีงานประจำกับงานเสริม แยกตารางกะและเงินเดือนได้ไหม",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ได้ แต่ละงานมีประเภทกะ วันเงินเดือนออก และการตั้งค่าเงินเดือนของตัวเอง บันทึกกะ การเข้างาน และโอทีแยกกัน คิดเงินเดือนแยกแล้วค่อยดูยอดรวม และถ้าเวลาของสองงานชนกันจะมีการเตือน"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "การตรวจสลิปเงินเดือนทำงานอย่างไร",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ถ่ายรูปสลิปเงินเดือนหรือเลือกจากอัลบั้ม AI จะอ่านเงินเดือนพื้นฐาน ค่าโอที และรายการหัก แล้วเทียบทีละรายการกับยอดที่แอปคิดจากตารางกะ จากนั้นบอกว่าต่างกันเท่าไร และรายการไหนไม่ตรง"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "นาฬิกาปลุกกะงานต่างจากนาฬิกาปลุกทั่วไปอย่างไร",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "มันปลุกตามตารางกะ ตั้งเวลาตื่นจากกะของวันถัดไป วันหยุดทั้งวันไม่ปลุก และวันที่มีโอทีให้ปลุกเร็วขึ้นได้ ไม่ต้องคอยแก้นาฬิกาปลุกทุกคืน"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "ยกเลิกการสมัครสมาชิกอย่างไร",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "การสมัครสมาชิกจัดการผ่าน App Store หรือ Google Play ยกเลิกได้ทุกเมื่อในการตั้งค่าการสมัครสมาชิกของมือถือ"
+      }
+    }
+  ]
+}
+  </script>
   <style>
     /* Per-language additions: fonts and line wrapping (v2.css defaults to Traditional Chinese fonts) */
     :root { font-family: -apple-system, BlinkMacSystemFont, "Noto Sans Thai", "Leelawadee UI", Tahoma, "Segoe UI", sans-serif; }
@@ -83,7 +183,7 @@
       </div>
       <div class="stage" aria-hidden="true">
         <div class="disc"></div>
-        <div class="phone"><img src="../assets/shots/en/01-wall.webp" alt="" width="540" height="1173"></div>
+        <div class="phone"><img src="../assets/shots/en/01-wall.webp" alt="Meowshift" width="540" height="1173"></div>
         <img class="cat" src="../assets/img/cat-tie.webp" alt="" width="420" height="505">
         <div class="sticker s1"><b>⏰</b>ปลุกตามตารางกะ</div>
         <div class="sticker s2"><b>💰</b>คิดค่าโอทีให้เอง</div>
@@ -200,9 +300,9 @@
         <h2>ฟีเจอร์เล็ก ๆ ที่ใช้ดี</h2>
       </div>
       <div class="minis">
-        <a class="mini reveal" href="features.html#attendance"><div class="pic"><img src="../assets/shots/en/07-swaps.webp" alt="" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>สมุดแลกกะ</h4><p>แลกกะวันไหน ใครติดกะใครอยู่ จดไว้ในเล่มเดียว</p></div></a>
-        <a class="mini reveal" href="features.html#pay"><div class="pic"><img src="../assets/shots/en/06-realwage.webp" alt="" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>คำนวณก่อนรับแทนกะ</h4><p>ก่อนตกลงรับแทนกะ ลองคิดดูว่าจะได้เท่าไร รวมเวลาเดินทางด้วย</p></div></a>
-        <a class="mini reveal" href="features.html#more"><div class="pic"><img src="../assets/shots/en/08-moodbadge.webp" alt="" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>การ์ดอารมณ์และความสำเร็จ</h4><p>วันที่ทำโอทีจะมีการ์ดเคลื่อนไหว “วันนี้ทำโอที เหนื่อยหน่อยนะ” เด้งขึ้นมา แชร์ให้เพื่อนได้</p></div></a>
+        <a class="mini reveal" href="features.html#attendance"><div class="pic"><img src="../assets/shots/en/07-swaps.webp" alt="สมุดแลกกะ" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>สมุดแลกกะ</h4><p>แลกกะวันไหน ใครติดกะใครอยู่ จดไว้ในเล่มเดียว</p></div></a>
+        <a class="mini reveal" href="features.html#pay"><div class="pic"><img src="../assets/shots/en/06-realwage.webp" alt="คำนวณก่อนรับแทนกะ" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>คำนวณก่อนรับแทนกะ</h4><p>ก่อนตกลงรับแทนกะ ลองคิดดูว่าจะได้เท่าไร รวมเวลาเดินทางด้วย</p></div></a>
+        <a class="mini reveal" href="features.html#more"><div class="pic"><img src="../assets/shots/en/08-moodbadge.webp" alt="การ์ดอารมณ์และความสำเร็จ" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>การ์ดอารมณ์และความสำเร็จ</h4><p>วันที่ทำโอทีจะมีการ์ดเคลื่อนไหว “วันนี้ทำโอที เหนื่อยหน่อยนะ” เด้งขึ้นมา แชร์ให้เพื่อนได้</p></div></a>
       </div>
     </div>
   </section>
@@ -281,6 +381,7 @@
         <h2>คำถามที่พบบ่อย</h2>
       </div>
       <div class="faq reveal">
+        <details><summary>Meowshift คือแอปอะไร</summary><p>Meowshift คือแอปตารางกะบน iPhone และ Android สำหรับคนทำงานเป็นกะ ตารางกะ นาฬิกาปลุก ค่าโอที และการตรวจสลิปเงินเดือนอยู่ในที่เดียว ใส่กะแล้วก็รู้ว่าวันไหนทำงาน เลิกงานกี่โมง และเดือนนี้จะได้เงินประมาณเท่าไร</p></details>
         <details><summary>7 วันแรกต้องจ่ายเงินไหม</summary><p>ไม่ต้อง หลังดาวน์โหลด 7 วันแรกใช้ฟีเจอร์ PRO ได้ทั้งหมด ไม่ต้องจ่ายเงิน และไม่มีการตัดเงินอัตโนมัติ</p></details>
         <details><summary>ครบ 7 วันแล้วจะเป็นอย่างไร</summary><p>ถ้าจะใช้ต่อต้องสมัคร PRO ไม่มีเวอร์ชันฟรีสำหรับใช้ระยะยาว ข้อมูลของคุณยังอยู่ครบ และใช้ต่อได้ทั้งหมดเมื่อสมัคร</p></details>
         <details><summary>คิดตามกฎของที่ทำงานฉันไหม</summary><p>คุณตั้งอัตราค่าโอที วันลาพักร้อน วันลาป่วย วันเงินเดือนออก และชั่วโมงทำงานให้ตรงกับบริษัทได้เอง แล้วแอปจะคิดจากค่าเหล่านั้น ผลลัพธ์เป็นการประมาณ ยึดตามสลิปเงินเดือนเป็นหลัก</p></details>

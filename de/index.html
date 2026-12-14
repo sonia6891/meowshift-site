@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Meowshift: Schichtplan｜Dienstplan, Überstunden, Lohn</title>
-  <meta name="description" content="Die Arbeit ist anstrengend genug, den Dienstplan übernimmt Miau! Meowshift ist für alle, die in Schichten arbeiten: Pflege, Betreuung, Produktion, Einzelhandel, Sicherheitsdienst und Gastronomie, auch für Aushilfen. Trag deine Schichten ein und sieh, an welchen Tagen du arbeitest, wann Feierabend ist und was du diesen Monat ungefähr verdienst.">
+  <meta name="description" content="Schichtplan-App für Pflege, Produktion, Handel und Gastro: Dienstplan, Schichtwecker, Überstunden und Lohn schätzen, Abrechnung per Foto prüfen.">
   <meta name="theme-color" content="#8b4e2d">
   <link rel="canonical" href="https://meowshift.pocketjoystudio.com/de/">
   <link rel="alternate" hreflang="zh-Hant" href="https://meowshift.pocketjoystudio.com/">
@@ -30,7 +30,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Meowshift: Schichtplan">
   <meta property="og:title" content="Meowshift: Schichtplan｜Dienstplan, Überstunden, Lohn">
-  <meta property="og:description" content="Die Arbeit ist anstrengend genug, den Dienstplan übernimmt Miau! Meowshift ist für alle, die in Schichten arbeiten: Pflege, Betreuung, Produktion, Einzelhandel, Sicherheitsdienst und Gastronomie, auch für Aushilfen. Trag deine Schichten ein und sieh, an welchen Tagen du arbeitest, wann Feierabend ist und was du diesen Monat ungefähr verdienst.">
+  <meta property="og:description" content="Schichtplan-App für Pflege, Produktion, Handel und Gastro: Dienstplan, Schichtwecker, Überstunden und Lohn schätzen, Abrechnung per Foto prüfen.">
   <meta property="og:image" content="https://meowshift.pocketjoystudio.com/assets/img/og-de.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -39,6 +39,106 @@
   <link rel="icon" href="../assets/img/favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
   <link rel="stylesheet" href="../assets/v2.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Meowshift: Schichtplan",
+  "alternateName": "Meowshift",
+  "description": "Schichtplan-App für Pflege, Produktion, Handel und Gastro: Dienstplan, Schichtwecker, Überstunden und Lohn schätzen, Abrechnung per Foto prüfen.",
+  "url": "https://meowshift.pocketjoystudio.com/de/",
+  "inLanguage": "de",
+  "operatingSystem": "iOS, Android",
+  "applicationCategory": "BusinessApplication",
+  "image": "https://meowshift.pocketjoystudio.com/assets/img/icon-192.png",
+  "screenshot": "https://meowshift.pocketjoystudio.com/assets/shots/en/04-schedule.webp",
+  "downloadUrl": [
+    "https://apps.apple.com/app/id6817588985",
+    "https://play.google.com/store/apps/details?id=com.lumilab.meowwork&hl=de"
+  ],
+  "sameAs": [
+    "https://apps.apple.com/app/id6817588985",
+    "https://play.google.com/store/apps/details?id=com.lumilab.meowwork&hl=de"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "Pocket Joy Studio",
+    "url": "https://pocketjoystudio.com/"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Was ist Meowshift?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Meowshift ist eine Schichtplan-App für iPhone und Android, für alle, die in Schichten arbeiten. Dienstplan, Wecker, Überstunden und Lohn sind an einem Ort, und du siehst, an welchen Tagen du arbeitest, wann Feierabend ist und was du diesen Monat ungefähr verdienst."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kostet der Test etwas?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nein. Nach dem Download sind 7 Tage lang alle PRO-Funktionen offen, ohne Zahlung und ohne automatische Abbuchung."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Was passiert nach den 7 Tagen?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Danach brauchst du ein PRO-Abo, um die App weiter zu nutzen; eine dauerhaft kostenlose Version gibt es nicht. Deine Daten bleiben gespeichert und sind mit dem Abo alle wieder da."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Rechnet die App nach den Regeln meines Betriebs?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ja. Beim Einrichten trägst du ein, was in deinem Betrieb gilt: Urlaubstage, Krankheitstage, Zahltag, tägliche Arbeitsstunden und wie Überstunden bezahlt werden. Damit rechnet die App, und du kannst alles später ändern."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hauptjob und Nebenjob: Kann ich Dienstplan und Lohn getrennt führen?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ja. Jeder Job hat eigene Schichten, einen eigenen Zahltag und eigene Lohneinstellungen. Überstunden und Abwesenheiten werden getrennt erfasst, der Lohn wird getrennt geschätzt und dann zusammengezählt. Überschneiden sich zwei Jobs, bekommst du vorher einen Hinweis."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Wie funktioniert die Prüfung der Gehaltsabrechnung?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Fotografiere deine Abrechnung oder wähle ein Bild oder eine Datei. Die KI liest Grundlohn, Überstunden und Abzüge aus und vergleicht sie Posten für Posten mit dem, was die App aus deinem Dienstplan geschätzt hat. Du siehst, wie viel fehlt und welcher Posten nicht passt."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Was ist anders als bei einem normalen Wecker?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Der Schichtwecker richtet sich nach deinem Dienstplan: Er stellt die Weckzeit nach der Schicht am nächsten Tag, bleibt an freien Tagen still und kann an Tagen mit Überstunden früher klingeln. Vor dem Schlafen musst du nichts umstellen."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Wie kündige ich das Abo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Das Abo läuft über den App Store oder Google Play. Du kannst es jederzeit in den Abo-Einstellungen deines Handys kündigen."
+      }
+    }
+  ]
+}
+  </script>
 </head>
 <body>
   <header class="top" id="top">
@@ -77,7 +177,7 @@
       </div>
       <div class="stage" aria-hidden="true">
         <div class="disc"></div>
-        <div class="phone"><img src="../assets/shots/en/01-wall.webp" alt="" width="540" height="1173"></div>
+        <div class="phone"><img src="../assets/shots/en/01-wall.webp" alt="Meowshift" width="540" height="1173"></div>
         <img class="cat" src="../assets/img/cat-tie.webp" alt="" width="420" height="505">
         <div class="sticker s1"><b>⏰</b>Wecker nach Dienstplan</div>
         <div class="sticker s2"><b>💰</b>Überstunden mitgerechnet</div>
@@ -198,9 +298,9 @@
         <h2>Weitere kleine Helfer</h2>
       </div>
       <div class="minis">
-        <a class="mini reveal" href="features.html#attendance"><div class="pic"><img src="../assets/shots/en/07-swaps.webp" alt="" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>Schichttausch-Buch</h4><p>An welchem Tag getauscht wurde und wer wem eine Schicht schuldet.</p></div></a>
-        <a class="mini reveal" href="features.html#attendance"><div class="pic"><img src="../assets/shots/en/06-realwage.webp" alt="" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>Vertretungs-Check</h4><p>Bevor du für jemanden einspringst, siehst du, wie viel mehr du verdienst.</p></div></a>
-        <a class="mini reveal" href="features.html#more"><div class="pic"><img src="../assets/shots/en/08-moodbadge.webp" alt="" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>Stimmungskarten und Erfolge</h4><p>An Tagen mit Überstunden erscheint eine Karte, die du mit Freunden teilen kannst.</p></div></a>
+        <a class="mini reveal" href="features.html#attendance"><div class="pic"><img src="../assets/shots/en/07-swaps.webp" alt="Schichttausch-Buch" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>Schichttausch-Buch</h4><p>An welchem Tag getauscht wurde und wer wem eine Schicht schuldet.</p></div></a>
+        <a class="mini reveal" href="features.html#attendance"><div class="pic"><img src="../assets/shots/en/06-realwage.webp" alt="Vertretungs-Check" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>Vertretungs-Check</h4><p>Bevor du für jemanden einspringst, siehst du, wie viel mehr du verdienst.</p></div></a>
+        <a class="mini reveal" href="features.html#more"><div class="pic"><img src="../assets/shots/en/08-moodbadge.webp" alt="Stimmungskarten und Erfolge" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>Stimmungskarten und Erfolge</h4><p>An Tagen mit Überstunden erscheint eine Karte, die du mit Freunden teilen kannst.</p></div></a>
       </div>
     </div>
   </section>
@@ -278,6 +378,7 @@
         <h2>Häufige Fragen</h2>
       </div>
       <div class="faq reveal">
+        <details><summary>Was ist Meowshift?</summary><p>Meowshift ist eine Schichtplan-App für iPhone und Android, für alle, die in Schichten arbeiten. Dienstplan, Wecker, Überstunden und Lohn sind an einem Ort, und du siehst, an welchen Tagen du arbeitest, wann Feierabend ist und was du diesen Monat ungefähr verdienst.</p></details>
         <details><summary>Kostet der Test etwas?</summary><p>Nein. Nach dem Download sind 7 Tage lang alle PRO-Funktionen offen, ohne Zahlung und ohne automatische Abbuchung.</p></details>
         <details><summary>Was passiert nach den 7 Tagen?</summary><p>Danach brauchst du ein PRO-Abo, um die App weiter zu nutzen; eine dauerhaft kostenlose Version gibt es nicht. Deine Daten bleiben gespeichert und sind mit dem Abo alle wieder da.</p></details>
         <details><summary>Rechnet die App nach den Regeln meines Betriebs?</summary><p>Ja. Beim Einrichten trägst du ein, was in deinem Betrieb gilt: Urlaubstage, Krankheitstage, Zahltag, tägliche Arbeitsstunden und wie Überstunden bezahlt werden. Damit rechnet die App, und du kannst alles später ändern.</p></details>

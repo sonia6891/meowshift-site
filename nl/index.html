@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Meowshift: dienstrooster｜Rooster, overwerk, betaaldag</title>
-  <meta name="description" content="Werken is al vermoeiend genoeg, laat het rooster maar aan Miauw over! Meowshift is gemaakt voor iedereen die in diensten werkt: verpleegkundigen, verzorgenden, productie- en winkelmedewerkers, beveiligers, horecapersoneel en parttimers. Voer je diensten in en zie op welke dagen je werkt, hoe laat je klaar bent en wat je deze maand ongeveer verdient.">
+  <meta name="description" content="Rooster-app voor wie in diensten werkt: diensten invoeren, dienstwekker, overwerk en loon schatten, en je loonstrook controleren met een foto. iPhone en Android.">
   <meta name="theme-color" content="#8b4e2d">
   <link rel="canonical" href="https://meowshift.pocketjoystudio.com/nl/">
   <link rel="alternate" hreflang="zh-Hant" href="https://meowshift.pocketjoystudio.com/">
@@ -30,7 +30,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Meowshift: dienstrooster">
   <meta property="og:title" content="Meowshift: dienstrooster｜Rooster, overwerk, betaaldag">
-  <meta property="og:description" content="Werken is al vermoeiend genoeg, laat het rooster maar aan Miauw over! Meowshift is gemaakt voor iedereen die in diensten werkt: verpleegkundigen, verzorgenden, productie- en winkelmedewerkers, beveiligers, horecapersoneel en parttimers. Voer je diensten in en zie op welke dagen je werkt, hoe laat je klaar bent en wat je deze maand ongeveer verdient.">
+  <meta property="og:description" content="Rooster-app voor wie in diensten werkt: diensten invoeren, dienstwekker, overwerk en loon schatten, en je loonstrook controleren met een foto. iPhone en Android.">
   <meta property="og:image" content="https://meowshift.pocketjoystudio.com/assets/img/og-nl.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -39,6 +39,106 @@
   <link rel="icon" href="../assets/img/favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
   <link rel="stylesheet" href="../assets/v2.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Meowshift: dienstrooster",
+  "alternateName": "Meowshift",
+  "description": "Rooster-app voor wie in diensten werkt: diensten invoeren, dienstwekker, overwerk en loon schatten, en je loonstrook controleren met een foto. iPhone en Android.",
+  "url": "https://meowshift.pocketjoystudio.com/nl/",
+  "inLanguage": "nl",
+  "operatingSystem": "iOS, Android",
+  "applicationCategory": "BusinessApplication",
+  "image": "https://meowshift.pocketjoystudio.com/assets/img/icon-192.png",
+  "screenshot": "https://meowshift.pocketjoystudio.com/assets/shots/en/04-schedule.webp",
+  "downloadUrl": [
+    "https://apps.apple.com/app/id6817588985",
+    "https://play.google.com/store/apps/details?id=com.lumilab.meowwork&hl=nl"
+  ],
+  "sameAs": [
+    "https://apps.apple.com/app/id6817588985",
+    "https://play.google.com/store/apps/details?id=com.lumilab.meowwork&hl=nl"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "Pocket Joy Studio",
+    "url": "https://pocketjoystudio.com/"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Wat is Meowshift?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Meowshift is een rooster-app voor iPhone en Android, gemaakt voor iedereen die in diensten werkt. Rooster, wekker, overwerk en loon op één plek: je ziet op welke dagen je werkt, hoe laat je klaar bent en wat je deze maand ongeveer verdient."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kost de proefperiode iets?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nee. Na het downloaden staan alle PRO-functies 7 dagen open, zonder betaling en zonder automatische afschrijving."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Wat gebeurt er na de 7 dagen?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Daarna heb je een PRO-abonnement nodig om de app te blijven gebruiken; een versie die altijd gratis blijft, is er niet. Je gegevens blijven bewaard en zijn er allemaal weer zodra je een abonnement neemt."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Rekent de app met de regels van mijn werkgever?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ja. Bij het instellen vul je in wat bij jouw werkgever geldt: vakantiedagen, ziektedagen, betaaldag, uren per dag en hoe overwerk wordt betaald. De app rekent daarmee, en je kunt alles later aanpassen."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hoofdbaan en bijbaan: kan ik rooster en loon apart bijhouden?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ja. Elke baan heeft eigen diensten, een eigen betaaldag en eigen looninstellingen. Overwerk en afwezigheid worden apart bijgehouden, het loon wordt apart geschat en daarna opgeteld. Overlappen twee banen, dan krijg je vooraf een melding."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hoe werkt de loonstrookcontrole?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Maak een foto van je loonstrook of kies een afbeelding of bestand. De AI leest basisloon, overwerk en inhoudingen uit en vergelijkt ze regel voor regel met wat de app op basis van je rooster heeft geschat. Je ziet hoeveel er ontbreekt en welke regel niet klopt."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Wat is het verschil met een gewone wekker?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "De dienstwekker volgt je rooster: hij zet de wektijd op basis van de dienst van de volgende dag, blijft stil op vrije dagen en kan op dagen met overwerk eerder afgaan. Je hoeft voor het slapengaan niets om te zetten."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hoe zeg ik het abonnement op?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Het abonnement loopt via de App Store of Google Play. Je kunt het altijd opzeggen in de abonnementsinstellingen van je telefoon."
+      }
+    }
+  ]
+}
+  </script>
 </head>
 <body>
   <header class="top" id="top">
@@ -77,7 +177,7 @@
       </div>
       <div class="stage" aria-hidden="true">
         <div class="disc"></div>
-        <div class="phone"><img src="../assets/shots/en/01-wall.webp" alt="" width="540" height="1173"></div>
+        <div class="phone"><img src="../assets/shots/en/01-wall.webp" alt="Meowshift" width="540" height="1173"></div>
         <img class="cat" src="../assets/img/cat-tie.webp" alt="" width="420" height="505">
         <div class="sticker s1"><b>⏰</b>Wekker volgt je rooster</div>
         <div class="sticker s2"><b>💰</b>Overwerk meegerekend</div>
@@ -198,9 +298,9 @@
         <h2>Nog meer handige functies</h2>
       </div>
       <div class="minis">
-        <a class="mini reveal" href="features.html#attendance"><div class="pic"><img src="../assets/shots/en/07-swaps.webp" alt="" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>Dienstruilboek</h4><p>Op welke dag je hebt geruild en wie wie nog een dienst schuldig is.</p></div></a>
-        <a class="mini reveal" href="features.html#attendance"><div class="pic"><img src="../assets/shots/en/06-realwage.webp" alt="" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>Invalcheck</h4><p>Voordat je voor iemand invalt, zie je hoeveel je extra verdient.</p></div></a>
-        <a class="mini reveal" href="features.html#more"><div class="pic"><img src="../assets/shots/en/08-moodbadge.webp" alt="" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>Stemmingskaarten en prestaties</h4><p>Op dagen met overwerk verschijnt een kaart die je met vrienden kunt delen.</p></div></a>
+        <a class="mini reveal" href="features.html#attendance"><div class="pic"><img src="../assets/shots/en/07-swaps.webp" alt="Dienstruilboek" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>Dienstruilboek</h4><p>Op welke dag je hebt geruild en wie wie nog een dienst schuldig is.</p></div></a>
+        <a class="mini reveal" href="features.html#attendance"><div class="pic"><img src="../assets/shots/en/06-realwage.webp" alt="Invalcheck" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>Invalcheck</h4><p>Voordat je voor iemand invalt, zie je hoeveel je extra verdient.</p></div></a>
+        <a class="mini reveal" href="features.html#more"><div class="pic"><img src="../assets/shots/en/08-moodbadge.webp" alt="Stemmingskaarten en prestaties" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>Stemmingskaarten en prestaties</h4><p>Op dagen met overwerk verschijnt een kaart die je met vrienden kunt delen.</p></div></a>
       </div>
     </div>
   </section>
@@ -278,6 +378,7 @@
         <h2>Veelgestelde vragen</h2>
       </div>
       <div class="faq reveal">
+        <details><summary>Wat is Meowshift?</summary><p>Meowshift is een rooster-app voor iPhone en Android, gemaakt voor iedereen die in diensten werkt. Rooster, wekker, overwerk en loon op één plek: je ziet op welke dagen je werkt, hoe laat je klaar bent en wat je deze maand ongeveer verdient.</p></details>
         <details><summary>Kost de proefperiode iets?</summary><p>Nee. Na het downloaden staan alle PRO-functies 7 dagen open, zonder betaling en zonder automatische afschrijving.</p></details>
         <details><summary>Wat gebeurt er na de 7 dagen?</summary><p>Daarna heb je een PRO-abonnement nodig om de app te blijven gebruiken; een versie die altijd gratis blijft, is er niet. Je gegevens blijven bewaard en zijn er allemaal weer zodra je een abonnement neemt.</p></details>
         <details><summary>Rekent de app met de regels van mijn werkgever?</summary><p>Ja. Bij het instellen vul je in wat bij jouw werkgever geldt: vakantiedagen, ziektedagen, betaaldag, uren per dag en hoe overwerk wordt betaald. De app rekent daarmee, en je kunt alles later aanpassen.</p></details>

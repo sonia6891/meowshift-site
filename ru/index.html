@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Meowshift: график смен｜Смены, переработки, зарплата</title>
-  <meta name="description" content="Работа и так выматывает — график оставь Мяу! Meowshift сделан для тех, кто работает по сменам: медсёстры, сиделки, сотрудники заводов и магазинов, охрана, гостиницы и рестораны, а также подработка. Внеси смены — и сразу видно, в какие дни работать, во сколько заканчиваешь и сколько примерно получишь в этом месяце.">
+  <meta name="description" content="Приложение для графика смен: медсёстры, заводы, магазины, охрана. Смены, будильник по графику, переработки, примерная зарплата и проверка расчётного листка.">
   <meta name="theme-color" content="#8b4e2d">
   <link rel="canonical" href="https://meowshift.pocketjoystudio.com/ru/">
   <link rel="alternate" hreflang="zh-Hant" href="https://meowshift.pocketjoystudio.com/">
@@ -30,7 +30,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Meowshift: график смен">
   <meta property="og:title" content="Meowshift: график смен｜Смены, переработки, зарплата">
-  <meta property="og:description" content="Работа и так выматывает — график оставь Мяу! Meowshift сделан для тех, кто работает по сменам: медсёстры, сиделки, сотрудники заводов и магазинов, охрана, гостиницы и рестораны, а также подработка. Внеси смены — и сразу видно, в какие дни работать, во сколько заканчиваешь и сколько примерно получишь в этом месяце.">
+  <meta property="og:description" content="Приложение для графика смен: медсёстры, заводы, магазины, охрана. Смены, будильник по графику, переработки, примерная зарплата и проверка расчётного листка.">
   <meta property="og:image" content="https://meowshift.pocketjoystudio.com/assets/img/og-ru.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -39,6 +39,106 @@
   <link rel="icon" href="../assets/img/favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
   <link rel="stylesheet" href="../assets/v2.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Meowshift: график смен",
+  "alternateName": "Meowshift",
+  "description": "Приложение для графика смен: медсёстры, заводы, магазины, охрана. Смены, будильник по графику, переработки, примерная зарплата и проверка расчётного листка.",
+  "url": "https://meowshift.pocketjoystudio.com/ru/",
+  "inLanguage": "ru",
+  "operatingSystem": "iOS, Android",
+  "applicationCategory": "BusinessApplication",
+  "image": "https://meowshift.pocketjoystudio.com/assets/img/icon-192.png",
+  "screenshot": "https://meowshift.pocketjoystudio.com/assets/shots/en/04-schedule.webp",
+  "downloadUrl": [
+    "https://apps.apple.com/app/id6817588985",
+    "https://play.google.com/store/apps/details?id=com.lumilab.meowwork&hl=ru"
+  ],
+  "sameAs": [
+    "https://apps.apple.com/app/id6817588985",
+    "https://play.google.com/store/apps/details?id=com.lumilab.meowwork&hl=ru"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "Pocket Joy Studio",
+    "url": "https://pocketjoystudio.com/"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Что такое Meowshift?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Meowshift — приложение для графика смен на iPhone и Android, для тех, кто работает по сменам. Смены, будильники, переработки и проверка расчётного листка в одном месте: видно, в какие дни работать, во сколько заканчиваешь и сколько примерно получишь в этом месяце."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Первые 7 дней платные?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Нет. 7 дней после установки открыты все функции PRO, без оплаты и без автоматического списания."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Что будет через 7 дней?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Чтобы пользоваться дальше, нужна подписка PRO; бесплатной версии для постоянного использования нет. Твои данные сохраняются, и после оформления подписки всё снова доступно."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Приложение учитывает правила моей работы?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ставки за переработку, ежегодный отпуск, больничные, день выплаты и рабочие часы ты задаёшь самостоятельно, как на твоей работе, а приложение считает по ним. Результаты приблизительные; окончательные цифры — в расчётном листке."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "У меня основная работа и подработка. Можно вести графики и зарплату отдельно?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Да. У каждой работы свои смены, день выплаты и настройки зарплаты. Смены, отметки и переработки ведутся отдельно, зарплата считается по каждой работе и потом складывается, а если часы накладываются, приложение предупредит."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Как работает проверка расчётного листка?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Сфотографируй листок или выбери снимок из галереи. AI считывает оклад, переработки и удержания, сверяет их построчно с тем, что приложение насчитало по твоему графику, и показывает, на сколько расходится и какая строка не сходится."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Чем будильник смен отличается от обычного?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Он идёт по графику: время подъёма ставится по завтрашней смене, в полный выходной будильник молчит, а в дни переработки может зазвонить раньше. Не нужно каждый вечер переставлять будильник."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Как отменить подписку?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Подписками управляют App Store и Google Play, отменить можно в любой момент в настройках подписок на телефоне."
+      }
+    }
+  ]
+}
+  </script>
   <style>
     /* Per-language additions: fonts and line wrapping (v2.css defaults to Traditional Chinese fonts) */
     :root { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
@@ -83,7 +183,7 @@
       </div>
       <div class="stage" aria-hidden="true">
         <div class="disc"></div>
-        <div class="phone"><img src="../assets/shots/en/01-wall.webp" alt="" width="540" height="1173"></div>
+        <div class="phone"><img src="../assets/shots/en/01-wall.webp" alt="Meowshift" width="540" height="1173"></div>
         <img class="cat" src="../assets/img/cat-tie.webp" alt="" width="420" height="505">
         <div class="sticker s1"><b>⏰</b>Будильник по графику смен</div>
         <div class="sticker s2"><b>💰</b>Переработки считаются сами</div>
@@ -200,9 +300,9 @@
         <h2>Небольшие, но удобные функции</h2>
       </div>
       <div class="minis">
-        <a class="mini reveal" href="features.html#attendance"><div class="pic"><img src="../assets/shots/en/07-swaps.webp" alt="" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>Учёт обменов сменами</h4><p>В какой день поменялись и кто кому должен смену — всё в одной книжке.</p></div></a>
-        <a class="mini reveal" href="features.html#pay"><div class="pic"><img src="../assets/shots/en/06-realwage.webp" alt="" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>Проверка подмены</h4><p>Прежде чем согласиться подменить коллегу, посмотри, сколько выйдет, с учётом времени на дорогу.</p></div></a>
-        <a class="mini reveal" href="features.html#more"><div class="pic"><img src="../assets/shots/en/08-moodbadge.webp" alt="" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>Карточки настроения и награды</h4><p>В дни переработки появляется карточка «Сегодня была переработка — ты молодец», ею можно поделиться с друзьями.</p></div></a>
+        <a class="mini reveal" href="features.html#attendance"><div class="pic"><img src="../assets/shots/en/07-swaps.webp" alt="Учёт обменов сменами" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>Учёт обменов сменами</h4><p>В какой день поменялись и кто кому должен смену — всё в одной книжке.</p></div></a>
+        <a class="mini reveal" href="features.html#pay"><div class="pic"><img src="../assets/shots/en/06-realwage.webp" alt="Проверка подмены" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>Проверка подмены</h4><p>Прежде чем согласиться подменить коллегу, посмотри, сколько выйдет, с учётом времени на дорогу.</p></div></a>
+        <a class="mini reveal" href="features.html#more"><div class="pic"><img src="../assets/shots/en/08-moodbadge.webp" alt="Карточки настроения и награды" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>Карточки настроения и награды</h4><p>В дни переработки появляется карточка «Сегодня была переработка — ты молодец», ею можно поделиться с друзьями.</p></div></a>
       </div>
     </div>
   </section>
@@ -281,6 +381,7 @@
         <h2>Частые вопросы</h2>
       </div>
       <div class="faq reveal">
+        <details><summary>Что такое Meowshift?</summary><p>Meowshift — приложение для графика смен на iPhone и Android, для тех, кто работает по сменам. Смены, будильники, переработки и проверка расчётного листка в одном месте: видно, в какие дни работать, во сколько заканчиваешь и сколько примерно получишь в этом месяце.</p></details>
         <details><summary>Первые 7 дней платные?</summary><p>Нет. 7 дней после установки открыты все функции PRO, без оплаты и без автоматического списания.</p></details>
         <details><summary>Что будет через 7 дней?</summary><p>Чтобы пользоваться дальше, нужна подписка PRO; бесплатной версии для постоянного использования нет. Твои данные сохраняются, и после оформления подписки всё снова доступно.</p></details>
         <details><summary>Приложение учитывает правила моей работы?</summary><p>Ставки за переработку, ежегодный отпуск, больничные, день выплаты и рабочие часы ты задаёшь самостоятельно, как на твоей работе, а приложение считает по ним. Результаты приблизительные; окончательные цифры — в расчётном листке.</p></details>

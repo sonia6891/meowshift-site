@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Meowshift: grafik zmian｜Grafik, nadgodziny, wypłata</title>
-  <meta name="description" content="Praca i tak męczy, grafik zostaw Miau! Meowshift jest dla osób pracujących na zmiany: pielęgniarek, opiekunów, pracowników fabryk i sklepów, ochrony, hotelarstwa i gastronomii, a także dorabiających. Wpisz zmiany i zobacz, w które dni pracujesz, o której kończysz i ile mniej więcej zarobisz w tym miesiącu.">
+  <meta name="description" content="Aplikacja do grafiku pracy zmianowej dla pielęgniarek, opiekunów, fabryk i sklepów: grafik zmian, budzik zmianowy, nadgodziny, wypłata i pasek wypłaty.">
   <meta name="theme-color" content="#8b4e2d">
   <link rel="canonical" href="https://meowshift.pocketjoystudio.com/pl/">
   <link rel="alternate" hreflang="zh-Hant" href="https://meowshift.pocketjoystudio.com/">
@@ -30,7 +30,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Meowshift: grafik zmian">
   <meta property="og:title" content="Meowshift: grafik zmian｜Grafik, nadgodziny, wypłata">
-  <meta property="og:description" content="Praca i tak męczy, grafik zostaw Miau! Meowshift jest dla osób pracujących na zmiany: pielęgniarek, opiekunów, pracowników fabryk i sklepów, ochrony, hotelarstwa i gastronomii, a także dorabiających. Wpisz zmiany i zobacz, w które dni pracujesz, o której kończysz i ile mniej więcej zarobisz w tym miesiącu.">
+  <meta property="og:description" content="Aplikacja do grafiku pracy zmianowej dla pielęgniarek, opiekunów, fabryk i sklepów: grafik zmian, budzik zmianowy, nadgodziny, wypłata i pasek wypłaty.">
   <meta property="og:image" content="https://meowshift.pocketjoystudio.com/assets/img/og-pl.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -39,6 +39,106 @@
   <link rel="icon" href="../assets/img/favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
   <link rel="stylesheet" href="../assets/v2.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Meowshift: grafik zmian",
+  "alternateName": "Meowshift",
+  "description": "Aplikacja do grafiku pracy zmianowej dla pielęgniarek, opiekunów, fabryk i sklepów: grafik zmian, budzik zmianowy, nadgodziny, wypłata i pasek wypłaty.",
+  "url": "https://meowshift.pocketjoystudio.com/pl/",
+  "inLanguage": "pl",
+  "operatingSystem": "iOS, Android",
+  "applicationCategory": "BusinessApplication",
+  "image": "https://meowshift.pocketjoystudio.com/assets/img/icon-192.png",
+  "screenshot": "https://meowshift.pocketjoystudio.com/assets/shots/en/04-schedule.webp",
+  "downloadUrl": [
+    "https://apps.apple.com/app/id6817588985",
+    "https://play.google.com/store/apps/details?id=com.lumilab.meowwork&hl=pl"
+  ],
+  "sameAs": [
+    "https://apps.apple.com/app/id6817588985",
+    "https://play.google.com/store/apps/details?id=com.lumilab.meowwork&hl=pl"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "Pocket Joy Studio",
+    "url": "https://pocketjoystudio.com/"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Czym jest Meowshift?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Meowshift to aplikacja do grafiku pracy zmianowej na iPhone’a i Androida. Grafik, budzik, nadgodziny i wypłata w jednym miejscu: widzisz, w które dni pracujesz, o której kończysz i ile mniej więcej zarobisz w tym miesiącu."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Czy okres próbny kosztuje?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nie. Po pobraniu przez 7 dni dostępne są wszystkie funkcje PRO, bez płatności i bez automatycznego obciążenia."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Co dzieje się po 7 dniach?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Potem do dalszego korzystania z aplikacji potrzebna jest subskrypcja PRO; nie ma wersji darmowej na zawsze. Dane zostają zapisane i po wykupieniu subskrypcji wszystko wraca."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Czy aplikacja liczy według zasad mojej firmy?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tak. Przy konfiguracji wpisujesz, co obowiązuje w twojej firmie: dni urlopu, dni chorobowe, dzień wypłaty, godziny pracy dziennie i sposób płacenia za nadgodziny. Aplikacja liczy według tego, a wszystko możesz później zmienić."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Etat i praca dorywcza: czy grafik i wypłatę da się prowadzić osobno?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tak. Każda praca ma własne zmiany, własny dzień wypłaty i własne ustawienia wynagrodzenia. Nadgodziny i nieobecności liczą się osobno, wypłata jest szacowana osobno, a potem sumowana. Gdy dwie prace nachodzą na siebie, aplikacja ostrzega wcześniej."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jak działa sprawdzanie paska wypłaty?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Zrób zdjęcie paska wypłaty albo wybierz obraz lub plik. AI odczytuje pensję zasadniczą, nadgodziny i potrącenia i porównuje je pozycja po pozycji z tym, co aplikacja oszacowała na podstawie grafiku. Widzisz, ile brakuje i która pozycja się nie zgadza."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Czym różni się od zwykłego budzika?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Budzik zmianowy działa według grafiku: ustawia godzinę pobudki według zmiany na następny dzień, w dni wolne milczy, a w dni z nadgodzinami może zadzwonić wcześniej. Przed snem nie trzeba niczego przestawiać."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jak anulować subskrypcję?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Subskrypcja działa przez App Store lub Google Play. Możesz ją anulować w każdej chwili w ustawieniach subskrypcji w telefonie."
+      }
+    }
+  ]
+}
+  </script>
 </head>
 <body>
   <header class="top" id="top">
@@ -77,7 +177,7 @@
       </div>
       <div class="stage" aria-hidden="true">
         <div class="disc"></div>
-        <div class="phone"><img src="../assets/shots/en/01-wall.webp" alt="" width="540" height="1173"></div>
+        <div class="phone"><img src="../assets/shots/en/01-wall.webp" alt="Meowshift" width="540" height="1173"></div>
         <img class="cat" src="../assets/img/cat-tie.webp" alt="" width="420" height="505">
         <div class="sticker s1"><b>⏰</b>Budzik według grafiku</div>
         <div class="sticker s2"><b>💰</b>Nadgodziny policzone</div>
@@ -198,9 +298,9 @@
         <h2>Inne przydatne drobiazgi</h2>
       </div>
       <div class="minis">
-        <a class="mini reveal" href="features.html#attendance"><div class="pic"><img src="../assets/shots/en/07-swaps.webp" alt="" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>Rejestr zamian</h4><p>Którego dnia była zamiana i kto komu jest winien zmianę.</p></div></a>
-        <a class="mini reveal" href="features.html#attendance"><div class="pic"><img src="../assets/shots/en/06-realwage.webp" alt="" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>Policz przed zastępstwem</h4><p>Zanim kogoś zastąpisz, zobacz, ile zarobisz więcej.</p></div></a>
-        <a class="mini reveal" href="features.html#more"><div class="pic"><img src="../assets/shots/en/08-moodbadge.webp" alt="" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>Karty nastroju i osiągnięcia</h4><p>W dni z nadgodzinami pojawia się karta, którą możesz wysłać znajomym.</p></div></a>
+        <a class="mini reveal" href="features.html#attendance"><div class="pic"><img src="../assets/shots/en/07-swaps.webp" alt="Rejestr zamian" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>Rejestr zamian</h4><p>Którego dnia była zamiana i kto komu jest winien zmianę.</p></div></a>
+        <a class="mini reveal" href="features.html#attendance"><div class="pic"><img src="../assets/shots/en/06-realwage.webp" alt="Policz przed zastępstwem" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>Policz przed zastępstwem</h4><p>Zanim kogoś zastąpisz, zobacz, ile zarobisz więcej.</p></div></a>
+        <a class="mini reveal" href="features.html#more"><div class="pic"><img src="../assets/shots/en/08-moodbadge.webp" alt="Karty nastroju i osiągnięcia" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>Karty nastroju i osiągnięcia</h4><p>W dni z nadgodzinami pojawia się karta, którą możesz wysłać znajomym.</p></div></a>
       </div>
     </div>
   </section>
@@ -278,6 +378,7 @@
         <h2>Częste pytania</h2>
       </div>
       <div class="faq reveal">
+        <details><summary>Czym jest Meowshift?</summary><p>Meowshift to aplikacja do grafiku pracy zmianowej na iPhone’a i Androida. Grafik, budzik, nadgodziny i wypłata w jednym miejscu: widzisz, w które dni pracujesz, o której kończysz i ile mniej więcej zarobisz w tym miesiącu.</p></details>
         <details><summary>Czy okres próbny kosztuje?</summary><p>Nie. Po pobraniu przez 7 dni dostępne są wszystkie funkcje PRO, bez płatności i bez automatycznego obciążenia.</p></details>
         <details><summary>Co dzieje się po 7 dniach?</summary><p>Potem do dalszego korzystania z aplikacji potrzebna jest subskrypcja PRO; nie ma wersji darmowej na zawsze. Dane zostają zapisane i po wykupieniu subskrypcji wszystko wraca.</p></details>
         <details><summary>Czy aplikacja liczy według zasad mojej firmy?</summary><p>Tak. Przy konfiguracji wpisujesz, co obowiązuje w twojej firmie: dni urlopu, dni chorobowe, dzień wypłaty, godziny pracy dziennie i sposób płacenia za nadgodziny. Aplikacja liczy według tego, a wszystko możesz później zmienić.</p></details>

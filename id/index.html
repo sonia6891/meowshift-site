@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Meowshift: Kalender Shift｜Jadwal, lembur, hari gajian</title>
-  <meta name="description" content="Kerja saja sudah capek, biar Meong yang urus jadwalnya! Meowshift dibuat untuk kamu yang kerja shift: perawat, caregiver, pekerja pabrik dan ritel, satpam, staf hotel dan restoran, juga pekerja paruh waktu. Masukkan shiftmu, lalu lihat hari apa kamu kerja, jam berapa pulang, dan kira-kira berapa gajimu bulan ini.">
+  <meta name="description" content="Aplikasi kalender shift untuk perawat, pabrik, ritel, satpam, dan hotel: jadwal shift, alarm shift, hitung lembur dan perkiraan gaji, cek slip gaji dari foto.">
   <meta name="theme-color" content="#8b4e2d">
   <link rel="canonical" href="https://meowshift.pocketjoystudio.com/id/">
   <link rel="alternate" hreflang="zh-Hant" href="https://meowshift.pocketjoystudio.com/">
@@ -30,7 +30,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Meowshift: Kalender Shift">
   <meta property="og:title" content="Meowshift: Kalender Shift｜Jadwal, lembur, hari gajian">
-  <meta property="og:description" content="Kerja saja sudah capek, biar Meong yang urus jadwalnya! Meowshift dibuat untuk kamu yang kerja shift: perawat, caregiver, pekerja pabrik dan ritel, satpam, staf hotel dan restoran, juga pekerja paruh waktu. Masukkan shiftmu, lalu lihat hari apa kamu kerja, jam berapa pulang, dan kira-kira berapa gajimu bulan ini.">
+  <meta property="og:description" content="Aplikasi kalender shift untuk perawat, pabrik, ritel, satpam, dan hotel: jadwal shift, alarm shift, hitung lembur dan perkiraan gaji, cek slip gaji dari foto.">
   <meta property="og:image" content="https://meowshift.pocketjoystudio.com/assets/img/og-id.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -39,6 +39,106 @@
   <link rel="icon" href="../assets/img/favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
   <link rel="stylesheet" href="../assets/v2.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Meowshift: Kalender Shift",
+  "alternateName": "Meowshift",
+  "description": "Aplikasi kalender shift untuk perawat, pabrik, ritel, satpam, dan hotel: jadwal shift, alarm shift, hitung lembur dan perkiraan gaji, cek slip gaji dari foto.",
+  "url": "https://meowshift.pocketjoystudio.com/id/",
+  "inLanguage": "id",
+  "operatingSystem": "iOS, Android",
+  "applicationCategory": "BusinessApplication",
+  "image": "https://meowshift.pocketjoystudio.com/assets/img/icon-192.png",
+  "screenshot": "https://meowshift.pocketjoystudio.com/assets/shots/en/04-schedule.webp",
+  "downloadUrl": [
+    "https://apps.apple.com/app/id6817588985",
+    "https://play.google.com/store/apps/details?id=com.lumilab.meowwork&hl=id"
+  ],
+  "sameAs": [
+    "https://apps.apple.com/app/id6817588985",
+    "https://play.google.com/store/apps/details?id=com.lumilab.meowwork&hl=id"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "Pocket Joy Studio",
+    "url": "https://pocketjoystudio.com/"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Meowshift itu aplikasi apa?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Meowshift adalah aplikasi kalender shift untuk iPhone dan Android, dibuat untuk pekerja shift. Jadwal shift, alarm, uang lembur, dan cek slip gaji ada di satu tempat, jadi kamu tahu hari apa masuk, jam berapa pulang, dan kira-kira dapat berapa bulan ini."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "7 hari pertama bayar nggak?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nggak. Selama 7 hari setelah diunduh, semua fitur PRO terbuka, tanpa bayar dan tanpa tagihan otomatis."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Setelah 7 hari gimana?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Untuk lanjut pakai, kamu perlu berlangganan PRO; tidak ada versi gratis untuk jangka panjang. Datamu tetap ada, dan setelah berlangganan semuanya bisa dipakai lagi."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Apakah aplikasi ini mengikuti aturan di tempat kerjaku?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Kamu atur sendiri pengali lembur, cuti tahunan, jatah sakit, tanggal gajian, dan jam kerja sesuai kantormu, lalu aplikasi menghitung dari situ. Hasilnya perkiraan; slip gaji yang jadi patokan akhir."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Aku punya kerja utama dan sampingan. Jadwal dan gajinya bisa dipisah?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Bisa. Tiap pekerjaan punya jenis shift, tanggal gajian, dan pengaturan gaji sendiri. Jadwal, absensi, dan lembur dicatat terpisah, gaji dihitung terpisah lalu dijumlahkan, dan kamu diingatkan kalau jamnya bentrok."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Cek slip gaji itu cara kerjanya gimana?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Foto slip gaji atau pilih foto yang sudah ada. AI membaca gaji pokok, uang lembur, dan potongan, membandingkannya per baris dengan hitungan aplikasi dari jadwalmu, lalu memberi tahu selisihnya berapa dan baris mana yang nggak cocok."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Alarm shift bedanya apa dengan alarm biasa?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Alarm ini ikut jadwal: jam bangun diatur dari shift besok, libur seharian nggak bunyi, dan di hari lembur bisa bunyi lebih awal, jadi kamu nggak perlu ubah alarm tiap malam."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Cara batal berlangganan?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Langganan dikelola App Store atau Google Play, jadi bisa dibatalkan kapan saja di pengaturan langganan HP-mu."
+      }
+    }
+  ]
+}
+  </script>
   <style>
     /* Per-language additions: fonts and line wrapping (v2.css defaults to Traditional Chinese fonts) */
     :root { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
@@ -83,7 +183,7 @@
       </div>
       <div class="stage" aria-hidden="true">
         <div class="disc"></div>
-        <div class="phone"><img src="../assets/shots/en/01-wall.webp" alt="" width="540" height="1173"></div>
+        <div class="phone"><img src="../assets/shots/en/01-wall.webp" alt="Meowshift" width="540" height="1173"></div>
         <img class="cat" src="../assets/img/cat-tie.webp" alt="" width="420" height="505">
         <div class="sticker s1"><b>⏰</b>Alarm ikut jadwal shift</div>
         <div class="sticker s2"><b>💰</b>Uang lembur dihitung otomatis</div>
@@ -200,9 +300,9 @@
         <h2>Fitur kecil yang praktis</h2>
       </div>
       <div class="minis">
-        <a class="mini reveal" href="features.html#attendance"><div class="pic"><img src="../assets/shots/en/07-swaps.webp" alt="" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>Buku tukar shift</h4><p>Tukar shift hari apa, siapa masih utang shift ke siapa, semua tercatat di satu buku.</p></div></a>
-        <a class="mini reveal" href="features.html#pay"><div class="pic"><img src="../assets/shots/en/06-realwage.webp" alt="" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>Cek sebelum gantikan shift</h4><p>Sebelum mau menggantikan shift teman, hitung dulu dapatnya berapa, waktu perjalanan juga dihitung.</p></div></a>
-        <a class="mini reveal" href="features.html#more"><div class="pic"><img src="../assets/shots/en/08-moodbadge.webp" alt="" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>Kartu mood dan pencapaian</h4><p>Di hari lembur muncul kartu “Hari ini lembur, kamu hebat”, dan bisa dibagikan ke teman.</p></div></a>
+        <a class="mini reveal" href="features.html#attendance"><div class="pic"><img src="../assets/shots/en/07-swaps.webp" alt="Buku tukar shift" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>Buku tukar shift</h4><p>Tukar shift hari apa, siapa masih utang shift ke siapa, semua tercatat di satu buku.</p></div></a>
+        <a class="mini reveal" href="features.html#pay"><div class="pic"><img src="../assets/shots/en/06-realwage.webp" alt="Cek sebelum gantikan shift" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>Cek sebelum gantikan shift</h4><p>Sebelum mau menggantikan shift teman, hitung dulu dapatnya berapa, waktu perjalanan juga dihitung.</p></div></a>
+        <a class="mini reveal" href="features.html#more"><div class="pic"><img src="../assets/shots/en/08-moodbadge.webp" alt="Kartu mood dan pencapaian" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>Kartu mood dan pencapaian</h4><p>Di hari lembur muncul kartu “Hari ini lembur, kamu hebat”, dan bisa dibagikan ke teman.</p></div></a>
       </div>
     </div>
   </section>
@@ -281,6 +381,7 @@
         <h2>Tanya jawab</h2>
       </div>
       <div class="faq reveal">
+        <details><summary>Meowshift itu aplikasi apa?</summary><p>Meowshift adalah aplikasi kalender shift untuk iPhone dan Android, dibuat untuk pekerja shift. Jadwal shift, alarm, uang lembur, dan cek slip gaji ada di satu tempat, jadi kamu tahu hari apa masuk, jam berapa pulang, dan kira-kira dapat berapa bulan ini.</p></details>
         <details><summary>7 hari pertama bayar nggak?</summary><p>Nggak. Selama 7 hari setelah diunduh, semua fitur PRO terbuka, tanpa bayar dan tanpa tagihan otomatis.</p></details>
         <details><summary>Setelah 7 hari gimana?</summary><p>Untuk lanjut pakai, kamu perlu berlangganan PRO; tidak ada versi gratis untuk jangka panjang. Datamu tetap ada, dan setelah berlangganan semuanya bisa dipakai lagi.</p></details>
         <details><summary>Apakah aplikasi ini mengikuti aturan di tempat kerjaku?</summary><p>Kamu atur sendiri pengali lembur, cuti tahunan, jatah sakit, tanggal gajian, dan jam kerja sesuai kantormu, lalu aplikasi menghitung dari situ. Hasilnya perkiraan; slip gaji yang jadi patokan akhir.</p></details>
