@@ -38,121 +38,318 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="../assets/img/favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
-  <link rel="stylesheet" href="../assets/style.css">
+  <link rel="stylesheet" href="../assets/v2.css">
+  <style>
+    /* Per-language additions: fonts and line wrapping (v2.css defaults to Traditional Chinese fonts) */
+    :root { font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", Meiryo, sans-serif; }
+    .hero h1 em { white-space: normal; }
+    .plan .price.t { font-size: 24px; letter-spacing: 0; margin: 14px 0 6px; }
+  </style>
 </head>
 <body>
-  <header class="top">
+  <header class="top" id="top">
     <div class="wrap">
-      <a class="brand" href="../ja/"><img src="../assets/img/icon-192.png" alt="" width="38" height="38"><span>にゃんシフト</span></a>
+      <a class="brand" href="./"><img src="../assets/img/icon-192.png" alt="" width="38" height="38"><span>にゃんシフト</span></a>
+      <nav class="nav" aria-label="メインメニュー">
+        <a href="features.html">機能</a>
+        <a href="#plans">プラン</a>
+        <a href="#faq">よくある質問</a>
+      </nav>
       <details class="langs">
         <summary aria-label="Language"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 12h18M12 2.8c2.6 2.6 3.8 5.7 3.8 9.2s-1.2 6.6-3.8 9.2c-2.6-2.6-3.8-5.7-3.8-9.2S9.4 5.4 12 2.8z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>日本語</summary>
         <nav class="menu" aria-label="Language"><a href="../" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh">繁體中文</a><a href="../zh-Hans/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-Hans">简体中文</a><a href="../en/" hreflang="en" lang="en" data-lang="en">English</a><a href="../ja/" hreflang="ja" lang="ja" data-lang="ja" aria-current="page">日本語</a><a href="../ko/" hreflang="ko" lang="ko" data-lang="ko">한국어</a><a href="../hi/" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a><a href="../vi/" hreflang="vi" lang="vi" data-lang="vi">Tiếng Việt</a><a href="../da/" hreflang="da" lang="da" data-lang="da">Dansk</a><a href="../ru/" hreflang="ru" lang="ru" data-lang="ru">Русский</a><a href="../id/" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a><a href="../tr/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a><a href="../de/" hreflang="de" lang="de" data-lang="de">Deutsch</a><a href="../fr/" hreflang="fr" lang="fr" data-lang="fr">Français</a><a href="../pl/" hreflang="pl" lang="pl" data-lang="pl">Polski</a><a href="../th/" hreflang="th" lang="th" data-lang="th">ไทย</a><a href="../it/" hreflang="it" lang="it" data-lang="it">Italiano</a><a href="../nl/" hreflang="nl" lang="nl" data-lang="nl">Nederlands</a><a href="../pt/" hreflang="pt-BR" lang="pt-BR" data-lang="pt">Português</a><a href="../es/" hreflang="es" lang="es" data-lang="es">Español</a></nav>
       </details>
+      <a class="btn red" href="#download">7日間無料</a>
     </div>
   </header>
 
+  <main>
   <section class="hero">
     <div class="wrap">
       <div>
-        <span class="eyebrow">にゃんシフト - シフト表・給料計算</span>
-        <h1>仕事だけでもう十分つかれる。シフトはにゃんにおまかせ！</h1>
-        <ul class="chips"><li>シフト管理</li><li>残業代</li><li>年収の壁</li><li>アラーム</li><li>給料日</li></ul>
+        <span class="pill"><i>🐾</i>シフト勤務の人のためのアプリ</span>
+        <h1>仕事だけでもう十分つかれる。<br><em>シフトはにゃんにおまかせ</em>！</h1>
+        <p class="lede">シフト表、アラーム、残業代、給与明細のチェックがひとつに。シフトを入れるだけで、いつ出勤か、何時に終わるか、今月だいたいいくらもらえるかがわかります。</p>
         <div class="cta">
-        <a class="store" href="https://apps.apple.com/app/id6817588985" rel="noopener" data-store="apple"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8s1.9.8 3.2.8c1.3 0 2.1-1.2 2.9-2.4.9-1.4 1.3-2.7 1.3-2.8-.1 0-2.4-.9-2.4-3.9zM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg><span><small>ダウンロード</small><b>App Store</b></span></a>
+          <a class="store" href="https://apps.apple.com/app/id6817588985" rel="noopener" data-store="apple"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8s1.9.8 3.2.8c1.3 0 2.1-1.2 2.9-2.4.9-1.4 1.3-2.7 1.3-2.8-.1 0-2.4-.9-2.4-3.9zM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg><span><small>ダウンロード</small><b>App Store</b></span></a>
         <a class="store" href="https://play.google.com/store/apps/details?id=com.lumilab.meowwork&amp;hl=ja" rel="noopener" data-store="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34A853" d="M3.6 2.2 13.8 12 3.6 21.8c-.4-.2-.6-.6-.6-1.1V3.3c0-.5.2-.9.6-1.1z"/><path fill="#FBBC04" d="m17.2 8.6 3.4 2c.9.5.9 1.8 0 2.3l-3.4 2L13.8 12z"/><path fill="#4285F4" d="M3.6 2.2c.3-.2.8-.2 1.2 0l12.4 6.4-3.4 3.4z"/><path fill="#EA4335" d="m13.8 12 3.4 3.4-12.4 6.4c-.4.2-.9.2-1.2 0z"/></svg><span><small>ダウンロード</small><b>Google Play</b></span></a>
+        </div>
+        <ul class="note">
+          <li><svg class="ico" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>最初の7日間は PRO 全機能を無料で</li>
+          <li><svg class="ico" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>支払い不要・自動課金なし</li>
+          <li><svg class="ico" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>iPhone・Android</li>
+        </ul>
+        <p class="jump"><a href="#all">どんな機能があるか見てみる ↓</a></p>
       </div>
-        <p class="gift">🎁 ダウンロード後、最初の7日間は PRO 全機能開放</p>
-      </div>
-      <div class="stage">
-        <img class="poster" src="../assets/shots/ja/01-wall.webp" alt="" width="540" height="1173">
+      <div class="stage" aria-hidden="true">
+        <div class="disc"></div>
+        <div class="phone"><img src="../assets/shots/ja/01-wall.webp" alt="" width="540" height="1173"></div>
         <img class="cat" src="../assets/img/cat-tie.webp" alt="" width="420" height="505">
+        <div class="sticker s1"><b>⏰</b>シフトに合わせてアラーム</div>
+        <div class="sticker s2"><b>💰</b>残業代を自動で試算</div>
+        <div class="sticker s3"><b>🧾</b>給与明細を項目ごとに照合</div>
       </div>
     </div>
   </section>
 
-  <section class="block" id="about">
+  <div class="who">
     <div class="wrap">
-      <h2>どんなアプリ？</h2>
-      <div class="what"><img src="../assets/img/cat-peek.webp" alt="" width="360" height="251" loading="lazy"><p>にゃんシフトは、看護師・介護・工場・警備・飲食・販売・アルバイトなど、シフト勤務で働く人のためのアプリです。シフトを入れるだけで、いつ出勤か、何時に終わるか、今月だいたいいくらもらえるかがわかります。</p></div>
+      <span>シフト勤務で働く人のために</span>
+      <ul><li>看護師</li><li>介護</li><li>工場</li><li>警備</li><li>飲食</li><li>販売</li><li>アルバイト</li></ul>
     </div>
-  </section>
+  </div>
 
-  <section class="block alt" id="features">
+  <section class="block night" id="all">
     <div class="wrap">
-      <h2>おもな機能</h2>
-      <div class="grid">
-        <div class="card"><img src="../assets/img/feat-schedule.jpg" alt="" width="640" height="400" loading="lazy"><div class="body"><h3>シフト表</h3><ul><li>早番／遅番／夜勤／休みをカレンダーにまとめて入力。2勤2休・4組3交替・2-2-3・週休2日をそのまま使えるほか、会社のルールに合わせて自由に作れます</li><li>日ごとに出勤・退勤の時刻を変えられ、どの日も個別に時間を変更できます。半休や時間単位の休みも記録</li><li>複数の日をまとめて選んで一括入力（元に戻すこともできます）</li></ul></div></div>
-        <div class="card"><img src="../assets/img/feat-pay.jpg" alt="" width="640" height="400" loading="lazy"><div class="body"><h3>給料</h3><ul><li>月給・時給・アルバイトに対応。勤務時間はシフトから自動で集計</li><li>複数の仕事をそれぞれ計算。給料日もそれぞれで、入金カレンダーでまとめて確認</li><li>労働基準法にそって時間外・深夜・法定休日の割増を試算。会社独自の割増率にも切り替えられます</li></ul></div></div>
-        <div class="card"><img src="../assets/img/feat-leave.jpg" alt="" width="640" height="400" loading="lazy"><div class="body"><h3>有給休暇</h3><ul><li>入社日から法定の付与日数を自動計算。ほかの休みも記録でき、残りは自動で更新</li><li>有給の期限が切れる前にお知らせ</li></ul></div></div>
-        <div class="card"><img src="../assets/img/feat-day.jpg" alt="" width="640" height="400" loading="lazy"><div class="body"><h3>毎日をラクに</h3><ul><li><b>シフトアラーム</b>：早番・遅番・夜勤ごとに設定でき、休みの日は鳴りません</li><li><b>自分だけのにゃんアシスタント</b>：名前をつけて、声でも文字でも、ひとことでシフト・休み・残業・出退勤時刻を変更。仕事や気分の話し相手にもなります</li><li><b>シフト貸し借り帳</b>：どの日を交換したか、誰とシフトを貸し借りしているか、1冊でまとめて記録</li></ul></div></div>
+      <div class="head reveal">
+        <h2>どんなことができる？</h2>
+        <p>気になるところをタップすると、画面と説明が見られます。</p>
       </div>
+      <div class="hub reveal">
+        <a href="features.html#schedule"><b>📅</b><strong>シフト</strong><span>勤務の種類、まとめて入力、重なりのお知らせ</span></a>
+        <a href="features.html#attendance"><b>🗓️</b><strong>勤怠と休み</strong><span>残業と休みを記録、有給の残りも自動で</span></a>
+        <a href="features.html#pay"><b>💰</b><strong>給料</strong><span>試算、給与明細の照合、書き出し</span></a>
+        <a href="features.html#assistant"><b>💬</b><strong>にゃんアシスタント</strong><span>ひとことで残業・休み・シフト変更を記録</span></a>
+        <a href="features.html#alarm"><b>⏰</b><strong>アラームとウィジェット</strong><span>シフトどおりに鳴る、ホーム画面で今日の勤務</span></a>
+        <a href="features.html#more"><b>☁️</b><strong>同期とバックアップ</strong><span>機種変更してもそのまま続きから</span></a>
+        <a href="features.html#schedule"><b>💼</b><strong>かけもち</strong><span>仕事ごとに給料も給料日も別々に</span></a>
+        <a href="features.html#pay"><b>🧾</b><strong>給与明細チェック</strong><span>明細を撮るだけで項目ごとに照合</span></a>
+      </div>
+      <div class="center"><a class="btn red big" href="features.html">すべての機能を見る →</a></div>
     </div>
   </section>
 
-  <section class="block" id="screens">
+  <section class="block" id="features">
     <div class="wrap">
-      <h2>アプリの画面</h2>
-      <div class="shots">
-        <img src="../assets/shots/ja/01-wall.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/ja/02-chat.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/ja/03-reconcile.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/ja/04-schedule.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/ja/05-jobs.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/ja/06-realwage.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/ja/07-swaps.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/ja/08-moodbadge.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/ja/09-wakeup.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/ja/10-proopen.webp" alt="" width="540" height="1173" loading="lazy">
+      <div class="head reveal">
+        <h2>仕事で使うものは、ぜんぶここに</h2>
+        <p>シフト表をトークで探したり、残業代を電卓で計算したりしなくて大丈夫。</p>
+      </div>
+
+      <article class="feat reveal">
+        <div class="shot"><img src="../assets/shots/ja/04-schedule.webp" alt="シフト表の画面：早番・遅番・夜勤を入れたカレンダー" width="540" height="1173" loading="lazy"></div>
+        <div>
+          <span class="tag"><b>📅</b>シフト表</span>
+          <h3>毎日時間がちがっても、<br><span>ちゃんと組める</span></h3>
+          <ul class="checks">
+            <li>4組3交替・2勤2休・2-2-3・週休2日をそのまま使える</li>
+            <li>複数の日を指でなぞって、同じシフトをまとめて入力。元に戻すこともできます</li>
+            <li>どの日も時間を個別に変更でき、半休や時間単位の休みも記録</li>
+          </ul>
+          <a class="more" href="features.html#schedule">シフトの機能をすべて見る →</a>
+        </div>
+      </article>
+      <article class="feat flip c2 reveal">
+        <div class="shot"><img src="../assets/shots/ja/02-chat.webp" alt="にゃんアシスタントの画面：ひとことでシフトを変更" width="540" height="1173" loading="lazy"></div>
+        <div>
+          <span class="tag"><b>💬</b>にゃんアシスタント</span>
+          <h3>ひとこと言えば、<br><span>シフトに入る</span></h3>
+          <ul class="checks">
+            <li>文字でも声でも、残業・休み・シフト変更・予定を記録</li>
+            <li>「次の給料日はいつ？」「今月の残業は何時間？」にも答えます</li>
+            <li>変更はかならず先に確認。OK を押すまで保存しません</li>
+          </ul>
+          <a class="more" href="features.html#assistant">にゃんアシスタントでできること →</a>
+        </div>
+      </article>
+      <article class="feat c3 reveal">
+        <div class="shot"><img src="../assets/shots/ja/03-reconcile.webp" alt="給与明細の照合画面：足りない残業代を見つける" width="540" height="1173" loading="lazy"></div>
+        <div>
+          <span class="tag"><b>🧾</b>給与明細チェック</span>
+          <h3>残業代、足りてる？<br><span>にゃんが見つけます</span></h3>
+          <ul class="checks">
+            <li>給与明細を撮るだけで、基本給・残業代・控除を項目ごとに照合</li>
+            <li>いくら違うか、どの項目が合わないかをそのまま表示</li>
+            <li>労働基準法にそって時間外・深夜・法定休日の割増を試算</li>
+          </ul>
+          <a class="more" href="features.html#pay">給料の機能をすべて見る →</a>
+        </div>
+      </article>
+      <article class="feat flip c4 reveal">
+        <div class="shot"><img src="../assets/shots/ja/05-jobs.webp" alt="かけもちの画面：2つの仕事の給料と入金日" width="540" height="1173" loading="lazy"></div>
+        <div>
+          <span class="tag"><b>💼</b>かけもち</span>
+          <h3>仕事をかけもちしても、<br><span>給料は別々に計算</span></h3>
+          <ul class="checks">
+            <li>本業と副業で、それぞれのシフト・給料日・給料の設定</li>
+            <li>2つの仕事の時間が重なったら、先にお知らせ</li>
+            <li>入金カレンダーで、いつお金が入るかひと目でわかる</li>
+          </ul>
+          <a class="more" href="features.html#schedule">かけもちの使い方を見る →</a>
+        </div>
+      </article>
+      <article class="feat c2 reveal">
+        <div class="shot"><img src="../assets/shots/ja/09-wakeup.webp" alt="シフトアラームの画面：早番・遅番・夜勤ごとの起床時間" width="540" height="1173" loading="lazy"></div>
+        <div>
+          <span class="tag"><b>⏰</b>シフトアラーム</span>
+          <h3>出勤前に、<br><span>にゃんが起こします</span></h3>
+          <ul class="checks">
+            <li>翌日が早番なら早く、夜勤なら遅く。寝る前にアラームを変えなくていい</li>
+            <li>1日休みの日は鳴らず、残業の日は早めに鳴らすこともできます</li>
+            <li>ウィジェットや Apple Watch でも今日のシフトを確認</li>
+          </ul>
+          <a class="more" href="features.html#alarm">アラームとウィジェットを見る →</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="block alt" id="extras">
+    <div class="wrap">
+      <div class="head reveal">
+        <h2>ほかにも便利な機能</h2>
+      </div>
+      <div class="minis">
+        <a class="mini reveal" href="features.html#attendance"><div class="pic"><img src="../assets/shots/ja/07-swaps.webp" alt="" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>シフト貸し借り帳</h4><p>どの日を交換したか、誰とシフトを貸し借りしているか、1冊でまとめて記録。</p></div></a>
+        <a class="mini reveal" href="features.html#pay"><div class="pic"><img src="../assets/shots/ja/06-realwage.webp" alt="" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>代わる前に計算</h4><p>シフトを代わる前に、通勤時間も入れて、いくらになるか計算できます。</p></div></a>
+        <a class="mini reveal" href="features.html#more"><div class="pic"><img src="../assets/shots/ja/08-moodbadge.webp" alt="" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>気分カードと実績</h4><p>残業した日は「今日も残業おつかれさま」の動くカードが出て、友だちにシェアできます。</p></div></a>
       </div>
     </div>
   </section>
 
   <section class="block alt" id="plans">
     <div class="wrap">
-      <h2>無料版と PRO</h2>
-      <p class="giftbox">🎁 ダウンロード後、最初の7日間は PRO 全機能開放：PRO のすべての機能を7日間無料で使えます。支払いは不要で、自動で課金されることもありません。7日後も基本機能は無料で使い続けられ、にゃんシフト PRO のサブスクリプションに登録することもできます。</p>
-      <div class="plans">
-        <div class="plan"><h3>無料版</h3><ul><li>仕事1つ、今月と来月のシフト、シフトアラーム、今月の見込み総額、給料日前日のお知らせ、残業の気分カード</li><li>データはそのまま残り、PRO にアップグレードするとすべて引き継がれます</li></ul></div>
-        <div class="plan pro"><img class="jump" src="../assets/img/cat-jump.webp" alt="" width="260" height="370" loading="lazy"><h3>にゃんシフト PRO（サブスクリプション）</h3><ul><li>にゃんアシスタント</li><li>2つ目以降の仕事、期間の制限なしのシフト作成</li><li>残業代の内訳、控除と手取り、1日あたりの収入</li><li><b>収入の壁レーダー</b>：扶養や所得税の壁まで、あと何シフトかを試算。超えそうなときはホームでお知らせ</li><li>給与明細を撮影またはアップロードして読み取り、項目ごとに照合。支給の不足や控除の取りすぎを見つけます。過去の給与の照合、月ごとの比較も</li><li>照合では、少なく支払われているかもしれない所をお知らせ。合わなかった明細の項目は自分で追加でき、履歴と書き出しにも残ります</li><li>有給と休暇の残り、期限のお知らせ</li><li>ウィジェット、Apple Watch、Dynamic Islandとロック画面のリアルタイムカウントダウン<span class="os">iOS</span></li><li>実績（シフト・休み・残業の記録で増える）、貯金目標、にゃんの年間ふりかえり</li><li>年間給料グラフ、連休マジック、シフトを代わる前の収入計算</li><li>シフト表を画像で共有、PDFで保存。給与レポートのPDF／Excel書き出し</li><li>クラウド同期と自動バックアップ</li></ul></div>
+      <div class="head reveal">
+        <h2>まずは7日間無料。気に入ったら登録</h2>
+        <p>7日間は PRO の全機能が使えて、支払いは不要です。</p>
       </div>
-      <p class="fine">価格は地域によって異なり、App Store・Google Play に表示される金額が正式な価格です。サブスクリプションは自動更新で、ストアでいつでも解約できます。<br>試算結果は目安です。実際の給与は会社の給与明細をご確認ください。</p>
+      <div class="plans">
+        <div class="plan reveal">
+          <h3>最初の7日間は無料</h3>
+          <div class="price">無料</div>
+          <p class="sub">ダウンロードすると自動で始まります</p>
+          <ul class="checks">
+            <li>PRO の全機能を7日間使える</li>
+            <li>支払い不要・自動課金なし</li>
+            <li>7日後は PRO に登録すると続けて使えます。データはそのまま残ります</li>
+          </ul>
+          <a class="btn ghost" href="#download">無料でダウンロード</a>
+        </div>
+        <div class="plan reveal">
+          <h3>PRO 月額</h3>
+          <div class="price t">毎月払い</div>
+          <p class="sub">ストアでいつでも解約できます</p>
+          <ul class="checks">
+            <li>にゃんアシスタント、給与明細の撮影チェック</li>
+            <li>かけもち、期間の制限なしのシフト作成</li>
+            <li>有給の残り、ウィジェット、Apple Watch</li>
+            <li>クラウド同期と自動バックアップ</li>
+          </ul>
+          <a class="btn ghost" href="#download">無料で始める</a>
+        </div>
+        <div class="plan best reveal">
+          <span class="flag">月あたりおトク</span>
+          <img class="cat" src="../assets/img/cat-jump.webp" alt="" width="260" height="370" loading="lazy">
+          <h3>PRO 年額</h3>
+          <div class="price t">年に1回払い</div>
+          <p class="sub">機能は月額と同じで、月あたりの料金が安くなります</p>
+          <ul class="checks">
+            <li>にゃんアシスタント、給与明細の撮影チェック</li>
+            <li>かけもち、期間の制限なしのシフト作成</li>
+            <li>有給の残り、ウィジェット、Apple Watch</li>
+            <li>クラウド同期と自動バックアップ</li>
+          </ul>
+          <a class="btn red" href="#download">無料で始める</a>
+        </div>
+      </div>
+      <div class="seats reveal">
+        <img src="../assets/img/cat-hug.webp" alt="" width="220" height="396" loading="lazy">
+        <div><h4>ふたりプラン</h4><p>ふたりで PRO を使えます。</p></div>
+        <div><h4>ファミリープラン（4人）</h4><p>家族みんなで PRO を使えます。</p></div>
+      </div>
+      <p class="fine">価格は地域によって異なり、App Store・Google Play に表示される金額が正式な価格です。サブスクリプションは自動更新で、ストアでいつでも解約できます。<br>給料と休みの整理・試算をするアプリで、試算結果は目安です。所得税・住民税は試算に含まれません。実際の給与は会社の給与明細と契約をご確認ください。</p>
     </div>
   </section>
 
   <section class="block" id="privacy">
     <div class="wrap">
-      <h2>データはあなたのもの</h2>
-      <div class="trust"><div><span>📱</span>シフト・給料・休みの記録は、まずあなたのスマホに保存</div><div><span>☁️</span>クラウド同期は PRO で、自分でオンにしたときだけ</div><div><span>👋</span>ログインしなくても使い始められます</div><div><span>🗑️</span>アカウントはアプリからいつでも完全に削除できます</div></div>
+      <div class="head reveal">
+        <h2>データはあなたのもの</h2>
+      </div>
+      <div class="trust reveal">
+        <div><b>📱</b><strong>まずスマホに保存</strong><span>シフト・給料・休みの記録は、あなたの手元にあります。</span></div>
+        <div><b>☁️</b><strong>オンにしたときだけアップロード</strong><span>クラウド同期は PRO の機能で、自分でオンにします。</span></div>
+        <div><b>👋</b><strong>ログインなしで使える</strong><span>ダウンロードして開けば、すぐシフトを入れられます。</span></div>
+        <div><b>🗑️</b><strong>いつでもアカウント削除</strong><span>アプリからアカウントとデータを完全に削除できます。</span></div>
+      </div>
     </div>
   </section>
 
-  <section class="block end" id="download">
+  <section class="block alt" id="faq">
+    <div class="wrap">
+      <div class="head reveal">
+        <h2>よくある質問</h2>
+      </div>
+      <div class="faq reveal">
+        <details><summary>最初の7日間はお金がかかりますか？</summary><p>かかりません。ダウンロードから7日間は PRO の全機能が使えて、支払いは不要、自動で課金されることもありません。</p></details>
+        <details><summary>7日間が終わったらどうなりますか？</summary><p>続けて使うには PRO への登録が必要です。ずっと無料で使える版はありません。データはそのまま残り、登録するとすべて引き継がれます。</p></details>
+        <details><summary>日本の労働基準法にそって計算できますか？</summary><p>はい。時間外・深夜・法定休日の割増、入社日からの有給の付与日数、締め日と給料日の設定に対応しています。会社で実際にもらっている有給の日数が違うときは、今期の日数を自分で直せます。試算は目安なので、実際の給与は給与明細をご確認ください。</p></details>
+        <details><summary>本業と副業、シフトと給料を分けて計算できますか？</summary><p>できます。仕事ごとに勤務の種類・給料日・給料の設定があり、シフト・勤怠・残業は別々に記録、給料も別々に試算してから合計を確認できます。2つの仕事の時間が重なるとお知らせします。</p></details>
+        <details><summary>給与明細の照合はどういう仕組みですか？</summary><p>給与明細を撮影するか、写真から選ぶと、AI が基本給・残業代・控除などの項目を読み取り、シフトから試算した金額と項目ごとに比べて、いくら違うか、どの項目が合わないかを教えます。</p></details>
+        <details><summary>シフトアラームは普通のアラームと何が違いますか？</summary><p>シフトにそって動きます。翌日のシフトに合わせて起きる時間が決まり、1日休みの日は鳴らず、残業の日は早めに鳴らすこともできるので、毎晩アラームを変えなくて大丈夫です。</p></details>
+        <details><summary>サブスクリプションはどうやって解約しますか？</summary><p>App Store または Google Play で管理されているので、スマホのサブスクリプション設定からいつでも解約できます。</p></details>
+      </div>
+      <div class="center"><a class="more" href="features.html">すべての機能を見る →</a></div>
+    </div>
+  </section>
+
+  <section class="end" id="download">
     <div class="wrap">
       <img class="icon" src="../assets/img/icon-192.png" alt="" width="96" height="96">
-      <h2>にゃんシフト - シフト表・給料計算</h2>
-      <p class="sub">シフト管理・残業代・年収の壁・アラーム・給料日</p>
+      <h2>今日から、シフトはにゃんにおまかせ</h2>
+      <p>最初の7日間は PRO 全機能を無料で。支払い不要・自動課金なし。</p>
       <div class="cta">
         <a class="store" href="https://apps.apple.com/app/id6817588985" rel="noopener" data-store="apple"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8s1.9.8 3.2.8c1.3 0 2.1-1.2 2.9-2.4.9-1.4 1.3-2.7 1.3-2.8-.1 0-2.4-.9-2.4-3.9zM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg><span><small>ダウンロード</small><b>App Store</b></span></a>
         <a class="store" href="https://play.google.com/store/apps/details?id=com.lumilab.meowwork&amp;hl=ja" rel="noopener" data-store="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34A853" d="M3.6 2.2 13.8 12 3.6 21.8c-.4-.2-.6-.6-.6-1.1V3.3c0-.5.2-.9.6-1.1z"/><path fill="#FBBC04" d="m17.2 8.6 3.4 2c.9.5.9 1.8 0 2.3l-3.4 2L13.8 12z"/><path fill="#4285F4" d="M3.6 2.2c.3-.2.8-.2 1.2 0l12.4 6.4-3.4 3.4z"/><path fill="#EA4335" d="m13.8 12 3.4 3.4-12.4 6.4c-.4.2-.9.2-1.2 0z"/></svg><span><small>ダウンロード</small><b>Google Play</b></span></a>
       </div>
     </div>
+    <img class="cat2" src="../assets/img/cat-peek.webp" alt="" width="360" height="251" loading="lazy">
     <img class="cat" src="../assets/img/cat-wave.webp" alt="" width="300" height="416" loading="lazy">
   </section>
+  </main>
 
   <footer>
     <div class="wrap">
-      <nav>
-        <a href="../privacy-ja.html">プライバシーポリシー</a>
-        <a href="../terms-ja.html">利用規約</a>
-        <a href="../support-ja.html">サポートに連絡</a>
-      </nav>
-      <span>© 2026 <a href="https://pocketjoystudio.com/" rel="noopener">Pocket Joy Studio</a></span>
+      <div>
+        <div class="brandf"><img src="../assets/img/icon-192.png" alt="" width="34" height="34">にゃんシフト</div>
+        <p>シフト管理・アラーム・残業代・給料の試算</p>
+      </div>
+      <div><h5>アプリ</h5><a href="features.html">機能一覧</a><a href="#plans">プランと価格</a><a href="#faq">よくある質問</a></div>
+      <div><h5>サポート</h5><a href="../support-ja.html">サポートに連絡</a><a href="../privacy-ja.html">プライバシーポリシー</a><a href="../terms-ja.html">利用規約</a></div>
+      <div><h5>そのほか</h5><a href="#privacy">データについて</a><a href="https://pocketjoystudio.com/" rel="noopener">Pocket Joy Studio</a></div>
+      <div class="copy"><span>最新バージョン v3.1.4・2026-12-10 更新</span><span>© 2026 <a href="https://pocketjoystudio.com/" rel="noopener">Pocket Joy Studio</a></span></div>
     </div>
   </footer>
+
+  <div class="dock" id="dock">
+    <img src="../assets/img/icon-192.png" alt="" width="40" height="40">
+    <div><strong>にゃんシフト</strong><span>PRO 全機能が7日間無料</span></div>
+    <a class="btn red" id="dockbtn" href="#download">無料でダウンロード</a>
+  </div>
+
   <script>
-    document.querySelectorAll('[data-lang]').forEach(function (a) {
-      a.addEventListener('click', function () { try { localStorage.setItem('meowshift-lang', a.getAttribute('data-lang')); } catch (e) {} });
-    });
+    (function () {
+      document.querySelectorAll('[data-lang]').forEach(function (a) {
+        a.addEventListener('click', function () { try { localStorage.setItem('meowshift-lang', a.getAttribute('data-lang')); } catch (e) {} });
+      });
+      var top = document.getElementById('top'), dock = document.getElementById('dock'), hero = document.querySelector('.hero, .fhero'), end = document.getElementById('download');
+      var ua = navigator.userAgent || '', btn = document.getElementById('dockbtn');
+      var a = document.querySelector('[data-store="apple"]'), p = document.querySelector('[data-store="play"]');
+      if (/iPhone|iPad|iPod/.test(ua) && a) btn.href = a.href; else if (/Android/.test(ua) && p) btn.href = p.href;
+      function onScroll() {
+        var y = window.scrollY;
+        top.classList.toggle('scrolled', y > 8);
+        if (dock && hero && end) {
+          var past = y > hero.offsetHeight - 80, atEnd = end.getBoundingClientRect().top < window.innerHeight;
+          dock.classList.toggle('show', past && !atEnd);
+        }
+      }
+      window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+      if ('IntersectionObserver' in window) {
+        var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }); }, { rootMargin: '0px 0px -8% 0px' });
+        document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
+      } else { document.querySelectorAll('.reveal').forEach(function (el) { el.classList.add('in'); }); }
+    })();
   </script>
 </body>
 </html>
