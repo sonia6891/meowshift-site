@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Meowshift: ตารางกะ｜ตารางกะ ค่าโอที วันเงินเดือน</title>
-  <meta name="description" content="แค่ทำงานก็เหนื่อยพอแล้ว เรื่องตารางกะยกให้เหมียวจัดการ! Meowshift ทำมาเพื่อคนทำงานเป็นกะ ทั้งพยาบาล ผู้ดูแล พนักงานโรงงานและร้านค้า รปภ. พนักงานโรงแรมหรือร้านอาหาร และคนทำงานพาร์ทไทม์ ใส่กะแล้วก็รู้ว่าวันไหนทำงาน เลิกงานกี่โมง และเดือนนี้จะได้เงินประมาณเท่าไร">
+  <meta name="description" content="แอปตารางกะสำหรับคนทำงานเป็นกะ ทั้งพยาบาล โรงงาน ร้านค้า รปภ. ลงตารางเวร นาฬิกาปลุกตามกะ คำนวณค่าโอทีและเงินเดือนโดยประมาณ ตรวจสลิปจากรูปถ่าย">
   <meta name="theme-color" content="#8b4e2d">
   <link rel="canonical" href="https://meowshift.pocketjoystudio.com/th/">
   <link rel="alternate" hreflang="zh-Hant" href="https://meowshift.pocketjoystudio.com/">
@@ -30,7 +30,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Meowshift: ตารางกะ">
   <meta property="og:title" content="Meowshift: ตารางกะ｜ตารางกะ ค่าโอที วันเงินเดือน">
-  <meta property="og:description" content="แค่ทำงานก็เหนื่อยพอแล้ว เรื่องตารางกะยกให้เหมียวจัดการ! Meowshift ทำมาเพื่อคนทำงานเป็นกะ ทั้งพยาบาล ผู้ดูแล พนักงานโรงงานและร้านค้า รปภ. พนักงานโรงแรมหรือร้านอาหาร และคนทำงานพาร์ทไทม์ ใส่กะแล้วก็รู้ว่าวันไหนทำงาน เลิกงานกี่โมง และเดือนนี้จะได้เงินประมาณเท่าไร">
+  <meta property="og:description" content="แอปตารางกะสำหรับคนทำงานเป็นกะ ทั้งพยาบาล โรงงาน ร้านค้า รปภ. ลงตารางเวร นาฬิกาปลุกตามกะ คำนวณค่าโอทีและเงินเดือนโดยประมาณ ตรวจสลิปจากรูปถ่าย">
   <meta property="og:image" content="https://meowshift.pocketjoystudio.com/assets/img/og-th.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -38,121 +38,419 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="../assets/img/favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
-  <link rel="stylesheet" href="../assets/style.css">
+  <link rel="stylesheet" href="../assets/v2.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Meowshift: ตารางกะ",
+  "alternateName": "Meowshift",
+  "description": "แอปตารางกะสำหรับคนทำงานเป็นกะ ทั้งพยาบาล โรงงาน ร้านค้า รปภ. ลงตารางเวร นาฬิกาปลุกตามกะ คำนวณค่าโอทีและเงินเดือนโดยประมาณ ตรวจสลิปจากรูปถ่าย",
+  "url": "https://meowshift.pocketjoystudio.com/th/",
+  "inLanguage": "th",
+  "operatingSystem": "iOS, Android",
+  "applicationCategory": "BusinessApplication",
+  "image": "https://meowshift.pocketjoystudio.com/assets/img/icon-192.png",
+  "screenshot": "https://meowshift.pocketjoystudio.com/assets/shots/en/04-schedule.webp",
+  "downloadUrl": [
+    "https://apps.apple.com/app/id6817588985",
+    "https://play.google.com/store/apps/details?id=com.lumilab.meowwork&hl=th"
+  ],
+  "sameAs": [
+    "https://apps.apple.com/app/id6817588985",
+    "https://play.google.com/store/apps/details?id=com.lumilab.meowwork&hl=th"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "Pocket Joy Studio",
+    "url": "https://pocketjoystudio.com/"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Meowshift คือแอปอะไร",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Meowshift คือแอปตารางกะบน iPhone และ Android สำหรับคนทำงานเป็นกะ ตารางกะ นาฬิกาปลุก ค่าโอที และการตรวจสลิปเงินเดือนอยู่ในที่เดียว ใส่กะแล้วก็รู้ว่าวันไหนทำงาน เลิกงานกี่โมง และเดือนนี้จะได้เงินประมาณเท่าไร"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "7 วันแรกต้องจ่ายเงินไหม",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ไม่ต้อง หลังดาวน์โหลด 7 วันแรกใช้ฟีเจอร์ PRO ได้ทั้งหมด ไม่ต้องจ่ายเงิน และไม่มีการตัดเงินอัตโนมัติ"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "ครบ 7 วันแล้วจะเป็นอย่างไร",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ถ้าจะใช้ต่อต้องสมัคร PRO ไม่มีเวอร์ชันฟรีสำหรับใช้ระยะยาว ข้อมูลของคุณยังอยู่ครบ และใช้ต่อได้ทั้งหมดเมื่อสมัคร"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "คิดตามกฎของที่ทำงานฉันไหม",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "คุณตั้งอัตราค่าโอที วันลาพักร้อน วันลาป่วย วันเงินเดือนออก และชั่วโมงทำงานให้ตรงกับบริษัทได้เอง แล้วแอปจะคิดจากค่าเหล่านั้น ผลลัพธ์เป็นการประมาณ ยึดตามสลิปเงินเดือนเป็นหลัก"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "มีงานประจำกับงานเสริม แยกตารางกะและเงินเดือนได้ไหม",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ได้ แต่ละงานมีประเภทกะ วันเงินเดือนออก และการตั้งค่าเงินเดือนของตัวเอง บันทึกกะ การเข้างาน และโอทีแยกกัน คิดเงินเดือนแยกแล้วค่อยดูยอดรวม และถ้าเวลาของสองงานชนกันจะมีการเตือน"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "การตรวจสลิปเงินเดือนทำงานอย่างไร",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ถ่ายรูปสลิปเงินเดือนหรือเลือกจากอัลบั้ม AI จะอ่านเงินเดือนพื้นฐาน ค่าโอที และรายการหัก แล้วเทียบทีละรายการกับยอดที่แอปคิดจากตารางกะ จากนั้นบอกว่าต่างกันเท่าไร และรายการไหนไม่ตรง"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "นาฬิกาปลุกกะงานต่างจากนาฬิกาปลุกทั่วไปอย่างไร",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "มันปลุกตามตารางกะ ตั้งเวลาตื่นจากกะของวันถัดไป วันหยุดทั้งวันไม่ปลุก และวันที่มีโอทีให้ปลุกเร็วขึ้นได้ ไม่ต้องคอยแก้นาฬิกาปลุกทุกคืน"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "ยกเลิกการสมัครสมาชิกอย่างไร",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "การสมัครสมาชิกจัดการผ่าน App Store หรือ Google Play ยกเลิกได้ทุกเมื่อในการตั้งค่าการสมัครสมาชิกของมือถือ"
+      }
+    }
+  ]
+}
+  </script>
+  <style>
+    /* Per-language additions: fonts and line wrapping (v2.css defaults to Traditional Chinese fonts) */
+    :root { font-family: -apple-system, BlinkMacSystemFont, "Noto Sans Thai", "Leelawadee UI", Tahoma, "Segoe UI", sans-serif; }
+    .hero h1 em { white-space: normal; }
+    .plan .price.t { font-size: 24px; letter-spacing: 0; margin: 14px 0 6px; }
+  </style>
 </head>
 <body>
-  <header class="top">
+  <header class="top" id="top">
     <div class="wrap">
-      <a class="brand" href="../th/"><img src="../assets/img/icon-192.png" alt="" width="38" height="38"><span>Meowshift</span></a>
+      <a class="brand" href="./"><img src="../assets/img/icon-192.png" alt="" width="38" height="38"><span>Meowshift</span></a>
+      <nav class="nav" aria-label="เมนูหลัก">
+        <a href="features.html">ฟีเจอร์</a>
+        <a href="#plans">แพ็กเกจ</a>
+        <a href="#faq">คำถามที่พบบ่อย</a>
+      </nav>
       <details class="langs">
         <summary aria-label="Language"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 12h18M12 2.8c2.6 2.6 3.8 5.7 3.8 9.2s-1.2 6.6-3.8 9.2c-2.6-2.6-3.8-5.7-3.8-9.2S9.4 5.4 12 2.8z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>ไทย</summary>
         <nav class="menu" aria-label="Language"><a href="../" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh">繁體中文</a><a href="../zh-Hans/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-Hans">简体中文</a><a href="../en/" hreflang="en" lang="en" data-lang="en">English</a><a href="../ja/" hreflang="ja" lang="ja" data-lang="ja">日本語</a><a href="../ko/" hreflang="ko" lang="ko" data-lang="ko">한국어</a><a href="../hi/" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a><a href="../vi/" hreflang="vi" lang="vi" data-lang="vi">Tiếng Việt</a><a href="../da/" hreflang="da" lang="da" data-lang="da">Dansk</a><a href="../ru/" hreflang="ru" lang="ru" data-lang="ru">Русский</a><a href="../id/" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a><a href="../tr/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a><a href="../de/" hreflang="de" lang="de" data-lang="de">Deutsch</a><a href="../fr/" hreflang="fr" lang="fr" data-lang="fr">Français</a><a href="../pl/" hreflang="pl" lang="pl" data-lang="pl">Polski</a><a href="../th/" hreflang="th" lang="th" data-lang="th" aria-current="page">ไทย</a><a href="../it/" hreflang="it" lang="it" data-lang="it">Italiano</a><a href="../nl/" hreflang="nl" lang="nl" data-lang="nl">Nederlands</a><a href="../pt/" hreflang="pt-BR" lang="pt-BR" data-lang="pt">Português</a><a href="../es/" hreflang="es" lang="es" data-lang="es">Español</a></nav>
       </details>
+      <a class="btn red" href="#download">ใช้ฟรี 7 วัน</a>
     </div>
   </header>
 
+  <main>
   <section class="hero">
     <div class="wrap">
       <div>
-        <span class="eyebrow">Meowshift: ตารางกะ</span>
-        <h1>แค่ทำงานก็เหนื่อยพอแล้ว เรื่องตารางกะยกให้เหมียวจัดการ!</h1>
-        <ul class="chips"><li>ตารางกะ ค่าโอที วันเงินเดือน</li></ul>
+        <span class="pill"><i>🐾</i>ผู้ช่วยงานของคนทำงานเป็นกะ</span>
+        <h1>แค่ทำงานก็เหนื่อยพอแล้ว<br><em>เรื่องตารางกะยกให้เหมียวจัดการ</em>!</h1>
+        <p class="lede">ตารางกะ นาฬิกาปลุก ค่าโอที และการตรวจสลิปเงินเดือนอยู่ในที่เดียว ใส่กะแล้วก็รู้ว่าวันไหนทำงาน เลิกงานกี่โมง และเดือนนี้จะได้เงินประมาณเท่าไร</p>
         <div class="cta">
-        <a class="store" href="https://apps.apple.com/app/id6817588985" rel="noopener" data-store="apple"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8s1.9.8 3.2.8c1.3 0 2.1-1.2 2.9-2.4.9-1.4 1.3-2.7 1.3-2.8-.1 0-2.4-.9-2.4-3.9zM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg><span><small>ดาวน์โหลดบน</small><b>App Store</b></span></a>
+          <a class="store" href="https://apps.apple.com/app/id6817588985" rel="noopener" data-store="apple"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8s1.9.8 3.2.8c1.3 0 2.1-1.2 2.9-2.4.9-1.4 1.3-2.7 1.3-2.8-.1 0-2.4-.9-2.4-3.9zM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg><span><small>ดาวน์โหลดบน</small><b>App Store</b></span></a>
         <a class="store" href="https://play.google.com/store/apps/details?id=com.lumilab.meowwork&amp;hl=th" rel="noopener" data-store="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34A853" d="M3.6 2.2 13.8 12 3.6 21.8c-.4-.2-.6-.6-.6-1.1V3.3c0-.5.2-.9.6-1.1z"/><path fill="#FBBC04" d="m17.2 8.6 3.4 2c.9.5.9 1.8 0 2.3l-3.4 2L13.8 12z"/><path fill="#4285F4" d="M3.6 2.2c.3-.2.8-.2 1.2 0l12.4 6.4-3.4 3.4z"/><path fill="#EA4335" d="m13.8 12 3.4 3.4-12.4 6.4c-.4.2-.9.2-1.2 0z"/></svg><span><small>ดาวน์โหลดจาก</small><b>Google Play</b></span></a>
+        </div>
+        <ul class="note">
+          <li><svg class="ico" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>ใช้ PRO ได้ทุกฟีเจอร์ฟรี 7 วันแรก</li>
+          <li><svg class="ico" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>ไม่ต้องจ่ายเงิน ไม่มีตัดเงินอัตโนมัติ</li>
+          <li><svg class="ico" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>iPhone · Android</li>
+        </ul>
+        <p class="jump"><a href="#all">ดูก่อนว่าทำอะไรได้บ้าง ↓</a></p>
       </div>
-        <p class="gift">🎁 PRO ทั้งหมด 7 วันแรก</p>
-      </div>
-      <div class="stage">
-        <img class="poster" src="../assets/shots/en/01-wall.webp" alt="" width="540" height="1173">
+      <div class="stage" aria-hidden="true">
+        <div class="disc"></div>
+        <div class="phone"><img src="../assets/shots/en/01-wall.webp" alt="Meowshift" width="540" height="1173"></div>
         <img class="cat" src="../assets/img/cat-tie.webp" alt="" width="420" height="505">
+        <div class="sticker s1"><b>⏰</b>ปลุกตามตารางกะ</div>
+        <div class="sticker s2"><b>💰</b>คิดค่าโอทีให้เอง</div>
+        <div class="sticker s3"><b>🧾</b>ตรวจสลิปทีละรายการ</div>
       </div>
     </div>
   </section>
 
-  <section class="block" id="about">
+  <div class="who">
     <div class="wrap">
-      <h2>Meowshift คืออะไร</h2>
-      <div class="what"><img src="../assets/img/cat-peek.webp" alt="" width="360" height="251" loading="lazy"><p>Meowshift ทำมาเพื่อคนทำงานเป็นกะ ทั้งพยาบาล ผู้ดูแล พนักงานโรงงานและร้านค้า รปภ. พนักงานโรงแรมหรือร้านอาหาร และคนทำงานพาร์ทไทม์ ใส่กะแล้วก็รู้ว่าวันไหนทำงาน เลิกงานกี่โมง และเดือนนี้จะได้เงินประมาณเท่าไร</p></div>
+      <span>ทำมาเพื่อคนทำงานเป็นกะ</span>
+      <ul><li>พยาบาล</li><li>ผู้ดูแล</li><li>โรงงาน</li><li>รปภ.</li><li>ร้านอาหาร</li><li>ร้านค้า</li><li>พาร์ทไทม์</li></ul>
     </div>
-  </section>
+  </div>
 
-  <section class="block alt" id="features">
+  <section class="block night" id="all">
     <div class="wrap">
-      <h2>ทำอะไรได้บ้าง</h2>
-      <div class="grid">
-        <div class="card"><img src="../assets/img/feat-schedule.jpg" alt="" width="640" height="400" loading="lazy"><div class="body"><h3>ตารางกะ</h3><ul><li>กะเช้า กะบ่าย กะดึก และวันหยุดในปฏิทินเดียว ใช้แบบทำ 2 หยุด 2, 2-2-3 หรือทำงาน 5 วันต่อสัปดาห์ได้ทันที หรือสร้างรอบกะตามบริษัทเอง</li><li>เวลาทำงานแต่ละวันไม่ต้องเหมือนกัน แก้เวลาเฉพาะวันไหนก็ได้ ลาครึ่งวันและลาเป็นชั่วโมงก็บันทึกได้</li><li>เลือกหลายวันแล้วใส่กะทีเดียว (ย้อนกลับได้)</li></ul></div></div>
-        <div class="card"><img src="../assets/img/feat-pay.jpg" alt="" width="640" height="400" loading="lazy"><div class="body"><h3>เงินเดือน</h3><ul><li>รายเดือน รายชั่วโมง และงานพาร์ทไทม์ ชั่วโมงทำงานรวมให้อัตโนมัติจากตารางกะ</li><li>หลายงาน แต่ละงานคิดเงินและมีวันเงินเดือนออกของตัวเอง ดูรวมได้ในปฏิทินเงินเข้า</li><li>ค่าโอทีตามอัตราของบริษัทคุณเอง</li></ul></div></div>
-        <div class="card"><img src="../assets/img/feat-leave.jpg" alt="" width="640" height="400" loading="lazy"><div class="body"><h3>วันลา</h3><ul><li>วันลาพักร้อน ลาป่วย และลากิจตามบริษัท วันลาคงเหลืออัปเดตเอง และเตือนก่อนวันลาหมดอายุ</li></ul></div></div>
-        <div class="card"><img src="../assets/img/feat-day.jpg" alt="" width="640" height="400" loading="lazy"><div class="body"><h3>ทุกวัน</h3><ul><li>นาฬิกาปลุกกะงาน ตั้งแยกกะเช้า กะบ่าย กะดึก และไม่ปลุกในวันหยุด</li><li><b>ผู้ช่วยเหมียวของคุณเอง</b>: ตั้งชื่อให้ แล้วพูดหรือพิมพ์ประโยคเดียวเพื่อลงกะ ลางาน บันทึกโอที หรือเปลี่ยนเวลาทำงาน และยังเป็นเพื่อนคุยเรื่องงานกับเรื่องอารมณ์ได้ด้วย</li><li><b>สมุดแลกกะ</b>: แลกกะวันไหน ใครติดกะใครอยู่ จดไว้ในเล่มเดียว</li></ul></div></div>
+      <div class="head reveal">
+        <h2>ช่วยอะไรคุณได้บ้าง</h2>
+        <p>แตะหัวข้อที่สนใจเพื่อดูหน้าจอและรายละเอียด</p>
       </div>
+      <div class="hub reveal">
+        <a href="features.html#schedule"><b>📅</b><strong>ตารางกะ</strong><span>ตั้งกะเอง ลงกะทีเดียวหลายวัน เตือนกะชน</span></a>
+        <a href="features.html#attendance"><b>🗓️</b><strong>โอทีและวันลา</strong><span>บันทึกโอทีกับวันลา วันลาคงเหลือคิดให้เอง</span></a>
+        <a href="features.html#pay"><b>💰</b><strong>เงินเดือน</strong><span>ประมาณเงินเดือน ตรวจสลิป ส่งออกรายงาน</span></a>
+        <a href="features.html#assistant"><b>💬</b><strong>ผู้ช่วยเหมียว</strong><span>พูดประโยคเดียว บันทึกโอที ลางาน หรือเปลี่ยนกะ</span></a>
+        <a href="features.html#alarm"><b>⏰</b><strong>นาฬิกาปลุกและวิดเจ็ต</strong><span>ปลุกตามกะ ดูกะวันนี้ได้บนหน้าจอโฮม</span></a>
+        <a href="features.html#more"><b>☁️</b><strong>ซิงก์และสำรองข้อมูล</strong><span>เปลี่ยนมือถือก็ใช้ต่อได้</span></a>
+        <a href="features.html#schedule"><b>💼</b><strong>หลายงาน</strong><span>แต่ละงานมีเงินเดือนและวันเงินออกของตัวเอง</span></a>
+        <a href="features.html#pay"><b>🧾</b><strong>ตรวจสลิปเงินเดือน</strong><span>ถ่ายรูปสลิปแล้วตรวจทีละรายการ</span></a>
+      </div>
+      <div class="center"><a class="btn red big" href="features.html">ดูฟีเจอร์ทั้งหมด →</a></div>
     </div>
   </section>
 
-  <section class="block" id="screens">
+  <section class="block" id="features">
     <div class="wrap">
-      <h2>ดูหน้าจอแอป</h2>
-      <div class="shots">
-        <img src="../assets/shots/en/01-wall.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/en/02-chat.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/en/03-reconcile.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/en/04-schedule.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/en/05-jobs.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/en/06-realwage.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/en/07-swaps.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/en/08-moodbadge.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/en/09-wakeup.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/en/10-proopen.webp" alt="" width="540" height="1173" loading="lazy">
+      <div class="head reveal">
+        <h2>ของที่ต้องใช้ตอนทำงาน อยู่ที่นี่หมด</h2>
+        <p>ไม่ต้องไล่หาตารางกะในแชตกลุ่ม หรือกดเครื่องคิดเลขคิดค่าโอทีอีกต่อไป</p>
+      </div>
+
+      <article class="feat reveal">
+        <div class="shot"><img src="../assets/shots/en/04-schedule.webp" alt="หน้าตารางกะ: กะเช้า กะบ่าย กะดึก ในปฏิทินรายเดือน" width="540" height="1173" loading="lazy"></div>
+        <div>
+          <span class="tag"><b>📅</b>ตารางกะ</span>
+          <h3>เวลาทำงานไม่เหมือนกันทุกวัน?<br><span>ก็จัดได้สบาย</span></h3>
+          <ul class="checks">
+            <li>ใช้แบบทำ 2 หยุด 2, 2-2-3 หรือทำงาน 5 วันต่อสัปดาห์ได้ทันที หรือสร้างรอบกะตามบริษัทเอง</li>
+            <li>ลากนิ้วผ่านหลายวันเพื่อใส่กะเดียวกันทีเดียว ย้อนกลับได้</li>
+            <li>แก้เวลาเฉพาะวันไหนก็ได้ ลาครึ่งวันและลาเป็นชั่วโมงก็บันทึกได้</li>
+          </ul>
+          <a class="more" href="features.html#schedule">ดูฟีเจอร์ตารางกะทั้งหมด →</a>
+        </div>
+      </article>
+      <article class="feat flip c2 reveal">
+        <div class="shot"><img src="../assets/shots/en/02-chat.webp" alt="หน้าผู้ช่วยเหมียว: พูดประโยคเดียวก็เปลี่ยนกะได้" width="540" height="1173" loading="lazy"></div>
+        <div>
+          <span class="tag"><b>💬</b>ผู้ช่วยเหมียว</span>
+          <h3>พูดประโยคเดียว<br><span>ก็ลงตารางกะให้แล้ว</span></h3>
+          <ul class="checks">
+            <li>พิมพ์หรือพูดเพื่อบันทึกโอที วันลา การเปลี่ยนกะ หรือนัดหมาย</li>
+            <li>ถามว่า “เงินเดือนออกครั้งหน้าวันไหน” หรือ “เดือนนี้ทำโอทีกี่ชั่วโมง” ก็ตอบได้</li>
+            <li>ทุกการเปลี่ยนแปลงจะให้คุณดูก่อน และบันทึกเมื่อคุณกดตกลงเท่านั้น</li>
+          </ul>
+          <a class="more" href="features.html#assistant">ผู้ช่วยเหมียวทำอะไรได้บ้าง →</a>
+        </div>
+      </article>
+      <article class="feat c3 reveal">
+        <div class="shot"><img src="../assets/shots/en/03-reconcile.webp" alt="หน้าตรวจสลิป: เจอค่าโอทีที่จ่ายขาด" width="540" height="1173" loading="lazy"></div>
+        <div>
+          <span class="tag"><b>🧾</b>ตรวจสลิปเงินเดือน</span>
+          <h3>ค่าโอทีได้ครบไหม?<br><span>เหมียวช่วยหาให้</span></h3>
+          <ul class="checks">
+            <li>ถ่ายรูปสลิปเงินเดือน แล้วตรวจเงินเดือนพื้นฐาน ค่าโอที และรายการหักทีละรายการ</li>
+            <li>บอกเลยว่าขาดไปเท่าไร และรายการไหนไม่ตรง</li>
+            <li>คิดค่าโอทีตามอัตราของบริษัทคุณเอง</li>
+          </ul>
+          <a class="more" href="features.html#pay">ดูฟีเจอร์เงินเดือนทั้งหมด →</a>
+        </div>
+      </article>
+      <article class="feat flip c4 reveal">
+        <div class="shot"><img src="../assets/shots/en/05-jobs.webp" alt="หน้าหลายงาน: เงินเดือนและวันเงินออกของสองงาน" width="540" height="1173" loading="lazy"></div>
+        <div>
+          <span class="tag"><b>💼</b>หลายงาน</span>
+          <h3>ทำสองงาน<br><span>เงินเดือนก็แยกกันคิด</span></h3>
+          <ul class="checks">
+            <li>งานประจำกับงานเสริม แต่ละงานมีตารางกะ วันเงินเดือนออก และการตั้งค่าเงินเดือนของตัวเอง</li>
+            <li>ถ้าเวลาของสองงานชนกัน จะเตือนก่อน</li>
+            <li>ปฏิทินเงินเข้าหน้าเดียว ดูได้ว่าวันไหนมีเงินเข้า</li>
+          </ul>
+          <a class="more" href="features.html#schedule">ดูวิธีใช้หลายงาน →</a>
+        </div>
+      </article>
+      <article class="feat c2 reveal">
+        <div class="shot"><img src="../assets/shots/en/09-wakeup.webp" alt="หน้านาฬิกาปลุกกะงาน: เวลาตื่นของแต่ละกะ" width="540" height="1173" loading="lazy"></div>
+        <div>
+          <span class="tag"><b>⏰</b>นาฬิกาปลุกกะงาน</span>
+          <h3>ก่อนไปทำงาน<br><span>เหมียวปลุกให้</span></h3>
+          <ul class="checks">
+            <li>พรุ่งนี้กะเช้าก็ปลุกเช้า กะดึกก็ปลุกสาย ไม่ต้องแก้นาฬิกาปลุกก่อนนอน</li>
+            <li>วันหยุดทั้งวันไม่ปลุก วันที่มีโอทีตั้งให้ปลุกเร็วขึ้นได้</li>
+            <li>ดูกะวันนี้ได้บนวิดเจ็ตและ Apple Watch ด้วย</li>
+          </ul>
+          <a class="more" href="features.html#alarm">ดูนาฬิกาปลุกและวิดเจ็ต →</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="block alt" id="extras">
+    <div class="wrap">
+      <div class="head reveal">
+        <h2>ฟีเจอร์เล็ก ๆ ที่ใช้ดี</h2>
+      </div>
+      <div class="minis">
+        <a class="mini reveal" href="features.html#attendance"><div class="pic"><img src="../assets/shots/en/07-swaps.webp" alt="สมุดแลกกะ" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>สมุดแลกกะ</h4><p>แลกกะวันไหน ใครติดกะใครอยู่ จดไว้ในเล่มเดียว</p></div></a>
+        <a class="mini reveal" href="features.html#pay"><div class="pic"><img src="../assets/shots/en/06-realwage.webp" alt="คำนวณก่อนรับแทนกะ" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>คำนวณก่อนรับแทนกะ</h4><p>ก่อนตกลงรับแทนกะ ลองคิดดูว่าจะได้เท่าไร รวมเวลาเดินทางด้วย</p></div></a>
+        <a class="mini reveal" href="features.html#more"><div class="pic"><img src="../assets/shots/en/08-moodbadge.webp" alt="การ์ดอารมณ์และความสำเร็จ" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>การ์ดอารมณ์และความสำเร็จ</h4><p>วันที่ทำโอทีจะมีการ์ดเคลื่อนไหว “วันนี้ทำโอที เหนื่อยหน่อยนะ” เด้งขึ้นมา แชร์ให้เพื่อนได้</p></div></a>
       </div>
     </div>
   </section>
 
   <section class="block alt" id="plans">
     <div class="wrap">
-      <h2>ใช้ฟรีก่อน 7 วัน ชอบแล้วค่อยสมัคร</h2>
-      <p class="giftbox">🎁 ระหว่าง 7 วันนี้ใช้ฟีเจอร์ PRO ได้ทั้งหมด ไม่ต้องจ่ายเงิน หลังจากนั้นสมัคร PRO เพื่อใช้ต่อ ข้อมูลยังอยู่ครบ</p>
-      <div class="plans">
-        <div class="plan"><h3>7 วันแรกฟรี</h3><ul><li>ใช้ฟีเจอร์ PRO ได้ทั้งหมด 7 วัน</li><li>ไม่ต้องจ่ายเงิน ไม่มีตัดเงินอัตโนมัติ</li><li>หลังจากนั้นสมัคร PRO เพื่อใช้ต่อ ข้อมูลยังอยู่ครบ</li></ul></div>
-        <div class="plan pro"><img class="jump" src="../assets/img/cat-jump.webp" alt="" width="260" height="370" loading="lazy"><h3>MEOWSHIFT PRO (สมัครสมาชิก)</h3><ul><li>ผู้ช่วยเหมียว</li><li>งานที่สองขึ้นไป และตารางกะได้ทุกเดือน</li><li>รายละเอียดค่าโอที รายการหัก เงินรับสุทธิ และรายได้ต่อวัน</li><li>อ่านสลิปเงินเดือนจากรูปถ่ายหรือไฟล์ แล้วตรวจทีละรายการ หาเงินที่จ่ายขาดหรือหักเกิน ตรวจเงินเดือนย้อนหลัง และเปรียบเทียบรายเดือน</li><li>ตอนตรวจ จะบอกจุดที่อาจได้เงินไม่ครบ รายการที่ไม่ตรงเพิ่มเองได้ และเก็บไว้ในประวัติกับไฟล์ที่ส่งออก</li><li>วันลาคงเหลือ และเตือนก่อนหมดอายุ</li><li>วิดเจ็ต Apple Watch และนับถอยหลังแบบเรียลไทม์บน Dynamic Island และหน้าจอล็อก<span class="os">iOS</span></li><li>ความสำเร็จ เป้าหมายออมเงิน สรุปปีกับเหมียว</li><li>กราฟเงินเดือนทั้งปี เวทมนตร์วันหยุดยาว คำนวณก่อนรับแทนกะ</li><li>แชร์ตารางกะเป็นรูปภาพหรือ PDF รายงานเงินเดือน PDF และ Excel</li><li>ซิงก์คลาวด์และสำรองข้อมูลอัตโนมัติ</li></ul></div>
+      <div class="head reveal">
+        <h2>ใช้ฟรีก่อน 7 วัน ชอบแล้วค่อยสมัคร</h2>
+        <p>ระหว่าง 7 วันนี้ใช้ฟีเจอร์ PRO ได้ทั้งหมด ไม่ต้องจ่ายเงิน</p>
       </div>
-      <p class="fine">ราคาแตกต่างกันในแต่ละประเทศ ยึดตามราคาที่แสดงใน App Store หรือ Google Play การสมัครสมาชิกต่ออายุอัตโนมัติ และยกเลิกได้ทุกเมื่อในสโตร์<br>ตัวเลขทั้งหมดเป็นการประมาณเพื่อใช้อ้างอิงเท่านั้น ยอดที่ถูกต้องให้ยึดตามสลิปเงินเดือนจากนายจ้าง</p>
+      <div class="plans">
+        <div class="plan reveal">
+          <h3>7 วันแรกฟรี</h3>
+          <div class="price">ฟรี</div>
+          <p class="sub">เริ่มทันทีหลังดาวน์โหลด</p>
+          <ul class="checks">
+            <li>ใช้ฟีเจอร์ PRO ได้ทั้งหมด 7 วัน</li>
+            <li>ไม่ต้องจ่ายเงิน ไม่มีตัดเงินอัตโนมัติ</li>
+            <li>หลังจากนั้นสมัคร PRO เพื่อใช้ต่อ ข้อมูลยังอยู่ครบ</li>
+          </ul>
+          <a class="btn ghost" href="#download">ดาวน์โหลดฟรี</a>
+        </div>
+        <div class="plan reveal">
+          <h3>PRO รายเดือน</h3>
+          <div class="price t">จ่ายทุกเดือน</div>
+          <p class="sub">ยกเลิกในสโตร์ได้ทุกเมื่อ</p>
+          <ul class="checks">
+            <li>ผู้ช่วยเหมียว ตรวจสลิปจากรูปถ่าย</li>
+            <li>หลายงาน ตารางกะได้ทุกเดือน</li>
+            <li>วันลาคงเหลือ วิดเจ็ต Apple Watch</li>
+            <li>ซิงก์คลาวด์และสำรองข้อมูลอัตโนมัติ</li>
+          </ul>
+          <a class="btn ghost" href="#download">เริ่มใช้ฟรี</a>
+        </div>
+        <div class="plan best reveal">
+          <span class="flag">เฉลี่ยต่อเดือนถูกกว่า</span>
+          <img class="cat" src="../assets/img/cat-jump.webp" alt="" width="260" height="370" loading="lazy">
+          <h3>PRO รายปี</h3>
+          <div class="price t">จ่ายปีละครั้ง</div>
+          <p class="sub">ฟีเจอร์เหมือนรายเดือน แต่เฉลี่ยต่อเดือนถูกกว่า</p>
+          <ul class="checks">
+            <li>ผู้ช่วยเหมียว ตรวจสลิปจากรูปถ่าย</li>
+            <li>หลายงาน ตารางกะได้ทุกเดือน</li>
+            <li>วันลาคงเหลือ วิดเจ็ต Apple Watch</li>
+            <li>ซิงก์คลาวด์และสำรองข้อมูลอัตโนมัติ</li>
+          </ul>
+          <a class="btn red" href="#download">เริ่มใช้ฟรี</a>
+        </div>
+      </div>
+      <div class="seats reveal">
+        <img src="../assets/img/cat-hug.webp" alt="" width="220" height="396" loading="lazy">
+        <div><h4>แพ็กเกจคู่</h4><p>สองคนใช้ PRO ด้วยกัน</p></div>
+        <div><h4>แพ็กเกจครอบครัว (4 คน)</h4><p>ทั้งครอบครัวใช้ PRO ด้วยกัน</p></div>
+      </div>
+      <p class="fine">ราคาแตกต่างกันในแต่ละประเทศ ยึดตามราคาที่แสดงใน App Store หรือ Google Play การสมัครสมาชิกต่ออายุอัตโนมัติ และยกเลิกได้ทุกเมื่อในสโตร์<br>แอปนี้ช่วยจัดการและประมาณเงินเดือนกับวันลา ตัวเลขทั้งหมดเป็นการประมาณเพื่อใช้อ้างอิงเท่านั้น ยอดที่ถูกต้องให้ยึดตามสลิปเงินเดือนและสัญญาจ้างจากนายจ้าง</p>
     </div>
   </section>
 
   <section class="block" id="privacy">
     <div class="wrap">
-      <h2>ข้อมูลของคุณ คุณเป็นคนเลือก</h2>
-      <div class="trust"><div><span>📱</span>ตารางกะ เงินเดือน และวันลา เก็บไว้ในมือถือของคุณก่อน</div><div><span>☁️</span>ซิงก์คลาวด์มีใน PRO และจะอัปโหลดก็ต่อเมื่อคุณเปิดเอง</div><div><span>👋</span>เริ่มใช้ได้โดยไม่ต้องมีบัญชี</div><div><span>🗑️</span>ลบบัญชีในแอปได้ทุกเมื่อ</div></div>
+      <div class="head reveal">
+        <h2>ข้อมูลของคุณ คุณเป็นคนเลือก</h2>
+      </div>
+      <div class="trust reveal">
+        <div><b>📱</b><strong>เก็บไว้ในมือถือก่อน</strong><span>ตารางกะ เงินเดือน และวันลา อยู่ในมือคุณ</span></div>
+        <div><b>☁️</b><strong>อัปโหลดเมื่อคุณเปิดเอง</strong><span>ซิงก์คลาวด์เป็นฟีเจอร์ PRO ที่คุณต้องเปิดเอง</span></div>
+        <div><b>👋</b><strong>ไม่ต้องมีบัญชี</strong><span>ดาวน์โหลด เปิดแอป แล้วเริ่มใส่กะได้เลย</span></div>
+        <div><b>🗑️</b><strong>ลบบัญชีได้ทุกเมื่อ</strong><span>ลบบัญชีและข้อมูลถาวรได้ในแอป</span></div>
+      </div>
     </div>
   </section>
 
-  <section class="block end" id="download">
+  <section class="block alt" id="faq">
+    <div class="wrap">
+      <div class="head reveal">
+        <h2>คำถามที่พบบ่อย</h2>
+      </div>
+      <div class="faq reveal">
+        <details><summary>Meowshift คือแอปอะไร</summary><p>Meowshift คือแอปตารางกะบน iPhone และ Android สำหรับคนทำงานเป็นกะ ตารางกะ นาฬิกาปลุก ค่าโอที และการตรวจสลิปเงินเดือนอยู่ในที่เดียว ใส่กะแล้วก็รู้ว่าวันไหนทำงาน เลิกงานกี่โมง และเดือนนี้จะได้เงินประมาณเท่าไร</p></details>
+        <details><summary>7 วันแรกต้องจ่ายเงินไหม</summary><p>ไม่ต้อง หลังดาวน์โหลด 7 วันแรกใช้ฟีเจอร์ PRO ได้ทั้งหมด ไม่ต้องจ่ายเงิน และไม่มีการตัดเงินอัตโนมัติ</p></details>
+        <details><summary>ครบ 7 วันแล้วจะเป็นอย่างไร</summary><p>ถ้าจะใช้ต่อต้องสมัคร PRO ไม่มีเวอร์ชันฟรีสำหรับใช้ระยะยาว ข้อมูลของคุณยังอยู่ครบ และใช้ต่อได้ทั้งหมดเมื่อสมัคร</p></details>
+        <details><summary>คิดตามกฎของที่ทำงานฉันไหม</summary><p>คุณตั้งอัตราค่าโอที วันลาพักร้อน วันลาป่วย วันเงินเดือนออก และชั่วโมงทำงานให้ตรงกับบริษัทได้เอง แล้วแอปจะคิดจากค่าเหล่านั้น ผลลัพธ์เป็นการประมาณ ยึดตามสลิปเงินเดือนเป็นหลัก</p></details>
+        <details><summary>มีงานประจำกับงานเสริม แยกตารางกะและเงินเดือนได้ไหม</summary><p>ได้ แต่ละงานมีประเภทกะ วันเงินเดือนออก และการตั้งค่าเงินเดือนของตัวเอง บันทึกกะ การเข้างาน และโอทีแยกกัน คิดเงินเดือนแยกแล้วค่อยดูยอดรวม และถ้าเวลาของสองงานชนกันจะมีการเตือน</p></details>
+        <details><summary>การตรวจสลิปเงินเดือนทำงานอย่างไร</summary><p>ถ่ายรูปสลิปเงินเดือนหรือเลือกจากอัลบั้ม AI จะอ่านเงินเดือนพื้นฐาน ค่าโอที และรายการหัก แล้วเทียบทีละรายการกับยอดที่แอปคิดจากตารางกะ จากนั้นบอกว่าต่างกันเท่าไร และรายการไหนไม่ตรง</p></details>
+        <details><summary>นาฬิกาปลุกกะงานต่างจากนาฬิกาปลุกทั่วไปอย่างไร</summary><p>มันปลุกตามตารางกะ ตั้งเวลาตื่นจากกะของวันถัดไป วันหยุดทั้งวันไม่ปลุก และวันที่มีโอทีให้ปลุกเร็วขึ้นได้ ไม่ต้องคอยแก้นาฬิกาปลุกทุกคืน</p></details>
+        <details><summary>ยกเลิกการสมัครสมาชิกอย่างไร</summary><p>การสมัครสมาชิกจัดการผ่าน App Store หรือ Google Play ยกเลิกได้ทุกเมื่อในการตั้งค่าการสมัครสมาชิกของมือถือ</p></details>
+      </div>
+      <div class="center"><a class="more" href="features.html">ดูฟีเจอร์ทั้งหมด →</a></div>
+    </div>
+  </section>
+
+  <section class="end" id="download">
     <div class="wrap">
       <img class="icon" src="../assets/img/icon-192.png" alt="" width="96" height="96">
-      <h2>Meowshift: ตารางกะ</h2>
-      <p class="sub">ตารางกะ ค่าโอที วันเงินเดือน</p>
+      <h2>ตั้งแต่วันนี้ ตารางกะยกให้เหมียวดูแล</h2>
+      <p>ใช้ PRO ได้ทุกฟีเจอร์ฟรี 7 วันแรก ไม่ต้องจ่ายเงิน ไม่มีตัดเงินอัตโนมัติ</p>
       <div class="cta">
         <a class="store" href="https://apps.apple.com/app/id6817588985" rel="noopener" data-store="apple"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8s1.9.8 3.2.8c1.3 0 2.1-1.2 2.9-2.4.9-1.4 1.3-2.7 1.3-2.8-.1 0-2.4-.9-2.4-3.9zM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg><span><small>ดาวน์โหลดบน</small><b>App Store</b></span></a>
         <a class="store" href="https://play.google.com/store/apps/details?id=com.lumilab.meowwork&amp;hl=th" rel="noopener" data-store="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34A853" d="M3.6 2.2 13.8 12 3.6 21.8c-.4-.2-.6-.6-.6-1.1V3.3c0-.5.2-.9.6-1.1z"/><path fill="#FBBC04" d="m17.2 8.6 3.4 2c.9.5.9 1.8 0 2.3l-3.4 2L13.8 12z"/><path fill="#4285F4" d="M3.6 2.2c.3-.2.8-.2 1.2 0l12.4 6.4-3.4 3.4z"/><path fill="#EA4335" d="m13.8 12 3.4 3.4-12.4 6.4c-.4.2-.9.2-1.2 0z"/></svg><span><small>ดาวน์โหลดจาก</small><b>Google Play</b></span></a>
       </div>
     </div>
+    <img class="cat2" src="../assets/img/cat-peek.webp" alt="" width="360" height="251" loading="lazy">
     <img class="cat" src="../assets/img/cat-wave.webp" alt="" width="300" height="416" loading="lazy">
   </section>
+  </main>
 
   <footer>
     <div class="wrap">
-      <nav>
-        <a href="../privacy-th.html">นโยบายความเป็นส่วนตัว</a>
-        <a href="../terms-th.html">ข้อกำหนดการใช้งาน</a>
-        <a href="../support-th.html">ติดต่อฝ่ายบริการลูกค้า</a>
-      </nav>
-      <span>© 2026 <a href="https://pocketjoystudio.com/" rel="noopener">Pocket Joy Studio</a></span>
+      <div>
+        <div class="brandf"><img src="../assets/img/icon-192.png" alt="" width="34" height="34">Meowshift</div>
+        <p>ตารางกะ · นาฬิกาปลุก · ค่าโอที · ประมาณเงินเดือน</p>
+      </div>
+      <div><h5>แอป</h5><a href="features.html">ฟีเจอร์ทั้งหมด</a><a href="#plans">แพ็กเกจและราคา</a><a href="#faq">คำถามที่พบบ่อย</a></div>
+      <div><h5>ช่วยเหลือ</h5><a href="../support-th.html">ติดต่อฝ่ายบริการลูกค้า</a><a href="../privacy-th.html">นโยบายความเป็นส่วนตัว</a><a href="../terms-th.html">ข้อกำหนดการใช้งาน</a></div>
+      <div><h5>อื่น ๆ</h5><a href="#privacy">ข้อมูลของคุณ</a><a href="https://pocketjoystudio.com/" rel="noopener">Pocket Joy Studio</a></div>
+      <div class="copy"><span>เวอร์ชันล่าสุด v3.1.4 · อัปเดต 2026-12-10</span><span>© 2026 <a href="https://pocketjoystudio.com/" rel="noopener">Pocket Joy Studio</a></span></div>
     </div>
   </footer>
+
+  <div class="dock" id="dock">
+    <img src="../assets/img/icon-192.png" alt="" width="40" height="40">
+    <div><strong>Meowshift</strong><span>PRO ทุกฟีเจอร์ฟรี 7 วัน</span></div>
+    <a class="btn red" id="dockbtn" href="#download">ดาวน์โหลดฟรี</a>
+  </div>
+
   <script>
-    document.querySelectorAll('[data-lang]').forEach(function (a) {
-      a.addEventListener('click', function () { try { localStorage.setItem('meowshift-lang', a.getAttribute('data-lang')); } catch (e) {} });
-    });
+    (function () {
+      document.querySelectorAll('[data-lang]').forEach(function (a) {
+        a.addEventListener('click', function () { try { localStorage.setItem('meowshift-lang', a.getAttribute('data-lang')); } catch (e) {} });
+      });
+      var top = document.getElementById('top'), dock = document.getElementById('dock'), hero = document.querySelector('.hero, .fhero'), end = document.getElementById('download');
+      var ua = navigator.userAgent || '', btn = document.getElementById('dockbtn');
+      var a = document.querySelector('[data-store="apple"]'), p = document.querySelector('[data-store="play"]');
+      if (/iPhone|iPad|iPod/.test(ua) && a) btn.href = a.href; else if (/Android/.test(ua) && p) btn.href = p.href;
+      function onScroll() {
+        var y = window.scrollY;
+        top.classList.toggle('scrolled', y > 8);
+        if (dock && hero && end) {
+          var past = y > hero.offsetHeight - 80, atEnd = end.getBoundingClientRect().top < window.innerHeight;
+          dock.classList.toggle('show', past && !atEnd);
+        }
+      }
+      window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+      if ('IntersectionObserver' in window) {
+        var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }); }, { rootMargin: '0px 0px -8% 0px' });
+        document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
+      } else { document.querySelectorAll('.reveal').forEach(function (el) { el.classList.add('in'); }); }
+    })();
   </script>
 </body>
 </html>

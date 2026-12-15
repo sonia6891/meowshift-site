@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Meowshift: Vardiya Takvimi｜Vardiya, mesai, maaş günü</title>
-  <meta name="description" content="İş zaten yeterince yorucu, çizelgeyi Miyav'a bırak! Meowshift vardiyalı çalışanlar için: hemşireler, bakım personeli, fabrika ve mağaza ekipleri, güvenlik, otelcilik ve yarı zamanlı çalışanlar. Vardiyalarını gir; hangi gün çalıştığını, mesainin kaçta bittiğini ve bu ay aşağı yukarı ne kadar alacağını gör.">
+  <meta name="description" content="Vardiyalı çalışanlar için vardiya takvimi: hemşire, fabrika, mağaza ve güvenlik. Çizelge, vardiya alarmı, fazla mesai ve maaş hesabı, fotoğrafla bordro kontrolü.">
   <meta name="theme-color" content="#8b4e2d">
   <link rel="canonical" href="https://meowshift.pocketjoystudio.com/tr/">
   <link rel="alternate" hreflang="zh-Hant" href="https://meowshift.pocketjoystudio.com/">
@@ -30,7 +30,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Meowshift: Vardiya Takvimi">
   <meta property="og:title" content="Meowshift: Vardiya Takvimi｜Vardiya, mesai, maaş günü">
-  <meta property="og:description" content="İş zaten yeterince yorucu, çizelgeyi Miyav'a bırak! Meowshift vardiyalı çalışanlar için: hemşireler, bakım personeli, fabrika ve mağaza ekipleri, güvenlik, otelcilik ve yarı zamanlı çalışanlar. Vardiyalarını gir; hangi gün çalıştığını, mesainin kaçta bittiğini ve bu ay aşağı yukarı ne kadar alacağını gör.">
+  <meta property="og:description" content="Vardiyalı çalışanlar için vardiya takvimi: hemşire, fabrika, mağaza ve güvenlik. Çizelge, vardiya alarmı, fazla mesai ve maaş hesabı, fotoğrafla bordro kontrolü.">
   <meta property="og:image" content="https://meowshift.pocketjoystudio.com/assets/img/og-tr.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -38,82 +38,321 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="../assets/img/favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
-  <link rel="stylesheet" href="../assets/style.css">
+  <link rel="stylesheet" href="../assets/v2.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Meowshift: Vardiya Takvimi",
+  "alternateName": "Meowshift",
+  "description": "Vardiyalı çalışanlar için vardiya takvimi: hemşire, fabrika, mağaza ve güvenlik. Çizelge, vardiya alarmı, fazla mesai ve maaş hesabı, fotoğrafla bordro kontrolü.",
+  "url": "https://meowshift.pocketjoystudio.com/tr/",
+  "inLanguage": "tr",
+  "operatingSystem": "iOS, Android",
+  "applicationCategory": "BusinessApplication",
+  "image": "https://meowshift.pocketjoystudio.com/assets/img/icon-192.png",
+  "screenshot": "https://meowshift.pocketjoystudio.com/assets/shots/en/04-schedule.webp",
+  "downloadUrl": [
+    "https://apps.apple.com/app/id6817588985",
+    "https://play.google.com/store/apps/details?id=com.lumilab.meowwork&hl=tr"
+  ],
+  "sameAs": [
+    "https://apps.apple.com/app/id6817588985",
+    "https://play.google.com/store/apps/details?id=com.lumilab.meowwork&hl=tr"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "Pocket Joy Studio",
+    "url": "https://pocketjoystudio.com/"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Meowshift nedir?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Meowshift, vardiyalı çalışanlar için iPhone ve Android’de bir vardiya takvimi uygulaması. Çizelge, alarm, fazla mesai ve maaş tek yerde: hangi gün çalıştığını, mesainin kaçta bittiğini ve bu ay aşağı yukarı ne kadar alacağını görürsün."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Deneme ücretli mi?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Hayır. İndirdikten sonra 7 gün boyunca tüm PRO özellikleri açık; ödeme yok, otomatik ücretlendirme yok."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "7 gün bitince ne olur?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sonrasında uygulamayı kullanmaya devam etmek için PRO aboneliği gerekir; sürekli ücretsiz bir sürüm yok. Verilerin saklanır ve abone olunca hepsi geri gelir."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Uygulama şirketimin kurallarına göre mi hesaplar?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Evet. Kurulumda şirketinde geçerli olanı girersin: yıllık izin günleri, hastalık izni günleri, maaş günü, günlük çalışma saati ve fazla mesainin nasıl ödendiği. Uygulama bunlarla hesaplar, hepsini sonra değiştirebilirsin."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Ana iş ve ek iş: çizelgeyi ve maaşı ayrı tutabilir miyim?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Evet. Her işin kendi vardiyaları, kendi maaş günü ve kendi ücret ayarları var. Fazla mesai ve izinler ayrı kaydedilir, maaş ayrı tahmin edilir ve sonra toplanır. İki işin saatleri çakışırsa önceden uyarı alırsın."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Bordro kontrolü nasıl çalışır?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Bordronun fotoğrafını çek ya da bir görsel veya dosya seç. Yapay zekâ temel ücreti, fazla mesaiyi ve kesintileri okur ve uygulamanın çizelgene göre yaptığı tahminle kalem kalem karşılaştırır. Ne kadar eksik olduğunu ve hangi kalemin tutmadığını görürsün."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Normal bir alarmdan farkı ne?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Vardiya alarmı çizelgeni takip eder: uyanma saatini ertesi günün vardiyasına göre ayarlar, boş günlerde çalmaz ve fazla mesai olan günlerde daha erken çalabilir. Yatmadan önce bir şey değiştirmen gerekmez."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Aboneliği nasıl iptal ederim?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Abonelik App Store veya Google Play üzerinden yürür. Telefonunun abonelik ayarlarından istediğin zaman iptal edebilirsin."
+      }
+    }
+  ]
+}
+  </script>
 </head>
 <body>
-  <header class="top">
+  <header class="top" id="top">
     <div class="wrap">
-      <a class="brand" href="../tr/"><img src="../assets/img/icon-192.png" alt="" width="38" height="38"><span>Meowshift</span></a>
+      <a class="brand" href="./"><img src="../assets/img/icon-192.png" alt="" width="38" height="38"><span>Meowshift</span></a>
+      <nav class="nav" aria-label="Ana menü">
+        <a href="features.html">Özellikler</a>
+        <a href="#plans">Abonelik</a>
+        <a href="#faq">Sorular</a>
+      </nav>
       <details class="langs">
         <summary aria-label="Language"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 12h18M12 2.8c2.6 2.6 3.8 5.7 3.8 9.2s-1.2 6.6-3.8 9.2c-2.6-2.6-3.8-5.7-3.8-9.2S9.4 5.4 12 2.8z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>Türkçe</summary>
         <nav class="menu" aria-label="Language"><a href="../" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh">繁體中文</a><a href="../zh-Hans/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-Hans">简体中文</a><a href="../en/" hreflang="en" lang="en" data-lang="en">English</a><a href="../ja/" hreflang="ja" lang="ja" data-lang="ja">日本語</a><a href="../ko/" hreflang="ko" lang="ko" data-lang="ko">한국어</a><a href="../hi/" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a><a href="../vi/" hreflang="vi" lang="vi" data-lang="vi">Tiếng Việt</a><a href="../da/" hreflang="da" lang="da" data-lang="da">Dansk</a><a href="../ru/" hreflang="ru" lang="ru" data-lang="ru">Русский</a><a href="../id/" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a><a href="../tr/" hreflang="tr" lang="tr" data-lang="tr" aria-current="page">Türkçe</a><a href="../de/" hreflang="de" lang="de" data-lang="de">Deutsch</a><a href="../fr/" hreflang="fr" lang="fr" data-lang="fr">Français</a><a href="../pl/" hreflang="pl" lang="pl" data-lang="pl">Polski</a><a href="../th/" hreflang="th" lang="th" data-lang="th">ไทย</a><a href="../it/" hreflang="it" lang="it" data-lang="it">Italiano</a><a href="../nl/" hreflang="nl" lang="nl" data-lang="nl">Nederlands</a><a href="../pt/" hreflang="pt-BR" lang="pt-BR" data-lang="pt">Português</a><a href="../es/" hreflang="es" lang="es" data-lang="es">Español</a></nav>
       </details>
+      <a class="btn red" href="#download">7 gün ücretsiz dene</a>
     </div>
   </header>
 
+  <main>
   <section class="hero">
     <div class="wrap">
       <div>
-        <span class="eyebrow">Meowshift: Vardiya Takvimi</span>
-        <h1>İş zaten yeterince yorucu, çizelgeyi Miyav'a bırak!</h1>
-        <ul class="chips"><li>Vardiya</li><li>Mesai</li><li>Maaş günü</li></ul>
+        <span class="pill"><i>🐾</i>Vardiyalı çalışanlar için</span>
+        <h1>İş zaten yeterince yorucu,<br><em>çizelgeyi Miyav’a bırak</em>!</h1>
+        <p class="lede">Çizelge, alarm, fazla mesai ve maaş tek yerde. Vardiyalarını gir; hangi gün çalıştığını, mesainin kaçta bittiğini ve bu ay aşağı yukarı ne kadar alacağını gör.</p>
         <div class="cta">
-        <a class="store" href="https://apps.apple.com/app/id6817588985" rel="noopener" data-store="apple"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8s1.9.8 3.2.8c1.3 0 2.1-1.2 2.9-2.4.9-1.4 1.3-2.7 1.3-2.8-.1 0-2.4-.9-2.4-3.9zM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg><span><small>İndir</small><b>App Store</b></span></a>
-        <a class="store" href="https://play.google.com/store/apps/details?id=com.lumilab.meowwork&amp;hl=tr" rel="noopener" data-store="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34A853" d="M3.6 2.2 13.8 12 3.6 21.8c-.4-.2-.6-.6-.6-1.1V3.3c0-.5.2-.9.6-1.1z"/><path fill="#FBBC04" d="m17.2 8.6 3.4 2c.9.5.9 1.8 0 2.3l-3.4 2L13.8 12z"/><path fill="#4285F4" d="M3.6 2.2c.3-.2.8-.2 1.2 0l12.4 6.4-3.4 3.4z"/><path fill="#EA4335" d="m13.8 12 3.4 3.4-12.4 6.4c-.4.2-.9.2-1.2 0z"/></svg><span><small>İndir</small><b>Google Play</b></span></a>
+          <a class="store" href="https://apps.apple.com/app/id6817588985" rel="noopener" data-store="apple"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8s1.9.8 3.2.8c1.3 0 2.1-1.2 2.9-2.4.9-1.4 1.3-2.7 1.3-2.8-.1 0-2.4-.9-2.4-3.9zM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg><span><small>İndir</small><b>App Store</b></span></a>
+          <a class="store" href="https://play.google.com/store/apps/details?id=com.lumilab.meowwork&amp;hl=tr" rel="noopener" data-store="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34A853" d="M3.6 2.2 13.8 12 3.6 21.8c-.4-.2-.6-.6-.6-1.1V3.3c0-.5.2-.9.6-1.1z"/><path fill="#FBBC04" d="m17.2 8.6 3.4 2c.9.5.9 1.8 0 2.3l-3.4 2L13.8 12z"/><path fill="#4285F4" d="M3.6 2.2c.3-.2.8-.2 1.2 0l12.4 6.4-3.4 3.4z"/><path fill="#EA4335" d="m13.8 12 3.4 3.4-12.4 6.4c-.4.2-.9.2-1.2 0z"/></svg><span><small>İndir</small><b>Google Play</b></span></a>
+        </div>
+        <ul class="note">
+          <li><svg class="ico" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>İlk 7 gün tüm özellikler ücretsiz</li>
+          <li><svg class="ico" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Ödeme yok, otomatik ücretlendirme yok</li>
+          <li><svg class="ico" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>iPhone · Android</li>
+        </ul>
+        <p class="jump"><a href="#all">Önce neler yapabildiğine bak ↓</a></p>
       </div>
-        <p class="gift">🎁 İlk 7 gün tüm PRO</p>
-      </div>
-      <div class="stage">
-        <img class="poster" src="../assets/shots/en/01-wall.webp" alt="" width="540" height="1173">
+      <div class="stage" aria-hidden="true">
+        <div class="disc"></div>
+        <div class="phone"><img src="../assets/shots/en/01-wall.webp" alt="Meowshift" width="540" height="1173"></div>
         <img class="cat" src="../assets/img/cat-tie.webp" alt="" width="420" height="505">
+        <div class="sticker s1"><b>⏰</b>Alarm çizelgeye göre çalar</div>
+        <div class="sticker s2"><b>💰</b>Fazla mesai hesaplanır</div>
+        <div class="sticker s3"><b>🧾</b>Bordro kontrol edilir</div>
       </div>
     </div>
   </section>
 
-  <section class="block" id="about">
+  <div class="who">
     <div class="wrap">
-      <h2>Meowshift nedir?</h2>
-      <div class="what"><img src="../assets/img/cat-peek.webp" alt="" width="360" height="251" loading="lazy"><p>Meowshift vardiyalı çalışanlar için: hemşireler, bakım personeli, fabrika ve mağaza ekipleri, güvenlik, otelcilik ve yarı zamanlı çalışanlar. Vardiyalarını gir; hangi gün çalıştığını, mesainin kaçta bittiğini ve bu ay aşağı yukarı ne kadar alacağını gör.</p></div>
+      <span>Vardiyalı çalışma için yapıldı</span>
+      <ul><li>Hemşireler</li><li>Bakım personeli</li><li>Fabrika</li><li>Mağaza</li><li>Güvenlik</li><li>Otelcilik</li><li>Yarı zamanlı</li></ul>
     </div>
-  </section>
+  </div>
 
-  <section class="block alt" id="features">
+  <section class="block night" id="all">
     <div class="wrap">
-      <h2>Neler yapabilir?</h2>
-      <div class="grid">
-        <div class="card"><img src="../assets/img/feat-schedule.jpg" alt="" width="640" height="400" loading="lazy"><div class="body"><h3>VARDİYA ÇİZELGESİ</h3><ul><li>Sabah, akşam, gece vardiyaları ve boş günler tek takvimde; 2 çalış 2 boş, 2-2-3 ya da haftada 5 günü hazır kullan veya şirketinin düzenini kendin kur</li><li><b>Her gün farklı saatler</b>: istediğin günün saatlerini ayrıca değiştir; yarım gün ve saatlik izin de girilebilir</li><li>Birkaç günü seçip tek seferde doldur (geri alınabilir)</li></ul></div></div>
-        <div class="card"><img src="../assets/img/feat-pay.jpg" alt="" width="640" height="400" loading="lazy"><div class="body"><h3>MAAŞ</h3><ul><li>Aylık, saatlik ve yarı zamanlı ücret; saatler çizelgeden otomatik toplanır</li><li>Birden fazla iş, her birinin kendi maaşı ve maaş günü, hepsi tek maaş takviminde</li><li>Fazla mesai, şirketinin kendi oranlarıyla</li></ul></div></div>
-        <div class="card"><img src="../assets/img/feat-leave.jpg" alt="" width="640" height="400" loading="lazy"><div class="body"><h3>İZİNLER</h3><ul><li>Şirketindeki yıllık izin, hastalık izni ve mazeret izni; bakiye kendiliğinden güncellenir, izin süresi dolmadan hatırlatılır</li></ul></div></div>
-        <div class="card"><img src="../assets/img/feat-day.jpg" alt="" width="640" height="400" loading="lazy"><div class="body"><h3>HER GÜN</h3><ul><li>Sabah, akşam ve gece vardiyaları için ayrı vardiya alarmı, boş günlerde çalmaz</li><li><b>Sana özel Miyav Asistan</b>: ona bir isim ver, sonra konuşarak ya da yazarak tek cümleyle vardiya, izin, fazla mesai veya saat değişikliği gir; seninle iş ve ruh hâlin hakkında sohbet de eder</li><li><b>Vardiya takas defteri</b>: hangi gün takas yaptın, kim kime vardiya borçlu</li></ul></div></div>
+      <div class="head reveal">
+        <h2>Uygulama sana nerede yardım eder?</h2>
+        <p>Ekranları ve açıklamaları görmek için bir bölüme dokun.</p>
       </div>
+      <div class="hub reveal">
+        <a href="features.html#schedule"><b>📅</b><strong>Çizelge</strong><span>Vardiya türleri, birkaç gün birden, çakışma uyarısı</span></a>
+        <a href="features.html#attendance"><b>🗓️</b><strong>Mesai ve izinler</strong><span>Fazla mesai, izinler ve izin bakiyesi</span></a>
+        <a href="features.html#pay"><b>💰</b><strong>Maaş</strong><span>Tahmin, kesintiler, PDF ve Excel raporları</span></a>
+        <a href="features.html#assistant"><b>💬</b><strong>Miyav Asistan</strong><span>Tek cümleyle fazla mesai, izin veya yeni saat gir</span></a>
+        <a href="features.html#alarm"><b>⏰</b><strong>Alarm ve widget’lar</strong><span>Çizelgeye göre çalar, vardiyan ana ekranda</span></a>
+        <a href="features.html#more"><b>☁️</b><strong>Senkronizasyon ve yedek</strong><span>Telefon değiştirsen de her şey geri gelir</span></a>
+        <a href="features.html#pay"><b>🧾</b><strong>Bordro kontrolü</strong><span>Bordro fotoğrafı, kalem kalem karşılaştırılır</span></a>
+        <a href="features.html#schedule"><b>💼</b><strong>Birden fazla iş</strong><span>Ana iş ve ek iş, her birinin kendi maaşı ve maaş günü</span></a>
+      </div>
+      <div class="center"><a class="btn red big" href="features.html">Tüm özellikleri gör →</a></div>
     </div>
   </section>
 
-  <section class="block" id="screens">
+  <section class="block" id="features">
     <div class="wrap">
-      <h2>Uygulamaya göz at</h2>
-      <div class="shots">
-        <img src="../assets/shots/en/01-wall.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/en/02-chat.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/en/03-reconcile.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/en/04-schedule.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/en/05-jobs.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/en/06-realwage.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/en/07-swaps.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/en/08-moodbadge.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/en/09-wakeup.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/en/10-proopen.webp" alt="" width="540" height="1173" loading="lazy">
+      <div class="head reveal">
+        <h2>İşte lazım olan her şey burada</h2>
+        <p>Çizelgeyi grup sohbetinde aramak ya da fazla mesai için hesap makinesi açmak yok.</p>
+      </div>
+
+      <article class="feat reveal">
+        <div class="shot"><img src="../assets/shots/en/04-schedule.webp" alt="Çizelge: sabah, akşam ve gece vardiyaları aylık takvimde" width="540" height="1173" loading="lazy"></div>
+        <div>
+          <span class="tag"><b>📅</b>Çizelge</span>
+          <h3>Her gün farklı saatler mi?<br><span>Sorun değil</span></h3>
+          <ul class="checks">
+            <li>2 çalış 2 boş, 2-2-3 ya da haftada 5 günü hazır kullan veya şirketinin düzenini kendin kur</li>
+            <li>Birkaç günü seçip tek seferde doldur, geri alınabilir</li>
+            <li>İstediğin günün saatlerini ayrıca değiştir; yarım gün ve saatlik izin de girilebilir</li>
+          </ul>
+          <a class="more" href="features.html#schedule">Çizelge hakkında her şey →</a>
+        </div>
+      </article>
+
+      <article class="feat flip c2 reveal">
+        <div class="shot"><img src="../assets/shots/en/02-chat.webp" alt="Miyav Asistan: tek cümle ve vardiya değişti" width="540" height="1173" loading="lazy"></div>
+        <div>
+          <span class="tag"><b>💬</b>Miyav Asistan</span>
+          <h3>Tek cümle,<br><span>ve kaydedildi</span></h3>
+          <ul class="checks">
+            <li>Yazarak ya da konuşarak: fazla mesai, izin, vardiya değişikliği veya randevu gir</li>
+            <li>“Sonraki maaş ne zaman?” ya da “Bu ay kaç saat fazla mesai yaptım?” gibi sorulara da cevap verir</li>
+            <li>Her değişikliği önce sana gösterir; sen onaylamadan kaydetmez</li>
+          </ul>
+          <a class="more" href="features.html#assistant">Miyav Asistan neler yapar →</a>
+        </div>
+      </article>
+
+      <article class="feat c3 reveal">
+        <div class="shot"><img src="../assets/shots/en/03-reconcile.webp" alt="Bordro kontrolü: Miyav eksik ödenen fazla mesaiyi bulur" width="540" height="1173" loading="lazy"></div>
+        <div>
+          <span class="tag"><b>🧾</b>Bordro kontrolü</span>
+          <h3>Fazla mesai eksik mi ödendi?<br><span>Miyav bulur</span></h3>
+          <ul class="checks">
+            <li>Bordronun fotoğrafını çek ya da dosyayı yükle, kalem kalem kontrol et</li>
+            <li>Ne kadar eksik olduğunu ve hangi kalemin tutmadığını görürsün</li>
+            <li>Karşılaştırma, çizelgenden ve şirketinin oranlarından yapılan tahminle yapılır</li>
+          </ul>
+          <a class="more" href="features.html#pay">Maaş hakkında her şey →</a>
+        </div>
+      </article>
+
+      <article class="feat flip c4 reveal">
+        <div class="shot"><img src="../assets/shots/en/05-jobs.webp" alt="Birden fazla iş: iki işin maaşı ve maaş günü" width="540" height="1173" loading="lazy"></div>
+        <div>
+          <span class="tag"><b>💼</b>Birden fazla iş</span>
+          <h3>İki iş,<br><span>her maaş ayrı</span></h3>
+          <ul class="checks">
+            <li>Ana iş ve ek iş, her birinin kendi çizelgesi, maaş günü ve ücreti</li>
+            <li>İki işin saatleri çakışırsa uygulama önceden uyarır</li>
+            <li>Maaş takviminde paranın ne zaman yatacağını bir bakışta görürsün</li>
+          </ul>
+          <a class="more" href="features.html#schedule">Birden fazla iş nasıl kullanılır →</a>
+        </div>
+      </article>
+
+      <article class="feat c2 reveal">
+        <div class="shot"><img src="../assets/shots/en/09-wakeup.webp" alt="Vardiya alarmı: her vardiya için ayrı uyanma saati" width="540" height="1173" loading="lazy"></div>
+        <div>
+          <span class="tag"><b>⏰</b>Vardiya alarmı</span>
+          <h3>Vardiyadan önce<br><span>Miyav seni uyandırır</span></h3>
+          <ul class="checks">
+            <li>Yarın sabah vardiyası mı? Daha erken çalar. Gece mi? Daha geç. Yatmadan önce ayar yok</li>
+            <li>Boş günlerde çalmaz, fazla mesai günlerinde daha erken çalar</li>
+            <li>Widget’lar ve Apple Watch bugünkü vardiyanı gösterir</li>
+          </ul>
+          <a class="more" href="features.html#alarm">Alarm ve widget’lar →</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="block alt" id="extras">
+    <div class="wrap">
+      <div class="head reveal">
+        <h2>Diğer işe yarar özellikler</h2>
+      </div>
+      <div class="minis">
+        <a class="mini reveal" href="features.html#attendance"><div class="pic"><img src="../assets/shots/en/07-swaps.webp" alt="Vardiya takas defteri" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>Vardiya takas defteri</h4><p>Hangi gün takas yaptın, kim kime vardiya borçlu.</p></div></a>
+        <a class="mini reveal" href="features.html#attendance"><div class="pic"><img src="../assets/shots/en/06-realwage.webp" alt="Vardiya kapatma hesabı" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>Vardiya kapatma hesabı</h4><p>Birinin yerine çalışmadan önce ne kadar fazla kazanacağını gör.</p></div></a>
+        <a class="mini reveal" href="features.html#more"><div class="pic"><img src="../assets/shots/en/08-moodbadge.webp" alt="Ruh hâli kartları ve başarımlar" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>Ruh hâli kartları ve başarımlar</h4><p>Fazla mesai günlerinde arkadaşlarınla paylaşabileceğin bir kart çıkar.</p></div></a>
       </div>
     </div>
   </section>
 
   <section class="block alt" id="plans">
     <div class="wrap">
-      <h2>Önce 7 gün ücretsiz dene, sonra karar ver</h2>
-      <p class="giftbox">🎁 Deneme süresince tüm PRO özellikleri açık, ödeme yok. Sonrasında devam etmek için PRO gerekir; verilerin kalır.</p>
+      <div class="head reveal">
+        <h2>Önce 7 gün ücretsiz dene, sonra karar ver</h2>
+        <p>Deneme süresince tüm PRO özellikleri açık, ödeme yok.</p>
+      </div>
       <div class="plans">
-        <div class="plan"><h3>İlk 7 gün</h3><ul><li>Tüm PRO özellikleri 7 gün açık</li><li>Ödeme yok, otomatik ücretlendirme yok</li><li>Sonrasında devam etmek için PRO gerekir; verilerin kalır</li></ul></div>
-        <div class="plan pro"><img class="jump" src="../assets/img/cat-jump.webp" alt="" width="260" height="370" loading="lazy"><h3>MEOWSHIFT PRO (ABONELİK)</h3><ul><li>Miyav Asistan</li><li>İkinci iş ve sonrası; her ay için çizelge</li><li>Fazla mesai ayrıntıları, kesintiler, net maaş ve günlük kazanç</li><li>Bordroyu fotoğraftan ya da dosyadan okuma ve eksik ödeme ile fazla kesintiyi bulmak için kalem kalem kontrol; geçmiş bordro kontrolü ve aydan aya karşılaştırma</li><li>Kontrol, eksik ödenmiş olabilecek yerleri gösterir; tutmayan kalemleri kendin ekleyebilirsin, geçmişte ve dışa aktarımda kalır</li><li>İzin bakiyeleri ve süre dolumu hatırlatmaları</li><li>Widget'lar, Apple Watch, Dynamic Island ve Kilit Ekranı'nda canlı geri sayım<span class="os">iOS</span></li><li>Başarımlar, Birikim hedefi, Miyav'ın yıl özeti</li><li>Yıllık maaş grafiği, Uzun tatil sihri, Vardiya kapatma hesabı</li><li>Çizelgeyi görsel ya da PDF olarak paylaş; PDF ve Excel maaş raporları</li><li>Bulut senkronizasyonu ve otomatik yedek</li></ul></div>
+        <div class="plan reveal">
+          <h3>İlk 7 gün</h3>
+          <div class="price">Ücretsiz</div>
+          <p class="sub">İndirdikten sonra başlar</p>
+          <ul class="checks">
+            <li>Tüm PRO özellikleri 7 gün açık</li>
+            <li>Ödeme yok, otomatik ücretlendirme yok</li>
+            <li>Sonrasında devam etmek için PRO gerekir; verilerin kalır</li>
+          </ul>
+          <a class="btn ghost" href="#download">Ücretsiz indir</a>
+        </div>
+        <div class="plan reveal">
+          <h3>Aylık</h3>
+          <div class="price">PRO<small> / ay</small></div>
+          <p class="sub">Mağazadan istediğin zaman iptal et</p>
+          <ul class="checks">
+            <li>Miyav Asistan, fotoğrafla bordro kontrolü</li>
+            <li>Birden fazla iş, her ay için çizelge</li>
+            <li>İzin bakiyeleri, widget’lar, Apple Watch</li>
+            <li>Bulut senkronizasyonu ve otomatik yedek</li>
+          </ul>
+          <a class="btn ghost" href="#download">Hemen dene</a>
+        </div>
+        <div class="plan best reveal">
+          <img class="cat" src="../assets/img/cat-jump.webp" alt="" width="260" height="370" loading="lazy">
+          <h3>Yıllık</h3>
+          <div class="price">PRO<small> / yıl</small></div>
+          <p class="sub">Aylıkla aynı özellikler</p>
+          <ul class="checks">
+            <li>Miyav Asistan, fotoğrafla bordro kontrolü</li>
+            <li>Birden fazla iş, her ay için çizelge</li>
+            <li>İzin bakiyeleri, widget’lar, Apple Watch</li>
+            <li>Bulut senkronizasyonu ve otomatik yedek</li>
+          </ul>
+          <a class="btn red" href="#download">Hemen dene</a>
+        </div>
+      </div>
+      <div class="seats reveal">
+        <img src="../assets/img/cat-hug.webp" alt="" width="220" height="396" loading="lazy">
+        <div><h4>Duo</h4><p>İki kişi birlikte PRO, aylık ya da yıllık.</p></div>
+        <div><h4>Aile (4 kişi)</h4><p>Tüm aile PRO kullanır, aylık ya da yıllık.</p></div>
       </div>
       <p class="fine">Fiyatlar bölgeye göre değişir; geçerli fiyat App Store veya Google Play’de görünendir. Abonelik otomatik yenilenir, mağazadan istediğin zaman iptal edebilirsin.<br>Tahminler yalnızca bilgi amaçlıdır; kesin tutar işvereninin bordrosundadır.</p>
     </div>
@@ -121,38 +360,94 @@
 
   <section class="block" id="privacy">
     <div class="wrap">
-      <h2>Verilerin, kararın</h2>
-      <div class="trust"><div><span>📱</span>Vardiyaların, maaşın ve izinlerin önce telefonunda saklanır</div><div><span>☁️</span>Bulut eşitleme PRO ile gelir ve yalnızca sen açınca başlar</div><div><span>👋</span>Hesap açmadan başlayabilirsin</div><div><span>🗑️</span>Hesabını istediğin zaman uygulamadan silebilirsin</div></div>
+      <div class="head reveal">
+        <h2>Verilerin, kararın</h2>
+      </div>
+      <div class="trust reveal">
+        <div><b>📱</b><strong>Önce telefonunda</strong><span>Vardiyaların, maaşın ve izinlerin önce telefonunda saklanır.</span></div>
+        <div><b>☁️</b><strong>Sen istersen yüklenir</strong><span>Bulut eşitleme PRO ile gelir ve yalnızca sen açınca başlar.</span></div>
+        <div><b>👋</b><strong>Hesap açmadan başla</strong><span>İndir, aç ve hemen çizelgeni kur.</span></div>
+        <div><b>🗑️</b><strong>Hesabını istediğin zaman sil</strong><span>Uygulamadan hesabını ve verilerini kalıcı olarak silebilirsin.</span></div>
+      </div>
     </div>
   </section>
 
-  <section class="block end" id="download">
+  <section class="block alt" id="faq">
+    <div class="wrap">
+      <div class="head reveal">
+        <h2>Sık sorulan sorular</h2>
+      </div>
+      <div class="faq reveal">
+        <details><summary>Meowshift nedir?</summary><p>Meowshift, vardiyalı çalışanlar için iPhone ve Android’de bir vardiya takvimi uygulaması. Çizelge, alarm, fazla mesai ve maaş tek yerde: hangi gün çalıştığını, mesainin kaçta bittiğini ve bu ay aşağı yukarı ne kadar alacağını görürsün.</p></details>
+        <details><summary>Deneme ücretli mi?</summary><p>Hayır. İndirdikten sonra 7 gün boyunca tüm PRO özellikleri açık; ödeme yok, otomatik ücretlendirme yok.</p></details>
+        <details><summary>7 gün bitince ne olur?</summary><p>Sonrasında uygulamayı kullanmaya devam etmek için PRO aboneliği gerekir; sürekli ücretsiz bir sürüm yok. Verilerin saklanır ve abone olunca hepsi geri gelir.</p></details>
+        <details><summary>Uygulama şirketimin kurallarına göre mi hesaplar?</summary><p>Evet. Kurulumda şirketinde geçerli olanı girersin: yıllık izin günleri, hastalık izni günleri, maaş günü, günlük çalışma saati ve fazla mesainin nasıl ödendiği. Uygulama bunlarla hesaplar, hepsini sonra değiştirebilirsin.</p></details>
+        <details><summary>Ana iş ve ek iş: çizelgeyi ve maaşı ayrı tutabilir miyim?</summary><p>Evet. Her işin kendi vardiyaları, kendi maaş günü ve kendi ücret ayarları var. Fazla mesai ve izinler ayrı kaydedilir, maaş ayrı tahmin edilir ve sonra toplanır. İki işin saatleri çakışırsa önceden uyarı alırsın.</p></details>
+        <details><summary>Bordro kontrolü nasıl çalışır?</summary><p>Bordronun fotoğrafını çek ya da bir görsel veya dosya seç. Yapay zekâ temel ücreti, fazla mesaiyi ve kesintileri okur ve uygulamanın çizelgene göre yaptığı tahminle kalem kalem karşılaştırır. Ne kadar eksik olduğunu ve hangi kalemin tutmadığını görürsün.</p></details>
+        <details><summary>Normal bir alarmdan farkı ne?</summary><p>Vardiya alarmı çizelgeni takip eder: uyanma saatini ertesi günün vardiyasına göre ayarlar, boş günlerde çalmaz ve fazla mesai olan günlerde daha erken çalabilir. Yatmadan önce bir şey değiştirmen gerekmez.</p></details>
+        <details><summary>Aboneliği nasıl iptal ederim?</summary><p>Abonelik App Store veya Google Play üzerinden yürür. Telefonunun abonelik ayarlarından istediğin zaman iptal edebilirsin.</p></details>
+      </div>
+      <div class="center"><a class="more" href="features.html">Tüm özellikler →</a></div>
+    </div>
+  </section>
+
+  <section class="end" id="download">
     <div class="wrap">
       <img class="icon" src="../assets/img/icon-192.png" alt="" width="96" height="96">
-      <h2>Meowshift: Vardiya Takvimi</h2>
-      <p class="sub">Vardiya, mesai, maaş günü</p>
+      <h2>Bugünden itibaren çizelgen Miyav’a emanet</h2>
+      <p>İlk 7 gün tüm özellikler ücretsiz; ödeme yok, otomatik ücretlendirme yok.</p>
       <div class="cta">
         <a class="store" href="https://apps.apple.com/app/id6817588985" rel="noopener" data-store="apple"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8s1.9.8 3.2.8c1.3 0 2.1-1.2 2.9-2.4.9-1.4 1.3-2.7 1.3-2.8-.1 0-2.4-.9-2.4-3.9zM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg><span><small>İndir</small><b>App Store</b></span></a>
         <a class="store" href="https://play.google.com/store/apps/details?id=com.lumilab.meowwork&amp;hl=tr" rel="noopener" data-store="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34A853" d="M3.6 2.2 13.8 12 3.6 21.8c-.4-.2-.6-.6-.6-1.1V3.3c0-.5.2-.9.6-1.1z"/><path fill="#FBBC04" d="m17.2 8.6 3.4 2c.9.5.9 1.8 0 2.3l-3.4 2L13.8 12z"/><path fill="#4285F4" d="M3.6 2.2c.3-.2.8-.2 1.2 0l12.4 6.4-3.4 3.4z"/><path fill="#EA4335" d="m13.8 12 3.4 3.4-12.4 6.4c-.4.2-.9.2-1.2 0z"/></svg><span><small>İndir</small><b>Google Play</b></span></a>
       </div>
     </div>
+    <img class="cat2" src="../assets/img/cat-peek.webp" alt="" width="360" height="251" loading="lazy">
     <img class="cat" src="../assets/img/cat-wave.webp" alt="" width="300" height="416" loading="lazy">
   </section>
+  </main>
 
   <footer>
     <div class="wrap">
-      <nav>
-        <a href="../privacy-tr.html">Gizlilik politikası</a>
-        <a href="../terms-tr.html">Hizmet şartları</a>
-        <a href="../support-tr.html">Destekle iletişime geç</a>
-      </nav>
-      <span>© 2026 <a href="https://pocketjoystudio.com/" rel="noopener">Pocket Joy Studio</a></span>
+      <div>
+        <div class="brandf"><img src="../assets/img/icon-192.png" alt="" width="34" height="34">Meowshift</div>
+        <p>Çizelge · Alarm · Fazla mesai · Maaş</p>
+      </div>
+      <div><h5>Uygulama</h5><a href="features.html">Tüm özellikler</a><a href="#plans">Abonelik ve fiyatlar</a><a href="#faq">Sık sorulan sorular</a></div>
+      <div><h5>Uygulamada</h5><a href="features.html#schedule">Çizelge</a><a href="features.html#pay">Maaş</a><a href="features.html#assistant">Miyav Asistan</a></div>
+      <div><h5>Destek</h5><a href="../support-tr.html">Destekle iletişime geç</a><a href="../privacy-tr.html">Gizlilik politikası</a><a href="../terms-tr.html">Hizmet şartları</a></div>
+      <div class="copy"><span>Son sürüm 3.1.4 · 10.12.2026 güncellendi</span><span>© 2026 <a href="https://pocketjoystudio.com/" rel="noopener">Pocket Joy Studio</a></span></div>
     </div>
   </footer>
+
+  <div class="dock" id="dock">
+    <img src="../assets/img/icon-192.png" alt="" width="40" height="40">
+    <div><strong>Meowshift</strong><span>İlk 7 gün tüm özellikler ücretsiz</span></div>
+    <a class="btn red" id="dockbtn" href="#download">Ücretsiz indir</a>
+  </div>
+
   <script>
-    document.querySelectorAll('[data-lang]').forEach(function (a) {
-      a.addEventListener('click', function () { try { localStorage.setItem('meowshift-lang', a.getAttribute('data-lang')); } catch (e) {} });
-    });
+    (function () {
+      document.querySelectorAll('[data-lang]').forEach(function (a) {
+        a.addEventListener('click', function () { try { localStorage.setItem('meowshift-lang', a.getAttribute('data-lang')); } catch (e) {} });
+      });
+      var top = document.getElementById('top'), dock = document.getElementById('dock'), hero = document.querySelector('.hero, .fhero'), end = document.getElementById('download');
+      var ua = navigator.userAgent || '', btn = document.getElementById('dockbtn');
+      var a = document.querySelector('[data-store="apple"]'), p = document.querySelector('[data-store="play"]');
+      if (/iPhone|iPad|iPod/.test(ua) && a) btn.href = a.href; else if (/Android/.test(ua) && p) btn.href = p.href;
+      function onScroll() {
+        var y = window.scrollY;
+        top.classList.toggle('scrolled', y > 8);
+        if (dock && hero && end) {
+          var past = y > hero.offsetHeight - 80, atEnd = end.getBoundingClientRect().top < window.innerHeight;
+          dock.classList.toggle('show', past && !atEnd);
+        }
+      }
+      window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+      if ('IntersectionObserver' in window) {
+        var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }); }, { rootMargin: '0px 0px -8% 0px' });
+        document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
+      } else { document.querySelectorAll('.reveal').forEach(function (el) { el.classList.add('in'); }); }
+    })();
   </script>
 </body>
 </html>

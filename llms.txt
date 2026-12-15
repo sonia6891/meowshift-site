@@ -1,0 +1,33 @@
+# Meowshift（喵的，又要上班了）
+
+> Meowshift is a shift work calendar app for iPhone and Android, made for people who work shifts (nurses, caregivers, factory, security, restaurant, retail and part-time workers). It keeps the shift schedule, shift alarms, overtime and leave records, pay estimates and payslip checks in one app. Its names in other stores: 喵的，又要上班了 (Chinese), にゃんシフト (Japanese), 냥시프트 (Korean). Publisher: Pocket Joy Studio.
+
+## What it does
+- Shift schedule: your own shift types and times, ready-made rotations (2 on 2 off, 2-2-3, 5-day week, 4-crew 3-shift in Taiwan/Japan/Korea) or your company's own cycle, fill several days with one swipe, several jobs kept apart with clash alerts.
+- Overtime and leave: log overtime and leave by the day; leave balances update as you take time off, with a reminder before leave runs out.
+- Pay: line-by-line pay estimate (base pay, allowances, overtime, deductions, take-home); monthly, hourly and per-shift pay; Excel/PDF export. Estimates only; the employer's payslip is the final word.
+- Payslip check: photograph a payslip and the app compares it line by line with its own estimate and shows what doesn't match.
+- Meow Assistant: an in-app assistant that logs overtime, leave or a shift change from one typed or spoken sentence; every change is confirmed by the user before it is saved.
+- Shift alarm: wake-up time follows the next day's shift, quiet on full days off, can ring earlier on overtime days.
+- Widgets (iOS), Apple Watch, cloud sync and backup, account deletion inside the app.
+
+## Labor rules
+- Built-in labor-law calculations for Taiwan (Labor Standards Act overtime rates, annual leave), Japan (労働基準法 premiums, paid leave, Japanese holidays, income-threshold estimate) and South Korea (근로기준법 premiums, statutory annual leave, weekly holiday allowance 주휴수당).
+- In other countries the user sets overtime rates, leave, payday and working hours to match their own company.
+
+## Languages
+- The app and this site are available in 19 languages: Traditional Chinese, Simplified Chinese, English, Japanese, Korean, Hindi, Vietnamese, Danish, Russian, Indonesian, Turkish, German, French, Polish, Thai, Italian, Dutch, Portuguese (Brazil), Spanish.
+
+## Price
+- First 7 days: every PRO feature open, no payment needed.
+- After that, a PRO subscription (monthly or yearly) is needed to keep using the app; there is no long-term free version.
+- Taiwan prices: NT$99 per month, NT$790 per year. Other regions: the price shown in the App Store or Google Play.
+
+## Links
+- Website (Traditional Chinese): https://meowshift.pocketjoystudio.com/
+- Website (English): https://meowshift.pocketjoystudio.com/en/
+- All features (English): https://meowshift.pocketjoystudio.com/en/features.html
+- App Store: https://apps.apple.com/us/app/meowshift-shift-work-calendar/id6817588985
+- Google Play: https://play.google.com/store/apps/details?id=com.lumilab.meowwork
+- Support: https://meowshift.pocketjoystudio.com/support-en.html
+- Privacy policy: https://meowshift.pocketjoystudio.com/privacy-en.html

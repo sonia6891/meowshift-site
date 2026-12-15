@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Meowshift: Shift Work Calendar｜Schedule, overtime pay, payday</title>
-  <meta name="description" content="Work is tiring enough, so let Meow handle the schedule! Meowshift is made for people who work shifts: nurses, caregivers, factory, retail, security and hospitality staff, and part-timers. Add your shifts to see which days you work, when you finish and roughly what you'll earn this month.">
+  <title>Meowshift – Shift Work Calendar, Overtime Pay &amp; Shift Alarm</title>
+  <meta name="description" content="Shift calendar app for nurses, caregivers, factory and retail workers: rotating shifts, shift alarms, overtime pay estimates and payslip checks.">
   <meta name="theme-color" content="#8b4e2d">
   <link rel="canonical" href="https://meowshift.pocketjoystudio.com/en/">
   <link rel="alternate" hreflang="zh-Hant" href="https://meowshift.pocketjoystudio.com/">
@@ -29,8 +29,8 @@
   <link rel="alternate" hreflang="x-default" href="https://meowshift.pocketjoystudio.com/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Meowshift: Shift Work Calendar">
-  <meta property="og:title" content="Meowshift: Shift Work Calendar｜Schedule, overtime pay, payday">
-  <meta property="og:description" content="Work is tiring enough, so let Meow handle the schedule! Meowshift is made for people who work shifts: nurses, caregivers, factory, retail, security and hospitality staff, and part-timers. Add your shifts to see which days you work, when you finish and roughly what you'll earn this month.">
+  <meta property="og:title" content="Meowshift – Shift Work Calendar, Overtime Pay &amp; Shift Alarm">
+  <meta property="og:description" content="Shift calendar app for nurses, caregivers, factory and retail workers: rotating shifts, shift alarms, overtime pay estimates and payslip checks.">
   <meta property="og:image" content="https://meowshift.pocketjoystudio.com/assets/img/og-en.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -38,121 +38,437 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="../assets/img/favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
-  <link rel="stylesheet" href="../assets/style.css">
+  <link rel="stylesheet" href="../assets/v2.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Meowshift: Shift Work Calendar",
+  "alternateName": "Meowshift",
+  "description": "Shift calendar app for nurses, caregivers, factory and retail workers: rotating shifts, shift alarms, overtime pay estimates and payslip checks.",
+  "url": "https://meowshift.pocketjoystudio.com/en/",
+  "inLanguage": "en",
+  "operatingSystem": "iOS, Android",
+  "applicationCategory": "BusinessApplication",
+  "image": "https://meowshift.pocketjoystudio.com/assets/img/icon-192.png",
+  "screenshot": "https://meowshift.pocketjoystudio.com/assets/shots/en/04-schedule.webp",
+  "downloadUrl": [
+    "https://apps.apple.com/us/app/meowshift-shift-work-calendar/id6817588985",
+    "https://play.google.com/store/apps/details?id=com.lumilab.meowwork&hl=en"
+  ],
+  "sameAs": [
+    "https://apps.apple.com/us/app/meowshift-shift-work-calendar/id6817588985",
+    "https://play.google.com/store/apps/details?id=com.lumilab.meowwork&hl=en"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "Pocket Joy Studio",
+    "url": "https://pocketjoystudio.com/"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is Meowshift?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Meowshift is a shift work calendar app for iPhone and Android. Your shifts, alarms, overtime pay and payslip checks are in one place, so you can see which days you work, when you finish and roughly what you’ll earn this month."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I set up a rotating schedule like 2 on 2 off?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. 2 on 2 off, 2-2-3 and the 5-day week are ready to use, or you can set up your company’s own cycle. Swipe across days to fill them, and change any single day’s times."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can it work out my overtime pay?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Set your overtime rates, payday and working hours the way your company does, log overtime on any day, and the app estimates your pay line by line. It’s an estimate; your payslip is the final word."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do the first 7 days cost anything?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. For 7 days after you download, every PRO feature is open, with no payment and no automatic charge."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What happens after the 7 days?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "To keep using the app you need to subscribe to PRO; there is no free version for long-term use. Your data stays, and it’s all there when you subscribe."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does it follow the rules where I work?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "You set your overtime rates, paid leave, sick days, payday and working hours to match your company, and the app works everything out from there. The results are estimates; your payslip is the final word."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "I have a main job and a side job. Can I keep their schedules and pay apart?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Each job has its own shift types, payday and pay settings. Shifts, attendance and overtime are logged per job, pay is worked out per job and then added up, and you get a heads-up when the two jobs’ hours overlap."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does the payslip check work?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Take a photo of your payslip or pick one from your photos. AI reads the base pay, overtime and deductions and compares them line by line with what the app worked out from your schedule, then tells you how much is off and which line doesn’t match."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How is the shift alarm different from a normal alarm?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It follows your schedule: the wake-up time is set from the next day’s shift, it stays quiet on full days off, and it can ring earlier on overtime days, so you don’t have to change alarms every night."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I cancel my subscription?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Subscriptions are handled by the App Store or Google Play, so you can cancel any time in your phone’s subscription settings."
+      }
+    }
+  ]
+}
+  </script>
+  <style>
+    /* Per-language additions: fonts and line wrapping (v2.css defaults to Traditional Chinese fonts) */
+    :root { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+    .hero h1 em { white-space: normal; }
+    .plan .price.t { font-size: 24px; letter-spacing: 0; margin: 14px 0 6px; }
+  </style>
 </head>
 <body>
-  <header class="top">
+  <header class="top" id="top">
     <div class="wrap">
-      <a class="brand" href="../en/"><img src="../assets/img/icon-192.png" alt="" width="38" height="38"><span>Meowshift</span></a>
+      <a class="brand" href="./"><img src="../assets/img/icon-192.png" alt="" width="38" height="38"><span>Meowshift</span></a>
+      <nav class="nav" aria-label="Main menu">
+        <a href="features.html">Features</a>
+        <a href="#plans">Plans</a>
+        <a href="#faq">FAQ</a>
+      </nav>
       <details class="langs">
         <summary aria-label="Language"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 12h18M12 2.8c2.6 2.6 3.8 5.7 3.8 9.2s-1.2 6.6-3.8 9.2c-2.6-2.6-3.8-5.7-3.8-9.2S9.4 5.4 12 2.8z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>English</summary>
         <nav class="menu" aria-label="Language"><a href="../" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh">繁體中文</a><a href="../zh-Hans/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-Hans">简体中文</a><a href="../en/" hreflang="en" lang="en" data-lang="en" aria-current="page">English</a><a href="../ja/" hreflang="ja" lang="ja" data-lang="ja">日本語</a><a href="../ko/" hreflang="ko" lang="ko" data-lang="ko">한국어</a><a href="../hi/" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a><a href="../vi/" hreflang="vi" lang="vi" data-lang="vi">Tiếng Việt</a><a href="../da/" hreflang="da" lang="da" data-lang="da">Dansk</a><a href="../ru/" hreflang="ru" lang="ru" data-lang="ru">Русский</a><a href="../id/" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a><a href="../tr/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a><a href="../de/" hreflang="de" lang="de" data-lang="de">Deutsch</a><a href="../fr/" hreflang="fr" lang="fr" data-lang="fr">Français</a><a href="../pl/" hreflang="pl" lang="pl" data-lang="pl">Polski</a><a href="../th/" hreflang="th" lang="th" data-lang="th">ไทย</a><a href="../it/" hreflang="it" lang="it" data-lang="it">Italiano</a><a href="../nl/" hreflang="nl" lang="nl" data-lang="nl">Nederlands</a><a href="../pt/" hreflang="pt-BR" lang="pt-BR" data-lang="pt">Português</a><a href="../es/" hreflang="es" lang="es" data-lang="es">Español</a></nav>
       </details>
+      <a class="btn red" href="#download">7 days free</a>
     </div>
   </header>
 
+  <main>
   <section class="hero">
     <div class="wrap">
       <div>
-        <span class="eyebrow">Meowshift: Shift Work Calendar</span>
-        <h1>Work is tiring enough, so let Meow handle the schedule!</h1>
-        <ul class="chips"><li>Schedule</li><li>Overtime pay</li><li>Payday</li></ul>
+        <span class="pill"><i>🐾</i>A work helper for shift workers</span>
+        <h1>Work is tiring enough,<br>so <em>let Meow handle the schedule</em>!</h1>
+        <p class="lede">Shifts, alarms, overtime pay and payslip checks in one place. Add your shifts to see which days you work, when you finish and roughly what you’ll earn this month.</p>
         <div class="cta">
-        <a class="store" href="https://apps.apple.com/us/app/meowshift-shift-work-calendar/id6817588985" rel="noopener" data-store="apple"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8s1.9.8 3.2.8c1.3 0 2.1-1.2 2.9-2.4.9-1.4 1.3-2.7 1.3-2.8-.1 0-2.4-.9-2.4-3.9zM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg><span><small>Download on the</small><b>App Store</b></span></a>
+          <a class="store" href="https://apps.apple.com/us/app/meowshift-shift-work-calendar/id6817588985" rel="noopener" data-store="apple"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8s1.9.8 3.2.8c1.3 0 2.1-1.2 2.9-2.4.9-1.4 1.3-2.7 1.3-2.8-.1 0-2.4-.9-2.4-3.9zM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg><span><small>Download on the</small><b>App Store</b></span></a>
         <a class="store" href="https://play.google.com/store/apps/details?id=com.lumilab.meowwork&amp;hl=en" rel="noopener" data-store="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34A853" d="M3.6 2.2 13.8 12 3.6 21.8c-.4-.2-.6-.6-.6-1.1V3.3c0-.5.2-.9.6-1.1z"/><path fill="#FBBC04" d="m17.2 8.6 3.4 2c.9.5.9 1.8 0 2.3l-3.4 2L13.8 12z"/><path fill="#4285F4" d="M3.6 2.2c.3-.2.8-.2 1.2 0l12.4 6.4-3.4 3.4z"/><path fill="#EA4335" d="m13.8 12 3.4 3.4-12.4 6.4c-.4.2-.9.2-1.2 0z"/></svg><span><small>Get it on</small><b>Google Play</b></span></a>
+        </div>
+        <ul class="note">
+          <li><svg class="ico" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Full PRO free for your first 7 days</li>
+          <li><svg class="ico" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>No payment, no automatic charge</li>
+          <li><svg class="ico" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>iPhone · Android</li>
+        </ul>
+        <p class="jump"><a href="#all">See what it can do ↓</a></p>
       </div>
-        <p class="gift">🎁 Full PRO for your first 7 days</p>
-      </div>
-      <div class="stage">
-        <img class="poster" src="../assets/shots/en/01-wall.webp" alt="" width="540" height="1173">
+      <div class="stage" aria-hidden="true">
+        <div class="disc"></div>
+        <div class="phone"><img src="../assets/shots/en/01-wall.webp" alt="Meowshift app screen" width="540" height="1173"></div>
         <img class="cat" src="../assets/img/cat-tie.webp" alt="" width="420" height="505">
+        <div class="sticker s1"><b>⏰</b>Alarms follow your shifts</div>
+        <div class="sticker s2"><b>💰</b>Overtime pay added up</div>
+        <div class="sticker s3"><b>🧾</b>Payslips checked line by line</div>
       </div>
     </div>
   </section>
 
-  <section class="block" id="about">
+  <div class="who">
     <div class="wrap">
-      <h2>What is Meowshift?</h2>
-      <div class="what"><img src="../assets/img/cat-peek.webp" alt="" width="360" height="251" loading="lazy"><p>Meowshift is made for people who work shifts: nurses, caregivers, factory, retail, security and hospitality staff, and part-timers. Add your shifts to see which days you work, when you finish and roughly what you'll earn this month.</p></div>
+      <span>Made for people who work shifts</span>
+      <ul><li>Nurses</li><li>Caregivers</li><li>Factory</li><li>Security</li><li>Restaurants</li><li>Retail</li><li>Part-timers</li></ul>
     </div>
-  </section>
+  </div>
 
-  <section class="block alt" id="features">
+  <section class="block night" id="all">
     <div class="wrap">
-      <h2>What it does</h2>
-      <div class="grid">
-        <div class="card"><img src="../assets/img/feat-schedule.jpg" alt="" width="640" height="400" loading="lazy"><div class="body"><h3>SHIFT CALENDAR</h3><ul><li>Day, evening, night and off shifts on one calendar; use 2 on 2 off, 2-2-3 or the 5-day week as they are, or set up your company's own rotation</li><li><b>Different hours each day</b>: change any single day's times, and log half-day and hourly leave too</li><li>Select several days and fill them in one go, with undo</li></ul></div></div>
-        <div class="card"><img src="../assets/img/feat-pay.jpg" alt="" width="640" height="400" loading="lazy"><div class="body"><h3>PAY</h3><ul><li>Monthly, hourly and part-time pay, with hours added up from your schedule</li><li>Several jobs, each with its own pay and payday, on one payday calendar</li><li>Overtime at your company's own rates</li></ul></div></div>
-        <div class="card"><img src="../assets/img/feat-leave.jpg" alt="" width="640" height="400" loading="lazy"><div class="body"><h3>LEAVE</h3><ul><li>Your company's annual, sick and personal leave; balances update as you book time off, with a reminder before leave expires</li></ul></div></div>
-        <div class="card"><img src="../assets/img/feat-day.jpg" alt="" width="640" height="400" loading="lazy"><div class="body"><h3>EVERY DAY</h3><ul><li>Shift alarms for day, evening and night shifts, skipped on days off</li><li><b>Your own Meow Assistant</b>: give it a name, then talk or type one sentence to plan shifts, book leave, log overtime or change your hours; it also chats with you about work and how you feel</li><li><b>Swap ledger</b>: which day you swapped and who owes whom a shift</li></ul></div></div>
+      <div class="head reveal">
+        <h2>What can it do for you?</h2>
+        <p>Tap a topic to see the screens and details.</p>
       </div>
+      <div class="hub reveal">
+        <a href="features.html#schedule"><b>📅</b><strong>Shifts</strong><span>Your own shift types, quick fill, clash alerts</span></a>
+        <a href="features.html#attendance"><b>🗓️</b><strong>Overtime and leave</strong><span>Log overtime and leave, balances kept for you</span></a>
+        <a href="features.html#pay"><b>💰</b><strong>Pay</strong><span>Estimates, payslip check, reports</span></a>
+        <a href="features.html#assistant"><b>💬</b><strong>Meow Assistant</strong><span>Log overtime, leave or a shift change in one sentence</span></a>
+        <a href="features.html#alarm"><b>⏰</b><strong>Alarms and widgets</strong><span>Rings by your shifts, today’s shift on your home screen</span></a>
+        <a href="features.html#more"><b>☁️</b><strong>Sync and backup</strong><span>Pick up where you left off on a new phone</span></a>
+        <a href="features.html#schedule"><b>💼</b><strong>Several jobs</strong><span>Each job with its own pay and payday</span></a>
+        <a href="features.html#pay"><b>🧾</b><strong>Payslip check</strong><span>Snap your payslip and check it line by line</span></a>
+      </div>
+      <div class="center"><a class="btn red big" href="features.html">See all features →</a></div>
     </div>
   </section>
 
-  <section class="block" id="screens">
+  <section class="block" id="features">
     <div class="wrap">
-      <h2>Take a look</h2>
-      <div class="shots">
-        <img src="../assets/shots/en/01-wall.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/en/02-chat.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/en/03-reconcile.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/en/04-schedule.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/en/05-jobs.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/en/06-realwage.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/en/07-swaps.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/en/08-moodbadge.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/en/09-wakeup.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/en/10-proopen.webp" alt="" width="540" height="1173" loading="lazy">
+      <div class="head reveal">
+        <h2>What you need for work, all in one place</h2>
+        <p>No more digging through group chats for the roster or working out overtime on a calculator.</p>
+      </div>
+
+      <article class="feat reveal">
+        <div class="shot"><img src="../assets/shots/en/04-schedule.webp" alt="Schedule screen: early, late and night shifts on a monthly calendar" width="540" height="1173" loading="lazy"></div>
+        <div>
+          <span class="tag"><b>📅</b>Schedule</span>
+          <h3>Different hours every day?<br><span>Still easy to plan</span></h3>
+          <ul class="checks">
+            <li>Use 2 on 2 off, 2-2-3 or the 5-day week as they are, or set up your company’s own rotation</li>
+            <li>Swipe across several days to fill them with one shift, with undo</li>
+            <li>Change any single day’s times, and log half-day and hourly leave too</li>
+          </ul>
+          <a class="more" href="features.html#schedule">All schedule features →</a>
+        </div>
+      </article>
+      <article class="feat flip c2 reveal">
+        <div class="shot"><img src="../assets/shots/en/02-chat.webp" alt="Meow Assistant screen: one sentence changes a shift" width="540" height="1173" loading="lazy"></div>
+        <div>
+          <span class="tag"><b>💬</b>Meow Assistant</span>
+          <h3>Say one sentence,<br><span>and it’s on your schedule</span></h3>
+          <ul class="checks">
+            <li>Type or talk to log overtime, leave, a shift change or a plan</li>
+            <li>Ask “When’s my next payday?” or “How much overtime this month?”</li>
+            <li>Every change is shown to you first and only saved when you say OK</li>
+          </ul>
+          <a class="more" href="features.html#assistant">What Meow Assistant can do →</a>
+        </div>
+      </article>
+      <article class="feat c3 reveal">
+        <div class="shot"><img src="../assets/shots/en/03-reconcile.webp" alt="Payslip check screen: overtime pay that came up short" width="540" height="1173" loading="lazy"></div>
+        <div>
+          <span class="tag"><b>🧾</b>Payslip check</span>
+          <h3>Was your overtime underpaid?<br><span>Meow finds it</span></h3>
+          <ul class="checks">
+            <li>Take a photo of your payslip and check base pay, overtime and deductions line by line</li>
+            <li>See how much is off and which line doesn’t match</li>
+            <li>Overtime worked out at your company’s own rates</li>
+          </ul>
+          <a class="more" href="features.html#pay">All pay features →</a>
+        </div>
+      </article>
+      <article class="feat flip c4 reveal">
+        <div class="shot"><img src="../assets/shots/en/05-jobs.webp" alt="Several jobs screen: two jobs with their own pay and paydays" width="540" height="1173" loading="lazy"></div>
+        <div>
+          <span class="tag"><b>💼</b>Several jobs</span>
+          <h3>Two jobs?<br><span>Each paid on its own</span></h3>
+          <ul class="checks">
+            <li>A main job and a side job, each with its own schedule, payday and pay settings</li>
+            <li>A heads-up when the two jobs’ hours overlap</li>
+            <li>One payday calendar shows which days money comes in</li>
+          </ul>
+          <a class="more" href="features.html#schedule">How several jobs work →</a>
+        </div>
+      </article>
+      <article class="feat c2 reveal">
+        <div class="shot"><img src="../assets/shots/en/09-wakeup.webp" alt="Shift alarm screen: a different wake-up time for each shift" width="540" height="1173" loading="lazy"></div>
+        <div>
+          <span class="tag"><b>⏰</b>Shift alarms</span>
+          <h3>Before work,<br><span>Meow wakes you up</span></h3>
+          <ul class="checks">
+            <li>Rings early before a day shift and later before a night shift, so no resetting alarms at bedtime</li>
+            <li>Stays quiet on full days off, and can ring earlier on overtime days</li>
+            <li>See today’s shift on widgets and Apple Watch too</li>
+          </ul>
+          <a class="more" href="features.html#alarm">Alarms and widgets →</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="block alt" id="extras">
+    <div class="wrap">
+      <div class="head reveal">
+        <h2>Other handy things</h2>
+      </div>
+      <div class="minis">
+        <a class="mini reveal" href="features.html#attendance"><div class="pic"><img src="../assets/shots/en/07-swaps.webp" alt="Swap ledger" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>Swap ledger</h4><p>Which day you swapped and who owes whom a shift, all in one book.</p></div></a>
+        <a class="mini reveal" href="features.html#pay"><div class="pic"><img src="../assets/shots/en/06-realwage.webp" alt="Cover check" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>Cover check</h4><p>Before you say yes to covering a shift, see what you’d earn, with your commute time counted in.</p></div></a>
+        <a class="mini reveal" href="features.html#more"><div class="pic"><img src="../assets/shots/en/08-moodbadge.webp" alt="Mood cards and awards" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>Mood cards and awards</h4><p>On overtime days a “Good job on the overtime today” card pops up, and you can share it with friends.</p></div></a>
       </div>
     </div>
   </section>
 
   <section class="block alt" id="plans">
     <div class="wrap">
-      <h2>7 days free, then subscribe if you like it</h2>
-      <p class="giftbox">🎁 Every PRO feature is open during those 7 days, with no payment. After that, subscribe to PRO to keep using it; your data stays.</p>
-      <div class="plans">
-        <div class="plan"><h3>First 7 days free</h3><ul><li>Every PRO feature open for 7 days</li><li>No payment, no automatic charge</li><li>After that, subscribe to PRO to keep using it; your data stays</li></ul></div>
-        <div class="plan pro"><img class="jump" src="../assets/img/cat-jump.webp" alt="" width="260" height="370" loading="lazy"><h3>MEOWSHIFT PRO (SUBSCRIPTION)</h3><ul><li>Meow Assistant</li><li>A second job and more; schedules for any month</li><li>Overtime details, deductions, take-home pay and what you earn each day</li><li>Payslip reading from a photo or file, checked line by line for underpayment and extra deductions; past pay checks and month-by-month comparison</li><li>The check says where your pay may be short; payslip lines it didn't match can be added by you and stay in History and exports</li><li>Leave balances and expiry reminders</li><li>Widgets, Apple Watch, and a live countdown in the Dynamic Island and on the Lock Screen<span class="os">iOS</span></li><li>Awards (from your shifts, leave and overtime), Savings goal, Meow's Year in Review</li><li>Yearly pay chart, Long break magic, Cover check</li><li>Share your schedule as an image or PDF; PDF and Excel pay reports</li><li>Cloud sync and automatic backup</li></ul></div>
+      <div class="head reveal">
+        <h2>7 days free, then subscribe if you like it</h2>
+        <p>Every PRO feature is open during those 7 days, with no payment.</p>
       </div>
-      <p class="fine">Prices vary by region; the App Store or Google Play shows yours. Subscriptions renew automatically, and you can cancel any time in the store.<br>Estimates are for reference only; your employer's payslip is the final word.</p>
+      <div class="plans">
+        <div class="plan reveal">
+          <h3>First 7 days free</h3>
+          <div class="price">Free</div>
+          <p class="sub">Starts when you download</p>
+          <ul class="checks">
+            <li>Every PRO feature open for 7 days</li>
+            <li>No payment, no automatic charge</li>
+            <li>After that, subscribe to PRO to keep using it; your data stays</li>
+          </ul>
+          <a class="btn ghost" href="#download">Download free</a>
+        </div>
+        <div class="plan reveal">
+          <h3>PRO monthly</h3>
+          <div class="price t">Pay month by month</div>
+          <p class="sub">Cancel any time in the store</p>
+          <ul class="checks">
+            <li>Meow Assistant, payslip check from a photo</li>
+            <li>Several jobs, schedules for any month</li>
+            <li>Leave balances, widgets, Apple Watch</li>
+            <li>Cloud sync and automatic backup</li>
+          </ul>
+          <a class="btn ghost" href="#download">Start free</a>
+        </div>
+        <div class="plan best reveal">
+          <span class="flag">Cheaper per month</span>
+          <img class="cat" src="../assets/img/cat-jump.webp" alt="" width="260" height="370" loading="lazy">
+          <h3>PRO yearly</h3>
+          <div class="price t">Pay once a year</div>
+          <p class="sub">Same features as monthly, for less per month</p>
+          <ul class="checks">
+            <li>Meow Assistant, payslip check from a photo</li>
+            <li>Several jobs, schedules for any month</li>
+            <li>Leave balances, widgets, Apple Watch</li>
+            <li>Cloud sync and automatic backup</li>
+          </ul>
+          <a class="btn red" href="#download">Start free</a>
+        </div>
+      </div>
+      <div class="seats reveal">
+        <img src="../assets/img/cat-hug.webp" alt="" width="220" height="396" loading="lazy">
+        <div><h4>Duo plan</h4><p>Two people share PRO.</p></div>
+        <div><h4>Family plan (4 people)</h4><p>Your whole family uses PRO.</p></div>
+      </div>
+      <p class="fine">Prices vary by region; the App Store or Google Play shows yours. Subscriptions renew automatically, and you can cancel any time in the store.<br>The app helps you keep track of pay and leave and gives estimates for reference only; your employer’s payslip and contract are the final word.</p>
     </div>
   </section>
 
   <section class="block" id="privacy">
     <div class="wrap">
-      <h2>Your data, your call</h2>
-      <div class="trust"><div><span>📱</span>Your shifts, pay and leave are stored on your phone first</div><div><span>☁️</span>Cloud sync needs PRO, and only uploads once you turn it on</div><div><span>👋</span>Start without an account</div><div><span>🗑️</span>Delete your account in the app at any time</div></div>
+      <div class="head reveal">
+        <h2>Your data, your call</h2>
+      </div>
+      <div class="trust reveal">
+        <div><b>📱</b><strong>Stored on your phone first</strong><span>Your shifts, pay and leave stay in your hands.</span></div>
+        <div><b>☁️</b><strong>Uploads only when you turn it on</strong><span>Cloud sync is a PRO feature that you switch on yourself.</span></div>
+        <div><b>👋</b><strong>No account needed</strong><span>Download, open it and start adding shifts.</span></div>
+        <div><b>🗑️</b><strong>Delete your account any time</strong><span>Delete your account and data for good, right in the app.</span></div>
+      </div>
     </div>
   </section>
 
-  <section class="block end" id="download">
+  <section class="block alt" id="faq">
+    <div class="wrap">
+      <div class="head reveal">
+        <h2>FAQ</h2>
+      </div>
+      <div class="faq reveal">
+        <details><summary>What is Meowshift?</summary><p>Meowshift is a shift work calendar app for iPhone and Android. Your shifts, alarms, overtime pay and payslip checks are in one place, so you can see which days you work, when you finish and roughly what you’ll earn this month.</p></details>
+        <details><summary>Can I set up a rotating schedule like 2 on 2 off?</summary><p>Yes. 2 on 2 off, 2-2-3 and the 5-day week are ready to use, or you can set up your company’s own cycle. Swipe across days to fill them, and change any single day’s times.</p></details>
+        <details><summary>Can it work out my overtime pay?</summary><p>Yes. Set your overtime rates, payday and working hours the way your company does, log overtime on any day, and the app estimates your pay line by line. It’s an estimate; your payslip is the final word.</p></details>
+        <details><summary>Do the first 7 days cost anything?</summary><p>No. For 7 days after you download, every PRO feature is open, with no payment and no automatic charge.</p></details>
+        <details><summary>What happens after the 7 days?</summary><p>To keep using the app you need to subscribe to PRO; there is no free version for long-term use. Your data stays, and it’s all there when you subscribe.</p></details>
+        <details><summary>Does it follow the rules where I work?</summary><p>You set your overtime rates, paid leave, sick days, payday and working hours to match your company, and the app works everything out from there. The results are estimates; your payslip is the final word.</p></details>
+        <details><summary>I have a main job and a side job. Can I keep their schedules and pay apart?</summary><p>Yes. Each job has its own shift types, payday and pay settings. Shifts, attendance and overtime are logged per job, pay is worked out per job and then added up, and you get a heads-up when the two jobs’ hours overlap.</p></details>
+        <details><summary>How does the payslip check work?</summary><p>Take a photo of your payslip or pick one from your photos. AI reads the base pay, overtime and deductions and compares them line by line with what the app worked out from your schedule, then tells you how much is off and which line doesn’t match.</p></details>
+        <details><summary>How is the shift alarm different from a normal alarm?</summary><p>It follows your schedule: the wake-up time is set from the next day’s shift, it stays quiet on full days off, and it can ring earlier on overtime days, so you don’t have to change alarms every night.</p></details>
+        <details><summary>How do I cancel my subscription?</summary><p>Subscriptions are handled by the App Store or Google Play, so you can cancel any time in your phone’s subscription settings.</p></details>
+      </div>
+      <div class="center"><a class="more" href="features.html">See all features →</a></div>
+    </div>
+  </section>
+
+  <section class="end" id="download">
     <div class="wrap">
       <img class="icon" src="../assets/img/icon-192.png" alt="" width="96" height="96">
-      <h2>Meowshift: Shift Work Calendar</h2>
-      <p class="sub">Schedule, overtime pay, payday</p>
+      <h2>Starting today, let Meow mind your schedule</h2>
+      <p>Full PRO free for your first 7 days, with no payment and no automatic charge.</p>
       <div class="cta">
         <a class="store" href="https://apps.apple.com/us/app/meowshift-shift-work-calendar/id6817588985" rel="noopener" data-store="apple"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8s1.9.8 3.2.8c1.3 0 2.1-1.2 2.9-2.4.9-1.4 1.3-2.7 1.3-2.8-.1 0-2.4-.9-2.4-3.9zM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg><span><small>Download on the</small><b>App Store</b></span></a>
         <a class="store" href="https://play.google.com/store/apps/details?id=com.lumilab.meowwork&amp;hl=en" rel="noopener" data-store="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34A853" d="M3.6 2.2 13.8 12 3.6 21.8c-.4-.2-.6-.6-.6-1.1V3.3c0-.5.2-.9.6-1.1z"/><path fill="#FBBC04" d="m17.2 8.6 3.4 2c.9.5.9 1.8 0 2.3l-3.4 2L13.8 12z"/><path fill="#4285F4" d="M3.6 2.2c.3-.2.8-.2 1.2 0l12.4 6.4-3.4 3.4z"/><path fill="#EA4335" d="m13.8 12 3.4 3.4-12.4 6.4c-.4.2-.9.2-1.2 0z"/></svg><span><small>Get it on</small><b>Google Play</b></span></a>
       </div>
     </div>
+    <img class="cat2" src="../assets/img/cat-peek.webp" alt="" width="360" height="251" loading="lazy">
     <img class="cat" src="../assets/img/cat-wave.webp" alt="" width="300" height="416" loading="lazy">
   </section>
+  </main>
 
   <footer>
     <div class="wrap">
-      <nav>
-        <a href="../privacy-en.html">Privacy Policy</a>
-        <a href="../terms-en.html">Terms of Service</a>
-        <a href="../support-en.html">Contact support</a>
-      </nav>
-      <span>© 2026 <a href="https://pocketjoystudio.com/" rel="noopener">Pocket Joy Studio</a></span>
+      <div>
+        <div class="brandf"><img src="../assets/img/icon-192.png" alt="" width="34" height="34">Meowshift</div>
+        <p>Shifts · alarms · overtime · pay estimates</p>
+      </div>
+      <div><h5>Product</h5><a href="features.html">Features</a><a href="#plans">Plans and prices</a><a href="#faq">FAQ</a></div>
+      <div><h5>Support</h5><a href="../support-en.html">Contact support</a><a href="../privacy-en.html">Privacy Policy</a><a href="../terms-en.html">Terms of Service</a></div>
+      <div><h5>More</h5><a href="#privacy">Your data</a><a href="https://pocketjoystudio.com/" rel="noopener">Pocket Joy Studio</a></div>
+      <div class="copy"><span>Latest version v3.1.4 · updated 2026-12-10</span><span>© 2026 <a href="https://pocketjoystudio.com/" rel="noopener">Pocket Joy Studio</a></span></div>
     </div>
   </footer>
+
+  <div class="dock" id="dock">
+    <img src="../assets/img/icon-192.png" alt="" width="40" height="40">
+    <div><strong>Meowshift</strong><span>Full PRO free for 7 days</span></div>
+    <a class="btn red" id="dockbtn" href="#download">Download free</a>
+  </div>
+
   <script>
-    document.querySelectorAll('[data-lang]').forEach(function (a) {
-      a.addEventListener('click', function () { try { localStorage.setItem('meowshift-lang', a.getAttribute('data-lang')); } catch (e) {} });
-    });
+    (function () {
+      document.querySelectorAll('[data-lang]').forEach(function (a) {
+        a.addEventListener('click', function () { try { localStorage.setItem('meowshift-lang', a.getAttribute('data-lang')); } catch (e) {} });
+      });
+      var top = document.getElementById('top'), dock = document.getElementById('dock'), hero = document.querySelector('.hero, .fhero'), end = document.getElementById('download');
+      var ua = navigator.userAgent || '', btn = document.getElementById('dockbtn');
+      var a = document.querySelector('[data-store="apple"]'), p = document.querySelector('[data-store="play"]');
+      if (/iPhone|iPad|iPod/.test(ua) && a) btn.href = a.href; else if (/Android/.test(ua) && p) btn.href = p.href;
+      function onScroll() {
+        var y = window.scrollY;
+        top.classList.toggle('scrolled', y > 8);
+        if (dock && hero && end) {
+          var past = y > hero.offsetHeight - 80, atEnd = end.getBoundingClientRect().top < window.innerHeight;
+          dock.classList.toggle('show', past && !atEnd);
+        }
+      }
+      window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+      if ('IntersectionObserver' in window) {
+        var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }); }, { rootMargin: '0px 0px -8% 0px' });
+        document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
+      } else { document.querySelectorAll('.reveal').forEach(function (el) { el.classList.add('in'); }); }
+    })();
   </script>
 </body>
 </html>

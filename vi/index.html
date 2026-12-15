@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Meowshift: Lịch làm ca｜Lịch ca, lương tăng ca</title>
-  <meta name="description" content="Đi làm đã đủ mệt rồi, cứ để Meo lo lịch ca! Meowshift dành cho người làm theo ca: điều dưỡng, người chăm sóc, công nhân nhà máy, nhân viên bán lẻ, bảo vệ, nhà hàng khách sạn và người làm bán thời gian. Xếp ca xong là biết ngày nào đi làm, mấy giờ tan ca và tháng này nhận khoảng bao nhiêu.">
+  <meta name="description" content="Ứng dụng lịch làm ca cho điều dưỡng, công nhân, bán lẻ, bảo vệ: xếp lịch ca, báo thức theo ca, tính tiền tăng ca, ước tính lương và đối chiếu phiếu lương.">
   <meta name="theme-color" content="#8b4e2d">
   <link rel="canonical" href="https://meowshift.pocketjoystudio.com/vi/">
   <link rel="alternate" hreflang="zh-Hant" href="https://meowshift.pocketjoystudio.com/">
@@ -30,7 +30,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Meowshift: Lịch làm ca">
   <meta property="og:title" content="Meowshift: Lịch làm ca｜Lịch ca, lương tăng ca">
-  <meta property="og:description" content="Đi làm đã đủ mệt rồi, cứ để Meo lo lịch ca! Meowshift dành cho người làm theo ca: điều dưỡng, người chăm sóc, công nhân nhà máy, nhân viên bán lẻ, bảo vệ, nhà hàng khách sạn và người làm bán thời gian. Xếp ca xong là biết ngày nào đi làm, mấy giờ tan ca và tháng này nhận khoảng bao nhiêu.">
+  <meta property="og:description" content="Ứng dụng lịch làm ca cho điều dưỡng, công nhân, bán lẻ, bảo vệ: xếp lịch ca, báo thức theo ca, tính tiền tăng ca, ước tính lương và đối chiếu phiếu lương.">
   <meta property="og:image" content="https://meowshift.pocketjoystudio.com/assets/img/og-vi.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -38,121 +38,419 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="../assets/img/favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
-  <link rel="stylesheet" href="../assets/style.css">
+  <link rel="stylesheet" href="../assets/v2.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Meowshift: Lịch làm ca",
+  "alternateName": "Meowshift",
+  "description": "Ứng dụng lịch làm ca cho điều dưỡng, công nhân, bán lẻ, bảo vệ: xếp lịch ca, báo thức theo ca, tính tiền tăng ca, ước tính lương và đối chiếu phiếu lương.",
+  "url": "https://meowshift.pocketjoystudio.com/vi/",
+  "inLanguage": "vi",
+  "operatingSystem": "iOS, Android",
+  "applicationCategory": "BusinessApplication",
+  "image": "https://meowshift.pocketjoystudio.com/assets/img/icon-192.png",
+  "screenshot": "https://meowshift.pocketjoystudio.com/assets/shots/en/04-schedule.webp",
+  "downloadUrl": [
+    "https://apps.apple.com/app/id6817588985",
+    "https://play.google.com/store/apps/details?id=com.lumilab.meowwork&hl=vi"
+  ],
+  "sameAs": [
+    "https://apps.apple.com/app/id6817588985",
+    "https://play.google.com/store/apps/details?id=com.lumilab.meowwork&hl=vi"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "Pocket Joy Studio",
+    "url": "https://pocketjoystudio.com/"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Meowshift là ứng dụng gì?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Meowshift là ứng dụng lịch làm ca trên iPhone và Android, dành cho người làm theo ca. Lịch ca, báo thức, tiền tăng ca và đối chiếu phiếu lương ở cùng một chỗ: xếp ca xong là biết ngày nào đi làm, mấy giờ tan ca và tháng này nhận khoảng bao nhiêu."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "7 ngày đầu có mất tiền không?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Không. Trong 7 ngày sau khi tải về, mọi tính năng PRO đều mở, không cần thanh toán và không tự động trừ tiền."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hết 7 ngày thì sao?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Muốn dùng tiếp, bạn cần đăng ký PRO; không có bản miễn phí để dùng lâu dài. Dữ liệu của bạn vẫn còn nguyên, đăng ký xong là dùng tiếp được hết."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "App có tính theo quy định ở chỗ tôi làm không?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Bạn tự đặt hệ số tăng ca, phép năm, ngày nghỉ ốm, ngày nhận lương và số giờ làm theo đúng công ty, rồi app tính dựa trên đó. Kết quả là ước tính; phiếu lương mới là con số cuối cùng."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Tôi có việc chính và việc phụ, tách riêng lịch ca và lương được không?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Được. Mỗi việc có loại ca, ngày nhận lương và cài đặt lương riêng. Lịch ca, chấm công và tăng ca ghi riêng, lương tính riêng rồi mới cộng lại, và app nhắc khi giờ của hai việc bị trùng."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Đối chiếu phiếu lương hoạt động thế nào?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Chụp phiếu lương hoặc chọn ảnh có sẵn. AI đọc lương cơ bản, tiền tăng ca và các khoản trừ, so từng khoản với số app tính từ lịch ca của bạn, rồi cho biết lệch bao nhiêu và khoản nào không khớp."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Báo thức ca khác báo thức thường ở đâu?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nó chạy theo lịch ca: giờ thức dậy được đặt theo ca của ngày hôm sau, nghỉ cả ngày thì không kêu, ngày tăng ca có thể kêu sớm hơn, nên bạn không phải chỉnh báo thức mỗi tối."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hủy gói đăng ký thế nào?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Gói đăng ký do App Store hoặc Google Play quản lý, bạn có thể hủy bất cứ lúc nào trong phần cài đặt gói đăng ký của điện thoại."
+      }
+    }
+  ]
+}
+  </script>
+  <style>
+    /* Per-language additions: fonts and line wrapping (v2.css defaults to Traditional Chinese fonts) */
+    :root { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+    .hero h1 em { white-space: normal; }
+    .plan .price.t { font-size: 24px; letter-spacing: 0; margin: 14px 0 6px; }
+  </style>
 </head>
 <body>
-  <header class="top">
+  <header class="top" id="top">
     <div class="wrap">
-      <a class="brand" href="../vi/"><img src="../assets/img/icon-192.png" alt="" width="38" height="38"><span>Meowshift</span></a>
+      <a class="brand" href="./"><img src="../assets/img/icon-192.png" alt="" width="38" height="38"><span>Meowshift</span></a>
+      <nav class="nav" aria-label="Menu chính">
+        <a href="features.html">Tính năng</a>
+        <a href="#plans">Gói</a>
+        <a href="#faq">Câu hỏi</a>
+      </nav>
       <details class="langs">
         <summary aria-label="Language"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 12h18M12 2.8c2.6 2.6 3.8 5.7 3.8 9.2s-1.2 6.6-3.8 9.2c-2.6-2.6-3.8-5.7-3.8-9.2S9.4 5.4 12 2.8z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>Tiếng Việt</summary>
         <nav class="menu" aria-label="Language"><a href="../" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh">繁體中文</a><a href="../zh-Hans/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-Hans">简体中文</a><a href="../en/" hreflang="en" lang="en" data-lang="en">English</a><a href="../ja/" hreflang="ja" lang="ja" data-lang="ja">日本語</a><a href="../ko/" hreflang="ko" lang="ko" data-lang="ko">한국어</a><a href="../hi/" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a><a href="../vi/" hreflang="vi" lang="vi" data-lang="vi" aria-current="page">Tiếng Việt</a><a href="../da/" hreflang="da" lang="da" data-lang="da">Dansk</a><a href="../ru/" hreflang="ru" lang="ru" data-lang="ru">Русский</a><a href="../id/" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a><a href="../tr/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a><a href="../de/" hreflang="de" lang="de" data-lang="de">Deutsch</a><a href="../fr/" hreflang="fr" lang="fr" data-lang="fr">Français</a><a href="../pl/" hreflang="pl" lang="pl" data-lang="pl">Polski</a><a href="../th/" hreflang="th" lang="th" data-lang="th">ไทย</a><a href="../it/" hreflang="it" lang="it" data-lang="it">Italiano</a><a href="../nl/" hreflang="nl" lang="nl" data-lang="nl">Nederlands</a><a href="../pt/" hreflang="pt-BR" lang="pt-BR" data-lang="pt">Português</a><a href="../es/" hreflang="es" lang="es" data-lang="es">Español</a></nav>
       </details>
+      <a class="btn red" href="#download">Dùng miễn phí 7 ngày</a>
     </div>
   </header>
 
+  <main>
   <section class="hero">
     <div class="wrap">
       <div>
-        <span class="eyebrow">Meowshift: Lịch làm ca</span>
-        <h1>Đi làm đã đủ mệt rồi, cứ để Meo lo lịch ca!</h1>
-        <ul class="chips"><li>Lịch ca</li><li>Lương tăng ca</li></ul>
+        <span class="pill"><i>🐾</i>Trợ thủ cho người làm theo ca</span>
+        <h1>Đi làm đã đủ mệt rồi,<br><em>cứ để Meo lo lịch ca</em>!</h1>
+        <p class="lede">Lịch ca, báo thức, tiền tăng ca và đối chiếu phiếu lương ở cùng một chỗ. Xếp ca xong là biết ngày nào đi làm, mấy giờ tan ca và tháng này nhận khoảng bao nhiêu.</p>
         <div class="cta">
-        <a class="store" href="https://apps.apple.com/app/id6817588985" rel="noopener" data-store="apple"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8s1.9.8 3.2.8c1.3 0 2.1-1.2 2.9-2.4.9-1.4 1.3-2.7 1.3-2.8-.1 0-2.4-.9-2.4-3.9zM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg><span><small>Tải về trên</small><b>App Store</b></span></a>
+          <a class="store" href="https://apps.apple.com/app/id6817588985" rel="noopener" data-store="apple"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8s1.9.8 3.2.8c1.3 0 2.1-1.2 2.9-2.4.9-1.4 1.3-2.7 1.3-2.8-.1 0-2.4-.9-2.4-3.9zM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg><span><small>Tải về trên</small><b>App Store</b></span></a>
         <a class="store" href="https://play.google.com/store/apps/details?id=com.lumilab.meowwork&amp;hl=vi" rel="noopener" data-store="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34A853" d="M3.6 2.2 13.8 12 3.6 21.8c-.4-.2-.6-.6-.6-1.1V3.3c0-.5.2-.9.6-1.1z"/><path fill="#FBBC04" d="m17.2 8.6 3.4 2c.9.5.9 1.8 0 2.3l-3.4 2L13.8 12z"/><path fill="#4285F4" d="M3.6 2.2c.3-.2.8-.2 1.2 0l12.4 6.4-3.4 3.4z"/><path fill="#EA4335" d="m13.8 12 3.4 3.4-12.4 6.4c-.4.2-.9.2-1.2 0z"/></svg><span><small>Tải về trên</small><b>Google Play</b></span></a>
+        </div>
+        <ul class="note">
+          <li><svg class="ico" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Toàn bộ PRO miễn phí 7 ngày đầu</li>
+          <li><svg class="ico" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Không cần thanh toán, không tự động trừ tiền</li>
+          <li><svg class="ico" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>iPhone · Android</li>
+        </ul>
+        <p class="jump"><a href="#all">Xem trước có những tính năng gì ↓</a></p>
       </div>
-        <p class="gift">🎁 Toàn bộ PRO 7 ngày đầu</p>
-      </div>
-      <div class="stage">
-        <img class="poster" src="../assets/shots/en/01-wall.webp" alt="" width="540" height="1173">
+      <div class="stage" aria-hidden="true">
+        <div class="disc"></div>
+        <div class="phone"><img src="../assets/shots/en/01-wall.webp" alt="Meowshift" width="540" height="1173"></div>
         <img class="cat" src="../assets/img/cat-tie.webp" alt="" width="420" height="505">
+        <div class="sticker s1"><b>⏰</b>Báo thức theo lịch ca</div>
+        <div class="sticker s2"><b>💰</b>Tự tính tiền tăng ca</div>
+        <div class="sticker s3"><b>🧾</b>Đối chiếu phiếu lương từng khoản</div>
       </div>
     </div>
   </section>
 
-  <section class="block" id="about">
+  <div class="who">
     <div class="wrap">
-      <h2>Meowshift là gì?</h2>
-      <div class="what"><img src="../assets/img/cat-peek.webp" alt="" width="360" height="251" loading="lazy"><p>Meowshift dành cho người làm theo ca: điều dưỡng, người chăm sóc, công nhân nhà máy, nhân viên bán lẻ, bảo vệ, nhà hàng khách sạn và người làm bán thời gian. Xếp ca xong là biết ngày nào đi làm, mấy giờ tan ca và tháng này nhận khoảng bao nhiêu.</p></div>
+      <span>Dành cho người làm theo ca</span>
+      <ul><li>Điều dưỡng</li><li>Người chăm sóc</li><li>Nhà máy</li><li>Bảo vệ</li><li>Nhà hàng</li><li>Bán lẻ</li><li>Bán thời gian</li></ul>
     </div>
-  </section>
+  </div>
 
-  <section class="block alt" id="features">
+  <section class="block night" id="all">
     <div class="wrap">
-      <h2>Tính năng chính</h2>
-      <div class="grid">
-        <div class="card"><img src="../assets/img/feat-schedule.jpg" alt="" width="640" height="400" loading="lazy"><div class="body"><h3>LỊCH CA</h3><ul><li>Ca sáng, ca chiều, ca đêm và ngày nghỉ trên một lịch; dùng ngay làm 2 nghỉ 2, 2-2-3 hay tuần làm 5 ngày, hoặc tự tạo chu kỳ theo quy định công ty</li><li>Giờ làm mỗi ngày có thể khác nhau, sửa giờ riêng cho bất kỳ ngày nào; nghỉ nửa ngày, nghỉ theo giờ cũng ghi được</li><li>Chọn nhiều ngày rồi xếp một lần (có hoàn tác)</li></ul></div></div>
-        <div class="card"><img src="../assets/img/feat-pay.jpg" alt="" width="640" height="400" loading="lazy"><div class="body"><h3>LƯƠNG</h3><ul><li>Lương tháng, lương giờ và việc bán thời gian; số giờ tự cộng từ lịch ca</li><li>Nhiều công việc, mỗi việc có lương và ngày nhận lương riêng, xem chung trên Lịch nhận lương</li><li>Tăng ca theo hệ số riêng của công ty bạn</li></ul></div></div>
-        <div class="card"><img src="../assets/img/feat-leave.jpg" alt="" width="640" height="400" loading="lazy"><div class="body"><h3>NGHỈ PHÉP</h3><ul><li>Phép năm, nghỉ ốm, nghỉ việc riêng theo công ty bạn; số phép còn lại tự cập nhật, có nhắc trước khi phép hết hạn</li></ul></div></div>
-        <div class="card"><img src="../assets/img/feat-day.jpg" alt="" width="640" height="400" loading="lazy"><div class="body"><h3>MỖI NGÀY</h3><ul><li><b>Báo thức ca</b>: đặt riêng cho ca sáng, ca chiều, ca đêm, tự bỏ qua ngày nghỉ</li><li><b>Trợ lý Meo của riêng bạn</b>: đặt tên cho nó, rồi nói hoặc gõ một câu để xếp ca, xin nghỉ, ghi tăng ca hay đổi giờ làm; nó còn trò chuyện với bạn về công việc và tâm trạng</li><li><b>Sổ đổi ca</b>: đổi ca ngày nào, ai còn nợ ai một ca</li></ul></div></div>
+      <div class="head reveal">
+        <h2>App giúp được bạn những gì?</h2>
+        <p>Chạm vào một mục để xem màn hình và giải thích.</p>
       </div>
+      <div class="hub reveal">
+        <a href="features.html#schedule"><b>📅</b><strong>Lịch ca</strong><span>Ca tự đặt, xếp nhiều ngày một lần, nhắc trùng ca</span></a>
+        <a href="features.html#attendance"><b>🗓️</b><strong>Tăng ca và nghỉ phép</strong><span>Ghi tăng ca, nghỉ phép, số phép còn lại tự tính</span></a>
+        <a href="features.html#pay"><b>💰</b><strong>Lương</strong><span>Ước tính lương, đối chiếu phiếu lương, xuất báo cáo</span></a>
+        <a href="features.html#assistant"><b>💬</b><strong>Trợ lý Meo</strong><span>Một câu là ghi xong tăng ca, nghỉ phép, đổi ca</span></a>
+        <a href="features.html#alarm"><b>⏰</b><strong>Báo thức và widget</strong><span>Kêu theo lịch ca, xem ca hôm nay ngay trên màn hình chính</span></a>
+        <a href="features.html#more"><b>☁️</b><strong>Đồng bộ và sao lưu</strong><span>Đổi điện thoại vẫn dùng tiếp được</span></a>
+        <a href="features.html#schedule"><b>💼</b><strong>Nhiều công việc</strong><span>Mỗi việc có lương và ngày nhận lương riêng</span></a>
+        <a href="features.html#pay"><b>🧾</b><strong>Đối chiếu phiếu lương</strong><span>Chụp phiếu lương rồi kiểm từng khoản</span></a>
+      </div>
+      <div class="center"><a class="btn red big" href="features.html">Xem tất cả tính năng →</a></div>
     </div>
   </section>
 
-  <section class="block" id="screens">
+  <section class="block" id="features">
     <div class="wrap">
-      <h2>Xem thử</h2>
-      <div class="shots">
-        <img src="../assets/shots/en/01-wall.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/en/02-chat.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/en/03-reconcile.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/en/04-schedule.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/en/05-jobs.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/en/06-realwage.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/en/07-swaps.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/en/08-moodbadge.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/en/09-wakeup.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/en/10-proopen.webp" alt="" width="540" height="1173" loading="lazy">
+      <div class="head reveal">
+        <h2>Những gì cần cho công việc, đều ở đây</h2>
+        <p>Không phải lục nhóm chat tìm lịch ca hay bấm máy tính để tính tiền tăng ca nữa.</p>
+      </div>
+
+      <article class="feat reveal">
+        <div class="shot"><img src="../assets/shots/en/04-schedule.webp" alt="Màn hình lịch ca: ca sáng, ca chiều, ca đêm trên lịch tháng" width="540" height="1173" loading="lazy"></div>
+        <div>
+          <span class="tag"><b>📅</b>Lịch ca</span>
+          <h3>Giờ làm mỗi ngày một khác?<br><span>Vẫn xếp gọn gàng</span></h3>
+          <ul class="checks">
+            <li>Dùng ngay làm 2 nghỉ 2, 2-2-3 hay tuần làm 5 ngày, hoặc tự tạo chu kỳ theo công ty</li>
+            <li>Vuốt qua nhiều ngày để xếp cùng một ca một lần, có hoàn tác</li>
+            <li>Sửa giờ riêng cho bất kỳ ngày nào; nghỉ nửa ngày, nghỉ theo giờ cũng ghi được</li>
+          </ul>
+          <a class="more" href="features.html#schedule">Xem mọi tính năng lịch ca →</a>
+        </div>
+      </article>
+      <article class="feat flip c2 reveal">
+        <div class="shot"><img src="../assets/shots/en/02-chat.webp" alt="Màn hình Trợ lý Meo: một câu là đổi xong ca" width="540" height="1173" loading="lazy"></div>
+        <div>
+          <span class="tag"><b>💬</b>Trợ lý Meo</span>
+          <h3>Nói một câu,<br><span>ca đã vào lịch</span></h3>
+          <ul class="checks">
+            <li>Gõ hoặc nói để ghi tăng ca, nghỉ phép, đổi ca hay thêm lịch hẹn</li>
+            <li>Hỏi “Bao giờ nhận lương?” hay “Tháng này tăng ca mấy giờ?” cũng trả lời</li>
+            <li>Mọi thay đổi đều hiện ra cho bạn xem trước, chỉ lưu khi bạn đồng ý</li>
+          </ul>
+          <a class="more" href="features.html#assistant">Trợ lý Meo làm được gì →</a>
+        </div>
+      </article>
+      <article class="feat c3 reveal">
+        <div class="shot"><img src="../assets/shots/en/03-reconcile.webp" alt="Màn hình đối chiếu phiếu lương: tìm tiền tăng ca bị trả thiếu" width="540" height="1173" loading="lazy"></div>
+        <div>
+          <span class="tag"><b>🧾</b>Đối chiếu phiếu lương</span>
+          <h3>Tiền tăng ca có bị thiếu không?<br><span>Meo tìm giúp bạn</span></h3>
+          <ul class="checks">
+            <li>Chụp phiếu lương, kiểm từng khoản lương cơ bản, tăng ca và khoản trừ</li>
+            <li>Cho biết lệch bao nhiêu, khoản nào không khớp</li>
+            <li>Tiền tăng ca tính theo hệ số riêng của công ty bạn</li>
+          </ul>
+          <a class="more" href="features.html#pay">Xem mọi tính năng lương →</a>
+        </div>
+      </article>
+      <article class="feat flip c4 reveal">
+        <div class="shot"><img src="../assets/shots/en/05-jobs.webp" alt="Màn hình nhiều công việc: lương và ngày nhận lương của hai việc" width="540" height="1173" loading="lazy"></div>
+        <div>
+          <span class="tag"><b>💼</b>Nhiều công việc</span>
+          <h3>Làm hai việc,<br><span>lương tính riêng từng việc</span></h3>
+          <ul class="checks">
+            <li>Việc chính và việc phụ, mỗi việc có lịch ca, ngày nhận lương và cài đặt lương riêng</li>
+            <li>Giờ của hai việc bị trùng thì nhắc bạn trước</li>
+            <li>Một Lịch nhận lương cho biết ngày nào có tiền về</li>
+          </ul>
+          <a class="more" href="features.html#schedule">Xem cách dùng nhiều công việc →</a>
+        </div>
+      </article>
+      <article class="feat c2 reveal">
+        <div class="shot"><img src="../assets/shots/en/09-wakeup.webp" alt="Màn hình báo thức ca: giờ thức dậy cho từng ca" width="540" height="1173" loading="lazy"></div>
+        <div>
+          <span class="tag"><b>⏰</b>Báo thức ca</span>
+          <h3>Trước giờ làm,<br><span>Meo gọi bạn dậy</span></h3>
+          <ul class="checks">
+            <li>Mai ca sáng thì kêu sớm, ca đêm thì kêu muộn, không phải chỉnh báo thức trước khi ngủ</li>
+            <li>Nghỉ cả ngày thì không kêu, ngày tăng ca có thể kêu sớm hơn</li>
+            <li>Xem ca hôm nay cả trên widget và Apple Watch</li>
+          </ul>
+          <a class="more" href="features.html#alarm">Xem báo thức và widget →</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="block alt" id="extras">
+    <div class="wrap">
+      <div class="head reveal">
+        <h2>Vài tính năng nhỏ mà tiện</h2>
+      </div>
+      <div class="minis">
+        <a class="mini reveal" href="features.html#attendance"><div class="pic"><img src="../assets/shots/en/07-swaps.webp" alt="Sổ đổi ca" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>Sổ đổi ca</h4><p>Đổi ca ngày nào, ai còn nợ ai một ca, ghi gọn trong một cuốn sổ.</p></div></a>
+        <a class="mini reveal" href="features.html#pay"><div class="pic"><img src="../assets/shots/en/06-realwage.webp" alt="Tính trước khi nhận ca thay" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>Tính trước khi nhận ca thay</h4><p>Trước khi nhận làm thay, tính thử xem được bao nhiêu, tính cả thời gian đi lại.</p></div></a>
+        <a class="mini reveal" href="features.html#more"><div class="pic"><img src="../assets/shots/en/08-moodbadge.webp" alt="Thẻ tâm trạng và thành tích" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>Thẻ tâm trạng và thành tích</h4><p>Ngày tăng ca sẽ hiện thẻ động “Hôm nay tăng ca vất vả rồi”, có thể chia sẻ cho bạn bè.</p></div></a>
       </div>
     </div>
   </section>
 
   <section class="block alt" id="plans">
     <div class="wrap">
-      <h2>Dùng miễn phí 7 ngày, thích thì đăng ký</h2>
-      <p class="giftbox">🎁 Trong 7 ngày này mọi tính năng PRO đều mở, không cần thanh toán. Sau đó đăng ký PRO để dùng tiếp; dữ liệu vẫn được giữ nguyên.</p>
-      <div class="plans">
-        <div class="plan"><h3>7 ngày đầu miễn phí</h3><ul><li>Mọi tính năng PRO mở trong 7 ngày</li><li>Không cần thanh toán, không tự động trừ tiền</li><li>Sau đó đăng ký PRO để dùng tiếp; dữ liệu vẫn được giữ nguyên</li></ul></div>
-        <div class="plan pro"><img class="jump" src="../assets/img/cat-jump.webp" alt="" width="260" height="370" loading="lazy"><h3>MEOWSHIFT PRO (GÓI ĐĂNG KÝ)</h3><ul><li>Trợ lý Meo</li><li>Từ công việc thứ hai trở đi; xếp ca cho tháng bất kỳ</li><li>Chi tiết tiền tăng ca, khoản trừ, lương thực nhận và thu nhập mỗi ngày</li><li>Đọc phiếu lương từ ảnh hoặc tệp, đối chiếu từng khoản để phát hiện trả thiếu, trừ thừa; đối chiếu lương cũ và so sánh giữa các tháng</li><li>Khi đối chiếu, app cho biết chỗ có thể bị trả thiếu; các khoản chưa khớp có thể tự thêm, lưu trong lịch sử và file xuất</li><li>Số phép còn lại và nhắc hết hạn</li><li>Widget, Apple Watch, đếm ngược trực tiếp trên Dynamic Island và Màn hình khóa<span class="os">iOS</span></li><li>Thành tích, Mục tiêu tiết kiệm, Nhìn lại năm cùng Meo</li><li>Biểu đồ lương cả năm, “Kỳ nghỉ dài”, “Tính trước khi nhận ca thay”</li><li>Chia sẻ lịch ca dạng ảnh hoặc PDF; báo cáo lương PDF và Excel</li><li>Đồng bộ đám mây và sao lưu tự động</li></ul></div>
+      <div class="head reveal">
+        <h2>Dùng miễn phí 7 ngày, thích thì đăng ký</h2>
+        <p>Trong 7 ngày này mọi tính năng PRO đều mở, không cần thanh toán.</p>
       </div>
-      <p class="fine">Giá khác nhau theo khu vực; giá hiển thị trên App Store hoặc Google Play là giá chính thức. Gói đăng ký tự động gia hạn, bạn có thể hủy bất cứ lúc nào trong cửa hàng.<br>Các con số chỉ là ước tính để tham khảo; phiếu lương của công ty mới là con số cuối cùng.</p>
+      <div class="plans">
+        <div class="plan reveal">
+          <h3>7 ngày đầu miễn phí</h3>
+          <div class="price">Miễn phí</div>
+          <p class="sub">Tự bắt đầu khi tải về</p>
+          <ul class="checks">
+            <li>Mọi tính năng PRO mở trong 7 ngày</li>
+            <li>Không cần thanh toán, không tự động trừ tiền</li>
+            <li>Sau đó đăng ký PRO để dùng tiếp; dữ liệu vẫn được giữ nguyên</li>
+          </ul>
+          <a class="btn ghost" href="#download">Tải miễn phí</a>
+        </div>
+        <div class="plan reveal">
+          <h3>PRO theo tháng</h3>
+          <div class="price t">Trả từng tháng</div>
+          <p class="sub">Hủy bất cứ lúc nào trong cửa hàng</p>
+          <ul class="checks">
+            <li>Trợ lý Meo, đối chiếu phiếu lương bằng ảnh chụp</li>
+            <li>Nhiều công việc, xếp ca cho tháng bất kỳ</li>
+            <li>Số phép còn lại, widget, Apple Watch</li>
+            <li>Đồng bộ đám mây và sao lưu tự động</li>
+          </ul>
+          <a class="btn ghost" href="#download">Bắt đầu miễn phí</a>
+        </div>
+        <div class="plan best reveal">
+          <span class="flag">Rẻ hơn mỗi tháng</span>
+          <img class="cat" src="../assets/img/cat-jump.webp" alt="" width="260" height="370" loading="lazy">
+          <h3>PRO theo năm</h3>
+          <div class="price t">Trả mỗi năm một lần</div>
+          <p class="sub">Tính năng như gói tháng, tính ra mỗi tháng rẻ hơn</p>
+          <ul class="checks">
+            <li>Trợ lý Meo, đối chiếu phiếu lương bằng ảnh chụp</li>
+            <li>Nhiều công việc, xếp ca cho tháng bất kỳ</li>
+            <li>Số phép còn lại, widget, Apple Watch</li>
+            <li>Đồng bộ đám mây và sao lưu tự động</li>
+          </ul>
+          <a class="btn red" href="#download">Bắt đầu miễn phí</a>
+        </div>
+      </div>
+      <div class="seats reveal">
+        <img src="../assets/img/cat-hug.webp" alt="" width="220" height="396" loading="lazy">
+        <div><h4>Gói hai người</h4><p>Hai người cùng dùng PRO.</p></div>
+        <div><h4>Gói gia đình (4 người)</h4><p>Cả nhà cùng dùng PRO.</p></div>
+      </div>
+      <p class="fine">Giá khác nhau theo khu vực; giá hiển thị trên App Store hoặc Google Play là giá chính thức. Gói đăng ký tự động gia hạn, bạn có thể hủy bất cứ lúc nào trong cửa hàng.<br>App giúp sắp xếp và ước tính lương, ngày nghỉ; các con số chỉ để tham khảo. Phiếu lương và hợp đồng của công ty mới là con số cuối cùng.</p>
     </div>
   </section>
 
   <section class="block" id="privacy">
     <div class="wrap">
-      <h2>Dữ liệu của bạn, bạn quyết định</h2>
-      <div class="trust"><div><span>📱</span>Lịch ca, lương và ngày nghỉ được lưu trên điện thoại của bạn trước</div><div><span>☁️</span>Đồng bộ đám mây cần PRO và chỉ tải lên khi bạn tự bật</div><div><span>👋</span>Bắt đầu dùng mà không cần tài khoản</div><div><span>🗑️</span>Xóa tài khoản ngay trong ứng dụng bất cứ lúc nào</div></div>
+      <div class="head reveal">
+        <h2>Dữ liệu của bạn, bạn quyết định</h2>
+      </div>
+      <div class="trust reveal">
+        <div><b>📱</b><strong>Lưu trên điện thoại trước</strong><span>Lịch ca, lương và ngày nghỉ nằm trong tay bạn.</span></div>
+        <div><b>☁️</b><strong>Chỉ tải lên khi bạn bật</strong><span>Đồng bộ đám mây là tính năng PRO, do bạn tự bật.</span></div>
+        <div><b>👋</b><strong>Không cần tài khoản</strong><span>Tải về, mở app là xếp ca được ngay.</span></div>
+        <div><b>🗑️</b><strong>Xóa tài khoản bất cứ lúc nào</strong><span>Xóa vĩnh viễn tài khoản và dữ liệu ngay trong app.</span></div>
+      </div>
     </div>
   </section>
 
-  <section class="block end" id="download">
+  <section class="block alt" id="faq">
+    <div class="wrap">
+      <div class="head reveal">
+        <h2>Câu hỏi thường gặp</h2>
+      </div>
+      <div class="faq reveal">
+        <details><summary>Meowshift là ứng dụng gì?</summary><p>Meowshift là ứng dụng lịch làm ca trên iPhone và Android, dành cho người làm theo ca. Lịch ca, báo thức, tiền tăng ca và đối chiếu phiếu lương ở cùng một chỗ: xếp ca xong là biết ngày nào đi làm, mấy giờ tan ca và tháng này nhận khoảng bao nhiêu.</p></details>
+        <details><summary>7 ngày đầu có mất tiền không?</summary><p>Không. Trong 7 ngày sau khi tải về, mọi tính năng PRO đều mở, không cần thanh toán và không tự động trừ tiền.</p></details>
+        <details><summary>Hết 7 ngày thì sao?</summary><p>Muốn dùng tiếp, bạn cần đăng ký PRO; không có bản miễn phí để dùng lâu dài. Dữ liệu của bạn vẫn còn nguyên, đăng ký xong là dùng tiếp được hết.</p></details>
+        <details><summary>App có tính theo quy định ở chỗ tôi làm không?</summary><p>Bạn tự đặt hệ số tăng ca, phép năm, ngày nghỉ ốm, ngày nhận lương và số giờ làm theo đúng công ty, rồi app tính dựa trên đó. Kết quả là ước tính; phiếu lương mới là con số cuối cùng.</p></details>
+        <details><summary>Tôi có việc chính và việc phụ, tách riêng lịch ca và lương được không?</summary><p>Được. Mỗi việc có loại ca, ngày nhận lương và cài đặt lương riêng. Lịch ca, chấm công và tăng ca ghi riêng, lương tính riêng rồi mới cộng lại, và app nhắc khi giờ của hai việc bị trùng.</p></details>
+        <details><summary>Đối chiếu phiếu lương hoạt động thế nào?</summary><p>Chụp phiếu lương hoặc chọn ảnh có sẵn. AI đọc lương cơ bản, tiền tăng ca và các khoản trừ, so từng khoản với số app tính từ lịch ca của bạn, rồi cho biết lệch bao nhiêu và khoản nào không khớp.</p></details>
+        <details><summary>Báo thức ca khác báo thức thường ở đâu?</summary><p>Nó chạy theo lịch ca: giờ thức dậy được đặt theo ca của ngày hôm sau, nghỉ cả ngày thì không kêu, ngày tăng ca có thể kêu sớm hơn, nên bạn không phải chỉnh báo thức mỗi tối.</p></details>
+        <details><summary>Hủy gói đăng ký thế nào?</summary><p>Gói đăng ký do App Store hoặc Google Play quản lý, bạn có thể hủy bất cứ lúc nào trong phần cài đặt gói đăng ký của điện thoại.</p></details>
+      </div>
+      <div class="center"><a class="more" href="features.html">Xem tất cả tính năng →</a></div>
+    </div>
+  </section>
+
+  <section class="end" id="download">
     <div class="wrap">
       <img class="icon" src="../assets/img/icon-192.png" alt="" width="96" height="96">
-      <h2>Meowshift: Lịch làm ca</h2>
-      <p class="sub">Lịch ca, lương tăng ca</p>
+      <h2>Từ hôm nay, để Meo trông lịch ca cho bạn</h2>
+      <p>Toàn bộ PRO miễn phí 7 ngày đầu, không cần thanh toán, không tự động trừ tiền.</p>
       <div class="cta">
         <a class="store" href="https://apps.apple.com/app/id6817588985" rel="noopener" data-store="apple"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8s1.9.8 3.2.8c1.3 0 2.1-1.2 2.9-2.4.9-1.4 1.3-2.7 1.3-2.8-.1 0-2.4-.9-2.4-3.9zM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg><span><small>Tải về trên</small><b>App Store</b></span></a>
         <a class="store" href="https://play.google.com/store/apps/details?id=com.lumilab.meowwork&amp;hl=vi" rel="noopener" data-store="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34A853" d="M3.6 2.2 13.8 12 3.6 21.8c-.4-.2-.6-.6-.6-1.1V3.3c0-.5.2-.9.6-1.1z"/><path fill="#FBBC04" d="m17.2 8.6 3.4 2c.9.5.9 1.8 0 2.3l-3.4 2L13.8 12z"/><path fill="#4285F4" d="M3.6 2.2c.3-.2.8-.2 1.2 0l12.4 6.4-3.4 3.4z"/><path fill="#EA4335" d="m13.8 12 3.4 3.4-12.4 6.4c-.4.2-.9.2-1.2 0z"/></svg><span><small>Tải về trên</small><b>Google Play</b></span></a>
       </div>
     </div>
+    <img class="cat2" src="../assets/img/cat-peek.webp" alt="" width="360" height="251" loading="lazy">
     <img class="cat" src="../assets/img/cat-wave.webp" alt="" width="300" height="416" loading="lazy">
   </section>
+  </main>
 
   <footer>
     <div class="wrap">
-      <nav>
-        <a href="../privacy-vi.html">Chính sách quyền riêng tư</a>
-        <a href="../terms-vi.html">Điều khoản dịch vụ</a>
-        <a href="../support-vi.html">Liên hệ hỗ trợ</a>
-      </nav>
-      <span>© 2026 <a href="https://pocketjoystudio.com/" rel="noopener">Pocket Joy Studio</a></span>
+      <div>
+        <div class="brandf"><img src="../assets/img/icon-192.png" alt="" width="34" height="34">Meowshift</div>
+        <p>Lịch ca · báo thức · tăng ca · ước tính lương</p>
+      </div>
+      <div><h5>Ứng dụng</h5><a href="features.html">Tất cả tính năng</a><a href="#plans">Gói và giá</a><a href="#faq">Câu hỏi thường gặp</a></div>
+      <div><h5>Hỗ trợ</h5><a href="../support-vi.html">Liên hệ hỗ trợ</a><a href="../privacy-vi.html">Chính sách quyền riêng tư</a><a href="../terms-vi.html">Điều khoản dịch vụ</a></div>
+      <div><h5>Thêm</h5><a href="#privacy">Dữ liệu của bạn</a><a href="https://pocketjoystudio.com/" rel="noopener">Pocket Joy Studio</a></div>
+      <div class="copy"><span>Phiên bản mới nhất v3.1.4 · cập nhật 2026-12-10</span><span>© 2026 <a href="https://pocketjoystudio.com/" rel="noopener">Pocket Joy Studio</a></span></div>
     </div>
   </footer>
+
+  <div class="dock" id="dock">
+    <img src="../assets/img/icon-192.png" alt="" width="40" height="40">
+    <div><strong>Meowshift</strong><span>Toàn bộ PRO miễn phí 7 ngày</span></div>
+    <a class="btn red" id="dockbtn" href="#download">Tải miễn phí</a>
+  </div>
+
   <script>
-    document.querySelectorAll('[data-lang]').forEach(function (a) {
-      a.addEventListener('click', function () { try { localStorage.setItem('meowshift-lang', a.getAttribute('data-lang')); } catch (e) {} });
-    });
+    (function () {
+      document.querySelectorAll('[data-lang]').forEach(function (a) {
+        a.addEventListener('click', function () { try { localStorage.setItem('meowshift-lang', a.getAttribute('data-lang')); } catch (e) {} });
+      });
+      var top = document.getElementById('top'), dock = document.getElementById('dock'), hero = document.querySelector('.hero, .fhero'), end = document.getElementById('download');
+      var ua = navigator.userAgent || '', btn = document.getElementById('dockbtn');
+      var a = document.querySelector('[data-store="apple"]'), p = document.querySelector('[data-store="play"]');
+      if (/iPhone|iPad|iPod/.test(ua) && a) btn.href = a.href; else if (/Android/.test(ua) && p) btn.href = p.href;
+      function onScroll() {
+        var y = window.scrollY;
+        top.classList.toggle('scrolled', y > 8);
+        if (dock && hero && end) {
+          var past = y > hero.offsetHeight - 80, atEnd = end.getBoundingClientRect().top < window.innerHeight;
+          dock.classList.toggle('show', past && !atEnd);
+        }
+      }
+      window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+      if ('IntersectionObserver' in window) {
+        var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }); }, { rootMargin: '0px 0px -8% 0px' });
+        document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
+      } else { document.querySelectorAll('.reveal').forEach(function (el) { el.classList.add('in'); }); }
+    })();
   </script>
 </body>
 </html>

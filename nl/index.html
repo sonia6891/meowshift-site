@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Meowshift: dienstrooster｜Rooster, overwerk, betaaldag</title>
-  <meta name="description" content="Werken is al vermoeiend genoeg, laat het rooster maar aan Miauw over! Meowshift is gemaakt voor iedereen die in diensten werkt: verpleegkundigen, verzorgenden, productie- en winkelmedewerkers, beveiligers, horecapersoneel en parttimers. Voer je diensten in en zie op welke dagen je werkt, hoe laat je klaar bent en wat je deze maand ongeveer verdient.">
+  <meta name="description" content="Rooster-app voor wie in diensten werkt: diensten invoeren, dienstwekker, overwerk en loon schatten, en je loonstrook controleren met een foto. iPhone en Android.">
   <meta name="theme-color" content="#8b4e2d">
   <link rel="canonical" href="https://meowshift.pocketjoystudio.com/nl/">
   <link rel="alternate" hreflang="zh-Hant" href="https://meowshift.pocketjoystudio.com/">
@@ -30,7 +30,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Meowshift: dienstrooster">
   <meta property="og:title" content="Meowshift: dienstrooster｜Rooster, overwerk, betaaldag">
-  <meta property="og:description" content="Werken is al vermoeiend genoeg, laat het rooster maar aan Miauw over! Meowshift is gemaakt voor iedereen die in diensten werkt: verpleegkundigen, verzorgenden, productie- en winkelmedewerkers, beveiligers, horecapersoneel en parttimers. Voer je diensten in en zie op welke dagen je werkt, hoe laat je klaar bent en wat je deze maand ongeveer verdient.">
+  <meta property="og:description" content="Rooster-app voor wie in diensten werkt: diensten invoeren, dienstwekker, overwerk en loon schatten, en je loonstrook controleren met een foto. iPhone en Android.">
   <meta property="og:image" content="https://meowshift.pocketjoystudio.com/assets/img/og-nl.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -38,82 +38,321 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="../assets/img/favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
-  <link rel="stylesheet" href="../assets/style.css">
+  <link rel="stylesheet" href="../assets/v2.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Meowshift: dienstrooster",
+  "alternateName": "Meowshift",
+  "description": "Rooster-app voor wie in diensten werkt: diensten invoeren, dienstwekker, overwerk en loon schatten, en je loonstrook controleren met een foto. iPhone en Android.",
+  "url": "https://meowshift.pocketjoystudio.com/nl/",
+  "inLanguage": "nl",
+  "operatingSystem": "iOS, Android",
+  "applicationCategory": "BusinessApplication",
+  "image": "https://meowshift.pocketjoystudio.com/assets/img/icon-192.png",
+  "screenshot": "https://meowshift.pocketjoystudio.com/assets/shots/en/04-schedule.webp",
+  "downloadUrl": [
+    "https://apps.apple.com/app/id6817588985",
+    "https://play.google.com/store/apps/details?id=com.lumilab.meowwork&hl=nl"
+  ],
+  "sameAs": [
+    "https://apps.apple.com/app/id6817588985",
+    "https://play.google.com/store/apps/details?id=com.lumilab.meowwork&hl=nl"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "Pocket Joy Studio",
+    "url": "https://pocketjoystudio.com/"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Wat is Meowshift?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Meowshift is een rooster-app voor iPhone en Android, gemaakt voor iedereen die in diensten werkt. Rooster, wekker, overwerk en loon op één plek: je ziet op welke dagen je werkt, hoe laat je klaar bent en wat je deze maand ongeveer verdient."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kost de proefperiode iets?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nee. Na het downloaden staan alle PRO-functies 7 dagen open, zonder betaling en zonder automatische afschrijving."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Wat gebeurt er na de 7 dagen?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Daarna heb je een PRO-abonnement nodig om de app te blijven gebruiken; een versie die altijd gratis blijft, is er niet. Je gegevens blijven bewaard en zijn er allemaal weer zodra je een abonnement neemt."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Rekent de app met de regels van mijn werkgever?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ja. Bij het instellen vul je in wat bij jouw werkgever geldt: vakantiedagen, ziektedagen, betaaldag, uren per dag en hoe overwerk wordt betaald. De app rekent daarmee, en je kunt alles later aanpassen."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hoofdbaan en bijbaan: kan ik rooster en loon apart bijhouden?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ja. Elke baan heeft eigen diensten, een eigen betaaldag en eigen looninstellingen. Overwerk en afwezigheid worden apart bijgehouden, het loon wordt apart geschat en daarna opgeteld. Overlappen twee banen, dan krijg je vooraf een melding."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hoe werkt de loonstrookcontrole?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Maak een foto van je loonstrook of kies een afbeelding of bestand. De AI leest basisloon, overwerk en inhoudingen uit en vergelijkt ze regel voor regel met wat de app op basis van je rooster heeft geschat. Je ziet hoeveel er ontbreekt en welke regel niet klopt."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Wat is het verschil met een gewone wekker?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "De dienstwekker volgt je rooster: hij zet de wektijd op basis van de dienst van de volgende dag, blijft stil op vrije dagen en kan op dagen met overwerk eerder afgaan. Je hoeft voor het slapengaan niets om te zetten."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hoe zeg ik het abonnement op?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Het abonnement loopt via de App Store of Google Play. Je kunt het altijd opzeggen in de abonnementsinstellingen van je telefoon."
+      }
+    }
+  ]
+}
+  </script>
 </head>
 <body>
-  <header class="top">
+  <header class="top" id="top">
     <div class="wrap">
-      <a class="brand" href="../nl/"><img src="../assets/img/icon-192.png" alt="" width="38" height="38"><span>Meowshift</span></a>
+      <a class="brand" href="./"><img src="../assets/img/icon-192.png" alt="" width="38" height="38"><span>Meowshift</span></a>
+      <nav class="nav" aria-label="Hoofdmenu">
+        <a href="features.html">Functies</a>
+        <a href="#plans">Abonnement</a>
+        <a href="#faq">Vragen</a>
+      </nav>
       <details class="langs">
         <summary aria-label="Language"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 12h18M12 2.8c2.6 2.6 3.8 5.7 3.8 9.2s-1.2 6.6-3.8 9.2c-2.6-2.6-3.8-5.7-3.8-9.2S9.4 5.4 12 2.8z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>Nederlands</summary>
         <nav class="menu" aria-label="Language"><a href="../" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh">繁體中文</a><a href="../zh-Hans/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-Hans">简体中文</a><a href="../en/" hreflang="en" lang="en" data-lang="en">English</a><a href="../ja/" hreflang="ja" lang="ja" data-lang="ja">日本語</a><a href="../ko/" hreflang="ko" lang="ko" data-lang="ko">한국어</a><a href="../hi/" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a><a href="../vi/" hreflang="vi" lang="vi" data-lang="vi">Tiếng Việt</a><a href="../da/" hreflang="da" lang="da" data-lang="da">Dansk</a><a href="../ru/" hreflang="ru" lang="ru" data-lang="ru">Русский</a><a href="../id/" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a><a href="../tr/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a><a href="../de/" hreflang="de" lang="de" data-lang="de">Deutsch</a><a href="../fr/" hreflang="fr" lang="fr" data-lang="fr">Français</a><a href="../pl/" hreflang="pl" lang="pl" data-lang="pl">Polski</a><a href="../th/" hreflang="th" lang="th" data-lang="th">ไทย</a><a href="../it/" hreflang="it" lang="it" data-lang="it">Italiano</a><a href="../nl/" hreflang="nl" lang="nl" data-lang="nl" aria-current="page">Nederlands</a><a href="../pt/" hreflang="pt-BR" lang="pt-BR" data-lang="pt">Português</a><a href="../es/" hreflang="es" lang="es" data-lang="es">Español</a></nav>
       </details>
+      <a class="btn red" href="#download">7 dagen gratis proberen</a>
     </div>
   </header>
 
+  <main>
   <section class="hero">
     <div class="wrap">
       <div>
-        <span class="eyebrow">Meowshift: dienstrooster</span>
-        <h1>Werken is al vermoeiend genoeg, laat het rooster maar aan Miauw over!</h1>
-        <ul class="chips"><li>Rooster</li><li>Overwerk</li><li>Betaaldag</li></ul>
+        <span class="pill"><i>🐾</i>Voor iedereen die in diensten werkt</span>
+        <h1>Werken is al vermoeiend genoeg,<br><em>laat het rooster maar aan Miauw over</em>!</h1>
+        <p class="lede">Rooster, wekker, overwerk en loon op één plek. Voer je diensten in en zie op welke dagen je werkt, hoe laat je klaar bent en wat je deze maand ongeveer verdient.</p>
         <div class="cta">
-        <a class="store" href="https://apps.apple.com/app/id6817588985" rel="noopener" data-store="apple"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8s1.9.8 3.2.8c1.3 0 2.1-1.2 2.9-2.4.9-1.4 1.3-2.7 1.3-2.8-.1 0-2.4-.9-2.4-3.9zM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg><span><small>Download in de</small><b>App Store</b></span></a>
-        <a class="store" href="https://play.google.com/store/apps/details?id=com.lumilab.meowwork&amp;hl=nl" rel="noopener" data-store="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34A853" d="M3.6 2.2 13.8 12 3.6 21.8c-.4-.2-.6-.6-.6-1.1V3.3c0-.5.2-.9.6-1.1z"/><path fill="#FBBC04" d="m17.2 8.6 3.4 2c.9.5.9 1.8 0 2.3l-3.4 2L13.8 12z"/><path fill="#4285F4" d="M3.6 2.2c.3-.2.8-.2 1.2 0l12.4 6.4-3.4 3.4z"/><path fill="#EA4335" d="m13.8 12 3.4 3.4-12.4 6.4c-.4.2-.9.2-1.2 0z"/></svg><span><small>Ontdek het op</small><b>Google Play</b></span></a>
+          <a class="store" href="https://apps.apple.com/app/id6817588985" rel="noopener" data-store="apple"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8s1.9.8 3.2.8c1.3 0 2.1-1.2 2.9-2.4.9-1.4 1.3-2.7 1.3-2.8-.1 0-2.4-.9-2.4-3.9zM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg><span><small>Download in de</small><b>App Store</b></span></a>
+          <a class="store" href="https://play.google.com/store/apps/details?id=com.lumilab.meowwork&amp;hl=nl" rel="noopener" data-store="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34A853" d="M3.6 2.2 13.8 12 3.6 21.8c-.4-.2-.6-.6-.6-1.1V3.3c0-.5.2-.9.6-1.1z"/><path fill="#FBBC04" d="m17.2 8.6 3.4 2c.9.5.9 1.8 0 2.3l-3.4 2L13.8 12z"/><path fill="#4285F4" d="M3.6 2.2c.3-.2.8-.2 1.2 0l12.4 6.4-3.4 3.4z"/><path fill="#EA4335" d="m13.8 12 3.4 3.4-12.4 6.4c-.4.2-.9.2-1.2 0z"/></svg><span><small>Ontdek het op</small><b>Google Play</b></span></a>
+        </div>
+        <ul class="note">
+          <li><svg class="ico" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>De eerste 7 dagen alle functies gratis</li>
+          <li><svg class="ico" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Zonder betaling en zonder automatische afschrijving</li>
+          <li><svg class="ico" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>iPhone · Android</li>
+        </ul>
+        <p class="jump"><a href="#all">Eerst even zien wat de app doet ↓</a></p>
       </div>
-        <p class="gift">🎁 Heel PRO de eerste 7 dagen</p>
-      </div>
-      <div class="stage">
-        <img class="poster" src="../assets/shots/en/01-wall.webp" alt="" width="540" height="1173">
+      <div class="stage" aria-hidden="true">
+        <div class="disc"></div>
+        <div class="phone"><img src="../assets/shots/en/01-wall.webp" alt="Meowshift" width="540" height="1173"></div>
         <img class="cat" src="../assets/img/cat-tie.webp" alt="" width="420" height="505">
+        <div class="sticker s1"><b>⏰</b>Wekker volgt je rooster</div>
+        <div class="sticker s2"><b>💰</b>Overwerk meegerekend</div>
+        <div class="sticker s3"><b>🧾</b>Loonstrook gecontroleerd</div>
       </div>
     </div>
   </section>
 
-  <section class="block" id="about">
+  <div class="who">
     <div class="wrap">
-      <h2>Wat is Meowshift?</h2>
-      <div class="what"><img src="../assets/img/cat-peek.webp" alt="" width="360" height="251" loading="lazy"><p>Meowshift is gemaakt voor iedereen die in diensten werkt: verpleegkundigen, verzorgenden, productie- en winkelmedewerkers, beveiligers, horecapersoneel en parttimers. Voer je diensten in en zie op welke dagen je werkt, hoe laat je klaar bent en wat je deze maand ongeveer verdient.</p></div>
+      <span>Gemaakt voor werken in diensten</span>
+      <ul><li>Verpleging</li><li>Verzorging</li><li>Productie</li><li>Winkel</li><li>Beveiliging</li><li>Horeca</li><li>Parttimers</li></ul>
     </div>
-  </section>
+  </div>
 
-  <section class="block alt" id="features">
+  <section class="block night" id="all">
     <div class="wrap">
-      <h2>Wat de app doet</h2>
-      <div class="grid">
-        <div class="card"><img src="../assets/img/feat-schedule.jpg" alt="" width="640" height="400" loading="lazy"><div class="body"><h3>DIENSTENKALENDER</h3><ul><li>Dag-, avond- en nachtdiensten en vrije dagen in één kalender; gebruik direct 2 werk 2 vrij, 2-2-3 of de 5-daagse werkweek, of maak het rooster van je werkgever zelf</li><li><b>Elke dag andere tijden</b>: pas de tijden van elke losse dag aan; ook halve vrije dagen en verlof per uur</li><li>Selecteer meerdere dagen en vul ze in één keer in (met ongedaan maken)</li></ul></div></div>
-        <div class="card"><img src="../assets/img/feat-pay.jpg" alt="" width="640" height="400" loading="lazy"><div class="body"><h3>SALARIS</h3><ul><li>Maandloon, uurloon en bijbaan; uren tellen vanzelf op uit je rooster</li><li>Meerdere banen, elk met eigen loon en betaaldag, samen in één betaalkalender</li><li>Overwerk tegen de tarieven van je werkgever</li></ul></div></div>
-        <div class="card"><img src="../assets/img/feat-leave.jpg" alt="" width="640" height="400" loading="lazy"><div class="body"><h3>VERLOF</h3><ul><li>Vakantiedagen, ziekteverlof en persoonlijk verlof van je werkgever; je saldo wordt vanzelf bijgewerkt, met een herinnering voordat verlof vervalt</li></ul></div></div>
-        <div class="card"><img src="../assets/img/feat-day.jpg" alt="" width="640" height="400" loading="lazy"><div class="body"><h3>ELKE DAG</h3><ul><li>Dienstwekkers voor dag-, avond- en nachtdiensten, stil op vrije dagen</li><li><b>Je eigen Miauw-assistent</b>: geef hem een naam en vul met één zin, ingesproken of getypt, diensten, verlof, overwerk of nieuwe tijden in; hij kletst ook met je over werk en je humeur</li><li><b>Dienstruilboek</b>: op welke dag je hebt geruild en wie wie nog een dienst schuldig is</li></ul></div></div>
+      <div class="head reveal">
+        <h2>Waarmee helpt de app je?</h2>
+        <p>Tik op een onderdeel om schermen en uitleg te zien.</p>
       </div>
+      <div class="hub reveal">
+        <a href="features.html#schedule"><b>📅</b><strong>Rooster</strong><span>Soorten diensten, meerdere dagen tegelijk, melding bij overlap</span></a>
+        <a href="features.html#attendance"><b>🗓️</b><strong>Werktijd en verlof</strong><span>Overwerk, afwezigheid en verlofsaldo</span></a>
+        <a href="features.html#pay"><b>💰</b><strong>Loon</strong><span>Schatting, inhoudingen, rapporten als PDF en Excel</span></a>
+        <a href="features.html#assistant"><b>💬</b><strong>Miauw-assistent</strong><span>Met één zin overwerk, verlof of nieuwe tijden invoeren</span></a>
+        <a href="features.html#alarm"><b>⏰</b><strong>Wekker en widgets</strong><span>Gaat af volgens je rooster, je dienst op het beginscherm</span></a>
+        <a href="features.html#more"><b>☁️</b><strong>Sync en back-up</strong><span>Nieuwe telefoon? Alles is er weer</span></a>
+        <a href="features.html#pay"><b>🧾</b><strong>Loonstrook controleren</strong><span>Foto van je loonstrook, regel voor regel vergeleken</span></a>
+        <a href="features.html#schedule"><b>💼</b><strong>Meerdere banen</strong><span>Hoofdbaan en bijbaan, elk met eigen loon en betaaldag</span></a>
+      </div>
+      <div class="center"><a class="btn red big" href="features.html">Alle functies bekijken →</a></div>
     </div>
   </section>
 
-  <section class="block" id="screens">
+  <section class="block" id="features">
     <div class="wrap">
-      <h2>Bekijk de app</h2>
-      <div class="shots">
-        <img src="../assets/shots/en/01-wall.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/en/02-chat.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/en/03-reconcile.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/en/04-schedule.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/en/05-jobs.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/en/06-realwage.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/en/07-swaps.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/en/08-moodbadge.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/en/09-wakeup.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/en/10-proopen.webp" alt="" width="540" height="1173" loading="lazy">
+      <div class="head reveal">
+        <h2>Alles wat je voor je werk nodig hebt</h2>
+        <p>Niet meer zoeken naar het rooster in de groepsapp of de rekenmachine pakken voor overwerk.</p>
+      </div>
+
+      <article class="feat reveal">
+        <div class="shot"><img src="../assets/shots/en/04-schedule.webp" alt="Rooster: dag-, avond- en nachtdiensten in de maandkalender" width="540" height="1173" loading="lazy"></div>
+        <div>
+          <span class="tag"><b>📅</b>Rooster</span>
+          <h3>Elke dag andere tijden?<br><span>Geen probleem</span></h3>
+          <ul class="checks">
+            <li>Gebruik direct 2 werk 2 vrij, 2-2-3 of de 5-daagse werkweek, of maak het rooster van je werkgever zelf</li>
+            <li>Selecteer meerdere dagen en vul ze in één keer in, met ongedaan maken</li>
+            <li>Pas de tijden van elke losse dag aan; ook halve vrije dagen en verlof per uur</li>
+          </ul>
+          <a class="more" href="features.html#schedule">Alles over het rooster →</a>
+        </div>
+      </article>
+
+      <article class="feat flip c2 reveal">
+        <div class="shot"><img src="../assets/shots/en/02-chat.webp" alt="Miauw-assistent: één zin en de dienst is aangepast" width="540" height="1173" loading="lazy"></div>
+        <div>
+          <span class="tag"><b>💬</b>Miauw-assistent</span>
+          <h3>Eén zin<br><span>en het staat erin</span></h3>
+          <ul class="checks">
+            <li>Getypt of ingesproken: overwerk, verlof, dienstruil of afspraken invoeren</li>
+            <li>Hij beantwoordt ook vragen als „Wanneer is de volgende betaaldag?” of „Hoeveel overuren deze maand?”</li>
+            <li>Elke wijziging laat hij je eerst zien; opgeslagen wordt pas als jij akkoord geeft</li>
+          </ul>
+          <a class="more" href="features.html#assistant">Wat de Miauw-assistent kan →</a>
+        </div>
+      </article>
+
+      <article class="feat c3 reveal">
+        <div class="shot"><img src="../assets/shots/en/03-reconcile.webp" alt="Loonstrookcontrole: Miauw vindt te weinig betaald overwerk" width="540" height="1173" loading="lazy"></div>
+        <div>
+          <span class="tag"><b>🧾</b>Loonstrook controleren</span>
+          <h3>Te weinig overwerk betaald?<br><span>Miauw vindt het</span></h3>
+          <ul class="checks">
+            <li>Maak een foto van je loonstrook of laad het bestand en controleer regel voor regel</li>
+            <li>Je ziet hoeveel er ontbreekt en welke regel niet klopt</li>
+            <li>Vergeleken wordt met de schatting uit je rooster en de tarieven van je werkgever</li>
+          </ul>
+          <a class="more" href="features.html#pay">Alles over loon →</a>
+        </div>
+      </article>
+
+      <article class="feat flip c4 reveal">
+        <div class="shot"><img src="../assets/shots/en/05-jobs.webp" alt="Meerdere banen: loon en betaaldag van twee banen" width="540" height="1173" loading="lazy"></div>
+        <div>
+          <span class="tag"><b>💼</b>Meerdere banen</span>
+          <h3>Twee banen,<br><span>elk loon apart</span></h3>
+          <ul class="checks">
+            <li>Hoofdbaan en bijbaan, elk met een eigen rooster, betaaldag en loon</li>
+            <li>Overlappen twee banen, dan waarschuwt de app je vooraf</li>
+            <li>In de betaalkalender zie je in één oogopslag wanneer er geld binnenkomt</li>
+          </ul>
+          <a class="more" href="features.html#schedule">Zo gebruik je meerdere banen →</a>
+        </div>
+      </article>
+
+      <article class="feat c2 reveal">
+        <div class="shot"><img src="../assets/shots/en/09-wakeup.webp" alt="Dienstwekker: een eigen wektijd voor elke dienst" width="540" height="1173" loading="lazy"></div>
+        <div>
+          <span class="tag"><b>⏰</b>Dienstwekker</span>
+          <h3>Voor je dienst<br><span>maakt Miauw je wakker</span></h3>
+          <ul class="checks">
+            <li>Morgen vroege dienst? Hij gaat eerder af. Nachtdienst? Later. Voor het slapen niets omzetten</li>
+            <li>Stil op vrije dagen, eerder op dagen met overwerk</li>
+            <li>Widgets en Apple Watch tonen je dienst van vandaag</li>
+          </ul>
+          <a class="more" href="features.html#alarm">Wekker en widgets →</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="block alt" id="extras">
+    <div class="wrap">
+      <div class="head reveal">
+        <h2>Nog meer handige functies</h2>
+      </div>
+      <div class="minis">
+        <a class="mini reveal" href="features.html#attendance"><div class="pic"><img src="../assets/shots/en/07-swaps.webp" alt="Dienstruilboek" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>Dienstruilboek</h4><p>Op welke dag je hebt geruild en wie wie nog een dienst schuldig is.</p></div></a>
+        <a class="mini reveal" href="features.html#attendance"><div class="pic"><img src="../assets/shots/en/06-realwage.webp" alt="Invalcheck" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>Invalcheck</h4><p>Voordat je voor iemand invalt, zie je hoeveel je extra verdient.</p></div></a>
+        <a class="mini reveal" href="features.html#more"><div class="pic"><img src="../assets/shots/en/08-moodbadge.webp" alt="Stemmingskaarten en prestaties" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>Stemmingskaarten en prestaties</h4><p>Op dagen met overwerk verschijnt een kaart die je met vrienden kunt delen.</p></div></a>
       </div>
     </div>
   </section>
 
   <section class="block alt" id="plans">
     <div class="wrap">
-      <h2>Eerst 7 dagen gratis proberen, dan beslis je</h2>
-      <p class="giftbox">🎁 Tijdens de proefperiode staan alle PRO-functies open, zonder te betalen. Daarna heb je PRO nodig om verder te gaan; je gegevens blijven bewaard.</p>
+      <div class="head reveal">
+        <h2>Eerst 7 dagen gratis proberen, dan beslis je</h2>
+        <p>Tijdens de proefperiode staan alle PRO-functies open, zonder te betalen.</p>
+      </div>
       <div class="plans">
-        <div class="plan"><h3>De eerste 7 dagen</h3><ul><li>Alle PRO-functies 7 dagen open</li><li>Zonder betaling en zonder automatische afschrijving</li><li>Daarna heb je PRO nodig om verder te gaan; je gegevens blijven bewaard</li></ul></div>
-        <div class="plan pro"><img class="jump" src="../assets/img/cat-jump.webp" alt="" width="260" height="370" loading="lazy"><h3>MEOWSHIFT PRO (ABONNEMENT)</h3><ul><li>Miauw-assistent</li><li>Vanaf je tweede baan; rooster voor elke maand</li><li>Overwerk in detail, inhoudingen, nettoloon en verdiensten per dag</li><li>Loonstrook uitlezen via foto of bestand en regel voor regel controleren op te weinig uitbetaald en te veel ingehouden; oude loonstroken controleren en maanden vergelijken</li><li>Ziet waar je misschien te weinig kreeg; ontbrekende posten zelf toevoegen</li><li>Verlofsaldo en herinneringen voordat verlof vervalt</li><li>Widgets, Apple Watch, live aftelling in de Dynamic Island en op het vergrendelscherm<span class="os">iOS</span></li><li>Prestaties, Spaardoel, Miauws jaaroverzicht</li><li>Jaargrafiek salaris, Brugdagmagie, Invalcheck</li><li>Deel je rooster als afbeelding of PDF; salarisrapporten als PDF en Excel</li><li>Cloudsync en automatische back-up</li></ul></div>
+        <div class="plan reveal">
+          <h3>De eerste 7 dagen</h3>
+          <div class="price">Gratis</div>
+          <p class="sub">Start na het downloaden</p>
+          <ul class="checks">
+            <li>Alle PRO-functies 7 dagen open</li>
+            <li>Zonder betaling en zonder automatische afschrijving</li>
+            <li>Daarna heb je PRO nodig om verder te gaan; je gegevens blijven bewaard</li>
+          </ul>
+          <a class="btn ghost" href="#download">Gratis downloaden</a>
+        </div>
+        <div class="plan reveal">
+          <h3>Per maand</h3>
+          <div class="price">PRO<small> / maand</small></div>
+          <p class="sub">Altijd opzegbaar in de store</p>
+          <ul class="checks">
+            <li>Miauw-assistent, loonstrook controleren met een foto</li>
+            <li>Meerdere banen, rooster voor elke maand</li>
+            <li>Verlofsaldo, widgets, Apple Watch</li>
+            <li>Cloudsync en automatische back-up</li>
+          </ul>
+          <a class="btn ghost" href="#download">Nu proberen</a>
+        </div>
+        <div class="plan best reveal">
+          <img class="cat" src="../assets/img/cat-jump.webp" alt="" width="260" height="370" loading="lazy">
+          <h3>Per jaar</h3>
+          <div class="price">PRO<small> / jaar</small></div>
+          <p class="sub">Dezelfde functies als per maand</p>
+          <ul class="checks">
+            <li>Miauw-assistent, loonstrook controleren met een foto</li>
+            <li>Meerdere banen, rooster voor elke maand</li>
+            <li>Verlofsaldo, widgets, Apple Watch</li>
+            <li>Cloudsync en automatische back-up</li>
+          </ul>
+          <a class="btn red" href="#download">Nu proberen</a>
+        </div>
+      </div>
+      <div class="seats reveal">
+        <img src="../assets/img/cat-hug.webp" alt="" width="220" height="396" loading="lazy">
+        <div><h4>Duo</h4><p>Met z’n tweeën PRO, per maand of per jaar.</p></div>
+        <div><h4>Gezin (4 personen)</h4><p>Het hele gezin PRO, per maand of per jaar.</p></div>
       </div>
       <p class="fine">Prijzen verschillen per land; de prijs in de App Store of Google Play is leidend. Abonnementen worden automatisch verlengd en je kunt ze altijd in de store opzeggen.<br>Schattingen zijn alleen een indicatie; de loonstrook van je werkgever is leidend.</p>
     </div>
@@ -121,38 +360,94 @@
 
   <section class="block" id="privacy">
     <div class="wrap">
-      <h2>Jouw gegevens, jouw keuze</h2>
-      <div class="trust"><div><span>📱</span>Je diensten, loon en verlof worden eerst op je telefoon bewaard</div><div><span>☁️</span>Cloudsynchronisatie hoort bij PRO en start pas als je het zelf aanzet</div><div><span>👋</span>Begin zonder account</div><div><span>🗑️</span>Verwijder je account wanneer je wilt in de app</div></div>
+      <div class="head reveal">
+        <h2>Jouw gegevens, jouw keuze</h2>
+      </div>
+      <div class="trust reveal">
+        <div><b>📱</b><strong>Eerst op je telefoon</strong><span>Je diensten, loon en verlof worden eerst op je telefoon bewaard.</span></div>
+        <div><b>☁️</b><strong>Alleen geüpload als jij dat wilt</strong><span>Cloudsynchronisatie hoort bij PRO en start pas als je het zelf aanzet.</span></div>
+        <div><b>👋</b><strong>Begin zonder account</strong><span>Downloaden, openen en meteen je rooster maken.</span></div>
+        <div><b>🗑️</b><strong>Account verwijderen wanneer je wilt</strong><span>In de app kun je je account en gegevens definitief verwijderen.</span></div>
+      </div>
     </div>
   </section>
 
-  <section class="block end" id="download">
+  <section class="block alt" id="faq">
+    <div class="wrap">
+      <div class="head reveal">
+        <h2>Veelgestelde vragen</h2>
+      </div>
+      <div class="faq reveal">
+        <details><summary>Wat is Meowshift?</summary><p>Meowshift is een rooster-app voor iPhone en Android, gemaakt voor iedereen die in diensten werkt. Rooster, wekker, overwerk en loon op één plek: je ziet op welke dagen je werkt, hoe laat je klaar bent en wat je deze maand ongeveer verdient.</p></details>
+        <details><summary>Kost de proefperiode iets?</summary><p>Nee. Na het downloaden staan alle PRO-functies 7 dagen open, zonder betaling en zonder automatische afschrijving.</p></details>
+        <details><summary>Wat gebeurt er na de 7 dagen?</summary><p>Daarna heb je een PRO-abonnement nodig om de app te blijven gebruiken; een versie die altijd gratis blijft, is er niet. Je gegevens blijven bewaard en zijn er allemaal weer zodra je een abonnement neemt.</p></details>
+        <details><summary>Rekent de app met de regels van mijn werkgever?</summary><p>Ja. Bij het instellen vul je in wat bij jouw werkgever geldt: vakantiedagen, ziektedagen, betaaldag, uren per dag en hoe overwerk wordt betaald. De app rekent daarmee, en je kunt alles later aanpassen.</p></details>
+        <details><summary>Hoofdbaan en bijbaan: kan ik rooster en loon apart bijhouden?</summary><p>Ja. Elke baan heeft eigen diensten, een eigen betaaldag en eigen looninstellingen. Overwerk en afwezigheid worden apart bijgehouden, het loon wordt apart geschat en daarna opgeteld. Overlappen twee banen, dan krijg je vooraf een melding.</p></details>
+        <details><summary>Hoe werkt de loonstrookcontrole?</summary><p>Maak een foto van je loonstrook of kies een afbeelding of bestand. De AI leest basisloon, overwerk en inhoudingen uit en vergelijkt ze regel voor regel met wat de app op basis van je rooster heeft geschat. Je ziet hoeveel er ontbreekt en welke regel niet klopt.</p></details>
+        <details><summary>Wat is het verschil met een gewone wekker?</summary><p>De dienstwekker volgt je rooster: hij zet de wektijd op basis van de dienst van de volgende dag, blijft stil op vrije dagen en kan op dagen met overwerk eerder afgaan. Je hoeft voor het slapengaan niets om te zetten.</p></details>
+        <details><summary>Hoe zeg ik het abonnement op?</summary><p>Het abonnement loopt via de App Store of Google Play. Je kunt het altijd opzeggen in de abonnementsinstellingen van je telefoon.</p></details>
+      </div>
+      <div class="center"><a class="more" href="features.html">Alle functies →</a></div>
+    </div>
+  </section>
+
+  <section class="end" id="download">
     <div class="wrap">
       <img class="icon" src="../assets/img/icon-192.png" alt="" width="96" height="96">
-      <h2>Meowshift: dienstrooster</h2>
-      <p class="sub">Rooster, overwerk, betaaldag</p>
+      <h2>Vanaf vandaag zorgt Miauw voor je rooster</h2>
+      <p>De eerste 7 dagen alle functies gratis, zonder betaling en zonder automatische afschrijving.</p>
       <div class="cta">
         <a class="store" href="https://apps.apple.com/app/id6817588985" rel="noopener" data-store="apple"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8s1.9.8 3.2.8c1.3 0 2.1-1.2 2.9-2.4.9-1.4 1.3-2.7 1.3-2.8-.1 0-2.4-.9-2.4-3.9zM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg><span><small>Download in de</small><b>App Store</b></span></a>
         <a class="store" href="https://play.google.com/store/apps/details?id=com.lumilab.meowwork&amp;hl=nl" rel="noopener" data-store="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34A853" d="M3.6 2.2 13.8 12 3.6 21.8c-.4-.2-.6-.6-.6-1.1V3.3c0-.5.2-.9.6-1.1z"/><path fill="#FBBC04" d="m17.2 8.6 3.4 2c.9.5.9 1.8 0 2.3l-3.4 2L13.8 12z"/><path fill="#4285F4" d="M3.6 2.2c.3-.2.8-.2 1.2 0l12.4 6.4-3.4 3.4z"/><path fill="#EA4335" d="m13.8 12 3.4 3.4-12.4 6.4c-.4.2-.9.2-1.2 0z"/></svg><span><small>Ontdek het op</small><b>Google Play</b></span></a>
       </div>
     </div>
+    <img class="cat2" src="../assets/img/cat-peek.webp" alt="" width="360" height="251" loading="lazy">
     <img class="cat" src="../assets/img/cat-wave.webp" alt="" width="300" height="416" loading="lazy">
   </section>
+  </main>
 
   <footer>
     <div class="wrap">
-      <nav>
-        <a href="../privacy-nl.html">Privacybeleid</a>
-        <a href="../terms-nl.html">Gebruiksvoorwaarden</a>
-        <a href="../support-nl.html">Contact met support</a>
-      </nav>
-      <span>© 2026 <a href="https://pocketjoystudio.com/" rel="noopener">Pocket Joy Studio</a></span>
+      <div>
+        <div class="brandf"><img src="../assets/img/icon-192.png" alt="" width="34" height="34">Meowshift</div>
+        <p>Rooster · Wekker · Overwerk · Loon</p>
+      </div>
+      <div><h5>De app</h5><a href="features.html">Alle functies</a><a href="#plans">Abonnement en prijzen</a><a href="#faq">Veelgestelde vragen</a></div>
+      <div><h5>In de app</h5><a href="features.html#schedule">Rooster</a><a href="features.html#pay">Loon</a><a href="features.html#assistant">Miauw-assistent</a></div>
+      <div><h5>Hulp</h5><a href="../support-nl.html">Contact met support</a><a href="../privacy-nl.html">Privacybeleid</a><a href="../terms-nl.html">Gebruiksvoorwaarden</a></div>
+      <div class="copy"><span>Nieuwste versie 3.1.4 · bijgewerkt op 10-12-2026</span><span>© 2026 <a href="https://pocketjoystudio.com/" rel="noopener">Pocket Joy Studio</a></span></div>
     </div>
   </footer>
+
+  <div class="dock" id="dock">
+    <img src="../assets/img/icon-192.png" alt="" width="40" height="40">
+    <div><strong>Meowshift</strong><span>De eerste 7 dagen alle functies gratis</span></div>
+    <a class="btn red" id="dockbtn" href="#download">Gratis downloaden</a>
+  </div>
+
   <script>
-    document.querySelectorAll('[data-lang]').forEach(function (a) {
-      a.addEventListener('click', function () { try { localStorage.setItem('meowshift-lang', a.getAttribute('data-lang')); } catch (e) {} });
-    });
+    (function () {
+      document.querySelectorAll('[data-lang]').forEach(function (a) {
+        a.addEventListener('click', function () { try { localStorage.setItem('meowshift-lang', a.getAttribute('data-lang')); } catch (e) {} });
+      });
+      var top = document.getElementById('top'), dock = document.getElementById('dock'), hero = document.querySelector('.hero, .fhero'), end = document.getElementById('download');
+      var ua = navigator.userAgent || '', btn = document.getElementById('dockbtn');
+      var a = document.querySelector('[data-store="apple"]'), p = document.querySelector('[data-store="play"]');
+      if (/iPhone|iPad|iPod/.test(ua) && a) btn.href = a.href; else if (/Android/.test(ua) && p) btn.href = p.href;
+      function onScroll() {
+        var y = window.scrollY;
+        top.classList.toggle('scrolled', y > 8);
+        if (dock && hero && end) {
+          var past = y > hero.offsetHeight - 80, atEnd = end.getBoundingClientRect().top < window.innerHeight;
+          dock.classList.toggle('show', past && !atEnd);
+        }
+      }
+      window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+      if ('IntersectionObserver' in window) {
+        var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }); }, { rootMargin: '0px 0px -8% 0px' });
+        document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
+      } else { document.querySelectorAll('.reveal').forEach(function (el) { el.classList.add('in'); }); }
+    })();
   </script>
 </body>
 </html>

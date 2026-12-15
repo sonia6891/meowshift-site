@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Meowshift: turni di lavoro｜Turni, straordinari, stipendio</title>
-  <meta name="description" content="Il lavoro stanca già abbastanza: ai turni pensa Miao! Meowshift è fatto per chi lavora a turni: infermieri, OSS, operai, commessi, vigilanza, ospitalità e lavoratori part-time. Inserisci i turni e vedi in che giorni lavori, a che ora stacchi e quanto guadagnerai più o meno questo mese.">
+  <meta name="description" content="App per i turni di lavoro per infermieri, OSS, operai e commessi: calendario turni, sveglia turni, straordinari, stima dello stipendio e verifica del cedolino.">
   <meta name="theme-color" content="#8b4e2d">
   <link rel="canonical" href="https://meowshift.pocketjoystudio.com/it/">
   <link rel="alternate" hreflang="zh-Hant" href="https://meowshift.pocketjoystudio.com/">
@@ -30,7 +30,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Meowshift: turni di lavoro">
   <meta property="og:title" content="Meowshift: turni di lavoro｜Turni, straordinari, stipendio">
-  <meta property="og:description" content="Il lavoro stanca già abbastanza: ai turni pensa Miao! Meowshift è fatto per chi lavora a turni: infermieri, OSS, operai, commessi, vigilanza, ospitalità e lavoratori part-time. Inserisci i turni e vedi in che giorni lavori, a che ora stacchi e quanto guadagnerai più o meno questo mese.">
+  <meta property="og:description" content="App per i turni di lavoro per infermieri, OSS, operai e commessi: calendario turni, sveglia turni, straordinari, stima dello stipendio e verifica del cedolino.">
   <meta property="og:image" content="https://meowshift.pocketjoystudio.com/assets/img/og-it.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -38,82 +38,321 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="../assets/img/favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
-  <link rel="stylesheet" href="../assets/style.css">
+  <link rel="stylesheet" href="../assets/v2.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Meowshift: turni di lavoro",
+  "alternateName": "Meowshift",
+  "description": "App per i turni di lavoro per infermieri, OSS, operai e commessi: calendario turni, sveglia turni, straordinari, stima dello stipendio e verifica del cedolino.",
+  "url": "https://meowshift.pocketjoystudio.com/it/",
+  "inLanguage": "it",
+  "operatingSystem": "iOS, Android",
+  "applicationCategory": "BusinessApplication",
+  "image": "https://meowshift.pocketjoystudio.com/assets/img/icon-192.png",
+  "screenshot": "https://meowshift.pocketjoystudio.com/assets/shots/en/04-schedule.webp",
+  "downloadUrl": [
+    "https://apps.apple.com/app/id6817588985",
+    "https://play.google.com/store/apps/details?id=com.lumilab.meowwork&hl=it"
+  ],
+  "sameAs": [
+    "https://apps.apple.com/app/id6817588985",
+    "https://play.google.com/store/apps/details?id=com.lumilab.meowwork&hl=it"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "Pocket Joy Studio",
+    "url": "https://pocketjoystudio.com/"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Che cos’è Meowshift?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Meowshift è un’app per i turni di lavoro su iPhone e Android, fatta per chi lavora a turni. Turni, sveglie, straordinari e stipendio in un unico posto: vedi in che giorni lavori, a che ora stacchi e quanto guadagnerai più o meno questo mese."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "La prova costa qualcosa?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Dopo il download tutte le funzioni PRO sono aperte per 7 giorni, senza pagamento e senza addebiti automatici."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Cosa succede dopo i 7 giorni?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Poi serve un abbonamento PRO per continuare a usare l’app; non c’è una versione gratuita per sempre. I tuoi dati restano salvati e tornano tutti appena ti abboni."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "L’app calcola con le regole della mia azienda?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sì. Durante la configurazione inserisci quello che vale nella tua azienda: giorni di ferie, giorni di malattia, giorno di paga, ore al giorno e come si pagano gli straordinari. L’app calcola con questi dati e puoi cambiare tutto dopo."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Lavoro principale e secondo lavoro: posso tenere turni e paga separati?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sì. Ogni lavoro ha i suoi turni, il suo giorno di paga e le sue impostazioni di stipendio. Straordinari e assenze si registrano a parte, la paga si stima a parte e poi si somma. Se due lavori si sovrappongono, ricevi un avviso prima."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Come funziona la verifica del cedolino?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Fai una foto al cedolino o scegli un’immagine o un file. L’AI legge paga base, straordinari e trattenute e li confronta voce per voce con quello che l’app ha stimato dai tuoi turni. Vedi quanto manca e quale voce non torna."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Che differenza c’è con una sveglia normale?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "La sveglia turni segue i tuoi turni: imposta l’ora in base al turno del giorno dopo, resta muta nei giorni di riposo e può suonare prima nei giorni di straordinario. Non devi cambiare niente prima di dormire."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Come disdico l’abbonamento?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "L’abbonamento passa da App Store o Google Play. Puoi disdirlo quando vuoi nelle impostazioni degli abbonamenti del telefono."
+      }
+    }
+  ]
+}
+  </script>
 </head>
 <body>
-  <header class="top">
+  <header class="top" id="top">
     <div class="wrap">
-      <a class="brand" href="../it/"><img src="../assets/img/icon-192.png" alt="" width="38" height="38"><span>Meowshift</span></a>
+      <a class="brand" href="./"><img src="../assets/img/icon-192.png" alt="" width="38" height="38"><span>Meowshift</span></a>
+      <nav class="nav" aria-label="Menu principale">
+        <a href="features.html">Funzioni</a>
+        <a href="#plans">Abbonamento</a>
+        <a href="#faq">Domande</a>
+      </nav>
       <details class="langs">
         <summary aria-label="Language"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 12h18M12 2.8c2.6 2.6 3.8 5.7 3.8 9.2s-1.2 6.6-3.8 9.2c-2.6-2.6-3.8-5.7-3.8-9.2S9.4 5.4 12 2.8z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>Italiano</summary>
         <nav class="menu" aria-label="Language"><a href="../" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh">繁體中文</a><a href="../zh-Hans/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-Hans">简体中文</a><a href="../en/" hreflang="en" lang="en" data-lang="en">English</a><a href="../ja/" hreflang="ja" lang="ja" data-lang="ja">日本語</a><a href="../ko/" hreflang="ko" lang="ko" data-lang="ko">한국어</a><a href="../hi/" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a><a href="../vi/" hreflang="vi" lang="vi" data-lang="vi">Tiếng Việt</a><a href="../da/" hreflang="da" lang="da" data-lang="da">Dansk</a><a href="../ru/" hreflang="ru" lang="ru" data-lang="ru">Русский</a><a href="../id/" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a><a href="../tr/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a><a href="../de/" hreflang="de" lang="de" data-lang="de">Deutsch</a><a href="../fr/" hreflang="fr" lang="fr" data-lang="fr">Français</a><a href="../pl/" hreflang="pl" lang="pl" data-lang="pl">Polski</a><a href="../th/" hreflang="th" lang="th" data-lang="th">ไทย</a><a href="../it/" hreflang="it" lang="it" data-lang="it" aria-current="page">Italiano</a><a href="../nl/" hreflang="nl" lang="nl" data-lang="nl">Nederlands</a><a href="../pt/" hreflang="pt-BR" lang="pt-BR" data-lang="pt">Português</a><a href="../es/" hreflang="es" lang="es" data-lang="es">Español</a></nav>
       </details>
+      <a class="btn red" href="#download">Prova gratis 7 giorni</a>
     </div>
   </header>
 
+  <main>
   <section class="hero">
     <div class="wrap">
       <div>
-        <span class="eyebrow">Meowshift: turni di lavoro</span>
-        <h1>Il lavoro stanca già abbastanza: ai turni pensa Miao!</h1>
-        <ul class="chips"><li>Turni</li><li>Straordinari</li><li>Stipendio</li></ul>
+        <span class="pill"><i>🐾</i>Per chi lavora a turni</span>
+        <h1>Il lavoro stanca già abbastanza:<br><em>ai turni pensa Miao</em>!</h1>
+        <p class="lede">Turni, sveglie, straordinari e stipendio in un unico posto. Inserisci i turni e vedi in che giorni lavori, a che ora stacchi e quanto guadagnerai più o meno questo mese.</p>
         <div class="cta">
-        <a class="store" href="https://apps.apple.com/app/id6817588985" rel="noopener" data-store="apple"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8s1.9.8 3.2.8c1.3 0 2.1-1.2 2.9-2.4.9-1.4 1.3-2.7 1.3-2.8-.1 0-2.4-.9-2.4-3.9zM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg><span><small>Scarica su</small><b>App Store</b></span></a>
-        <a class="store" href="https://play.google.com/store/apps/details?id=com.lumilab.meowwork&amp;hl=it" rel="noopener" data-store="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34A853" d="M3.6 2.2 13.8 12 3.6 21.8c-.4-.2-.6-.6-.6-1.1V3.3c0-.5.2-.9.6-1.1z"/><path fill="#FBBC04" d="m17.2 8.6 3.4 2c.9.5.9 1.8 0 2.3l-3.4 2L13.8 12z"/><path fill="#4285F4" d="M3.6 2.2c.3-.2.8-.2 1.2 0l12.4 6.4-3.4 3.4z"/><path fill="#EA4335" d="m13.8 12 3.4 3.4-12.4 6.4c-.4.2-.9.2-1.2 0z"/></svg><span><small>Disponibile su</small><b>Google Play</b></span></a>
+          <a class="store" href="https://apps.apple.com/app/id6817588985" rel="noopener" data-store="apple"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8s1.9.8 3.2.8c1.3 0 2.1-1.2 2.9-2.4.9-1.4 1.3-2.7 1.3-2.8-.1 0-2.4-.9-2.4-3.9zM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg><span><small>Scarica su</small><b>App Store</b></span></a>
+          <a class="store" href="https://play.google.com/store/apps/details?id=com.lumilab.meowwork&amp;hl=it" rel="noopener" data-store="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34A853" d="M3.6 2.2 13.8 12 3.6 21.8c-.4-.2-.6-.6-.6-1.1V3.3c0-.5.2-.9.6-1.1z"/><path fill="#FBBC04" d="m17.2 8.6 3.4 2c.9.5.9 1.8 0 2.3l-3.4 2L13.8 12z"/><path fill="#4285F4" d="M3.6 2.2c.3-.2.8-.2 1.2 0l12.4 6.4-3.4 3.4z"/><path fill="#EA4335" d="m13.8 12 3.4 3.4-12.4 6.4c-.4.2-.9.2-1.2 0z"/></svg><span><small>Disponibile su</small><b>Google Play</b></span></a>
+        </div>
+        <ul class="note">
+          <li><svg class="ico" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Tutte le funzioni gratis i primi 7 giorni</li>
+          <li><svg class="ico" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Senza pagamento e senza addebiti automatici</li>
+          <li><svg class="ico" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>iPhone · Android</li>
+        </ul>
+        <p class="jump"><a href="#all">Prima guarda cosa fa l’app ↓</a></p>
       </div>
-        <p class="gift">🎁 Tutto PRO i primi 7 giorni</p>
-      </div>
-      <div class="stage">
-        <img class="poster" src="../assets/shots/en/01-wall.webp" alt="" width="540" height="1173">
+      <div class="stage" aria-hidden="true">
+        <div class="disc"></div>
+        <div class="phone"><img src="../assets/shots/en/01-wall.webp" alt="Meowshift" width="540" height="1173"></div>
         <img class="cat" src="../assets/img/cat-tie.webp" alt="" width="420" height="505">
+        <div class="sticker s1"><b>⏰</b>Sveglia in base ai turni</div>
+        <div class="sticker s2"><b>💰</b>Straordinari calcolati</div>
+        <div class="sticker s3"><b>🧾</b>Cedolino verificato</div>
       </div>
     </div>
   </section>
 
-  <section class="block" id="about">
+  <div class="who">
     <div class="wrap">
-      <h2>Cos’è Meowshift?</h2>
-      <div class="what"><img src="../assets/img/cat-peek.webp" alt="" width="360" height="251" loading="lazy"><p>Meowshift è fatto per chi lavora a turni: infermieri, OSS, operai, commessi, vigilanza, ospitalità e lavoratori part-time. Inserisci i turni e vedi in che giorni lavori, a che ora stacchi e quanto guadagnerai più o meno questo mese.</p></div>
+      <span>Pensata per il lavoro a turni</span>
+      <ul><li>Infermieri</li><li>OSS</li><li>Operai</li><li>Commessi</li><li>Vigilanza</li><li>Ospitalità</li><li>Part-time</li></ul>
     </div>
-  </section>
+  </div>
 
-  <section class="block alt" id="features">
+  <section class="block night" id="all">
     <div class="wrap">
-      <h2>Cosa fa l’app</h2>
-      <div class="grid">
-        <div class="card"><img src="../assets/img/feat-schedule.jpg" alt="" width="640" height="400" loading="lazy"><div class="body"><h3>CALENDARIO DEI TURNI</h3><ul><li>Turni di mattina, pomeriggio, notte e riposi in un unico calendario; usa subito 2 di lavoro e 2 di riposo, 2-2-3 o la settimana di 5 giorni, o crea la rotazione della tua azienda</li><li><b>Orari diversi ogni giorno</b>: cambia gli orari di qualsiasi giorno; anche mezze giornate e permessi a ore</li><li>Seleziona più giorni e compilali in un colpo solo (con annulla)</li></ul></div></div>
-        <div class="card"><img src="../assets/img/feat-pay.jpg" alt="" width="640" height="400" loading="lazy"><div class="body"><h3>PAGA</h3><ul><li>Stipendio mensile, paga oraria e part-time; le ore si sommano dai turni</li><li>Più lavori, ognuno con la sua paga e il suo giorno di paga, in un unico calendario paghe</li><li>Straordinari con le maggiorazioni della tua azienda</li></ul></div></div>
-        <div class="card"><img src="../assets/img/feat-leave.jpg" alt="" width="640" height="400" loading="lazy"><div class="body"><h3>FERIE E PERMESSI</h3><ul><li>Ferie, malattia e permessi personali secondo la tua azienda; i saldi si aggiornano da soli, con un promemoria prima della scadenza</li></ul></div></div>
-        <div class="card"><img src="../assets/img/feat-day.jpg" alt="" width="640" height="400" loading="lazy"><div class="body"><h3>OGNI GIORNO</h3><ul><li>Sveglia turni per mattina, pomeriggio e notte, muta nei giorni di riposo</li><li><b>Il tuo Assistente Miao</b>: dagli un nome e con una frase, a voce o per iscritto, inserisci turni, ferie, straordinari o nuovi orari; chiacchiera anche con te di lavoro e di umore</li><li><b>Registro cambi turno</b>: in che giorno hai fatto il cambio e chi deve un turno a chi</li></ul></div></div>
+      <div class="head reveal">
+        <h2>In cosa ti aiuta l’app?</h2>
+        <p>Tocca una sezione per vedere schermate e spiegazioni.</p>
       </div>
+      <div class="hub reveal">
+        <a href="features.html#schedule"><b>📅</b><strong>Turni</strong><span>Tipi di turno, più giorni insieme, avviso di sovrapposizione</span></a>
+        <a href="features.html#attendance"><b>🗓️</b><strong>Presenze e ferie</strong><span>Straordinari, assenze e saldo ferie</span></a>
+        <a href="features.html#pay"><b>💰</b><strong>Stipendio</strong><span>Stima, trattenute, report in PDF ed Excel</span></a>
+        <a href="features.html#assistant"><b>💬</b><strong>Assistente Miao</strong><span>Una frase per inserire straordinari, ferie o nuovi orari</span></a>
+        <a href="features.html#alarm"><b>⏰</b><strong>Sveglia e widget</strong><span>Suona in base ai turni, il turno sulla schermata Home</span></a>
+        <a href="features.html#more"><b>☁️</b><strong>Sincronizzazione e backup</strong><span>Cambi telefono e ritrovi tutto</span></a>
+        <a href="features.html#pay"><b>🧾</b><strong>Verifica del cedolino</strong><span>Foto del cedolino, confrontata voce per voce</span></a>
+        <a href="features.html#schedule"><b>💼</b><strong>Più lavori</strong><span>Lavoro principale e secondo lavoro, ognuno con paga e giorno di paga</span></a>
+      </div>
+      <div class="center"><a class="btn red big" href="features.html">Vedi tutte le funzioni →</a></div>
     </div>
   </section>
 
-  <section class="block" id="screens">
+  <section class="block" id="features">
     <div class="wrap">
-      <h2>Dai un’occhiata</h2>
-      <div class="shots">
-        <img src="../assets/shots/en/01-wall.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/en/02-chat.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/en/03-reconcile.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/en/04-schedule.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/en/05-jobs.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/en/06-realwage.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/en/07-swaps.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/en/08-moodbadge.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/en/09-wakeup.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/en/10-proopen.webp" alt="" width="540" height="1173" loading="lazy">
+      <div class="head reveal">
+        <h2>Tutto quello che ti serve per il lavoro</h2>
+        <p>Basta cercare i turni nella chat di gruppo o tirare fuori la calcolatrice per gli straordinari.</p>
+      </div>
+
+      <article class="feat reveal">
+        <div class="shot"><img src="../assets/shots/en/04-schedule.webp" alt="Turni: mattina, pomeriggio e notte nel calendario del mese" width="540" height="1173" loading="lazy"></div>
+        <div>
+          <span class="tag"><b>📅</b>Turni</span>
+          <h3>Ogni giorno orari diversi?<br><span>Nessun problema</span></h3>
+          <ul class="checks">
+            <li>Usa subito 2 di lavoro e 2 di riposo, 2-2-3 o la settimana di 5 giorni, o crea la rotazione della tua azienda</li>
+            <li>Seleziona più giorni e compilali in un colpo solo, con annulla</li>
+            <li>Cambia gli orari di qualsiasi giorno; anche mezze giornate e permessi a ore</li>
+          </ul>
+          <a class="more" href="features.html#schedule">Tutto sui turni →</a>
+        </div>
+      </article>
+
+      <article class="feat flip c2 reveal">
+        <div class="shot"><img src="../assets/shots/en/02-chat.webp" alt="Assistente Miao: una frase e il turno è cambiato" width="540" height="1173" loading="lazy"></div>
+        <div>
+          <span class="tag"><b>💬</b>Assistente Miao</span>
+          <h3>Una frase<br><span>ed è segnato</span></h3>
+          <ul class="checks">
+            <li>A voce o per iscritto: inserisci straordinari, ferie, cambi turno o appuntamenti</li>
+            <li>Risponde anche a «Quando arriva la prossima paga?» o «Quanti straordinari ho fatto questo mese?»</li>
+            <li>Ogni modifica te la mostra prima; si salva solo se dici di sì</li>
+          </ul>
+          <a class="more" href="features.html#assistant">Cosa fa l’Assistente Miao →</a>
+        </div>
+      </article>
+
+      <article class="feat c3 reveal">
+        <div class="shot"><img src="../assets/shots/en/03-reconcile.webp" alt="Verifica del cedolino: Miao trova gli straordinari pagati meno" width="540" height="1173" loading="lazy"></div>
+        <div>
+          <span class="tag"><b>🧾</b>Verifica del cedolino</span>
+          <h3>Straordinari pagati meno?<br><span>Miao li trova</span></h3>
+          <ul class="checks">
+            <li>Fai una foto al cedolino o carica il file e controllalo voce per voce</li>
+            <li>Vedi quanto manca e quale voce non torna</li>
+            <li>Il confronto è con la stima fatta dai tuoi turni e dalle maggiorazioni della tua azienda</li>
+          </ul>
+          <a class="more" href="features.html#pay">Tutto sullo stipendio →</a>
+        </div>
+      </article>
+
+      <article class="feat flip c4 reveal">
+        <div class="shot"><img src="../assets/shots/en/05-jobs.webp" alt="Più lavori: paga e giorno di paga di due lavori" width="540" height="1173" loading="lazy"></div>
+        <div>
+          <span class="tag"><b>💼</b>Più lavori</span>
+          <h3>Due lavori,<br><span>ogni paga per conto suo</span></h3>
+          <ul class="checks">
+            <li>Lavoro principale e secondo lavoro, ognuno con turni, giorno di paga e stipendio</li>
+            <li>Se due lavori si sovrappongono, l’app ti avvisa prima</li>
+            <li>Nel calendario paghe vedi subito quando arrivano i soldi</li>
+          </ul>
+          <a class="more" href="features.html#schedule">Come usare più lavori →</a>
+        </div>
+      </article>
+
+      <article class="feat c2 reveal">
+        <div class="shot"><img src="../assets/shots/en/09-wakeup.webp" alt="Sveglia turni: un orario di sveglia per ogni turno" width="540" height="1173" loading="lazy"></div>
+        <div>
+          <span class="tag"><b>⏰</b>Sveglia turni</span>
+          <h3>Prima del turno,<br><span>ti sveglia Miao</span></h3>
+          <ul class="checks">
+            <li>Domani turno di mattina? Suona prima. Di notte? Più tardi. Niente da cambiare prima di dormire</li>
+            <li>Muta nei giorni di riposo, prima nei giorni di straordinario</li>
+            <li>Widget e Apple Watch mostrano il turno di oggi</li>
+          </ul>
+          <a class="more" href="features.html#alarm">Sveglia e widget →</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="block alt" id="extras">
+    <div class="wrap">
+      <div class="head reveal">
+        <h2>Altre piccole funzioni utili</h2>
+      </div>
+      <div class="minis">
+        <a class="mini reveal" href="features.html#attendance"><div class="pic"><img src="../assets/shots/en/07-swaps.webp" alt="Registro cambi turno" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>Registro cambi turno</h4><p>In che giorno hai fatto il cambio e chi deve un turno a chi.</p></div></a>
+        <a class="mini reveal" href="features.html#attendance"><div class="pic"><img src="../assets/shots/en/06-realwage.webp" alt="Check sostituzione" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>Check sostituzione</h4><p>Prima di sostituire qualcuno, vedi quanto guadagni in più.</p></div></a>
+        <a class="mini reveal" href="features.html#more"><div class="pic"><img src="../assets/shots/en/08-moodbadge.webp" alt="Card dell’umore e traguardi" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>Card dell’umore e traguardi</h4><p>Nei giorni di straordinario compare una card da condividere con gli amici.</p></div></a>
       </div>
     </div>
   </section>
 
   <section class="block alt" id="plans">
     <div class="wrap">
-      <h2>Provala gratis 7 giorni, poi decidi</h2>
-      <p class="giftbox">🎁 Durante la prova tutte le funzioni PRO sono aperte, senza pagare. Poi serve PRO per continuare; i tuoi dati restano.</p>
+      <div class="head reveal">
+        <h2>Provala gratis 7 giorni, poi decidi</h2>
+        <p>Durante la prova tutte le funzioni PRO sono aperte, senza pagare.</p>
+      </div>
       <div class="plans">
-        <div class="plan"><h3>I primi 7 giorni</h3><ul><li>Tutte le funzioni PRO aperte per 7 giorni</li><li>Senza pagamento e senza addebiti automatici</li><li>Poi serve PRO per continuare; i tuoi dati restano</li></ul></div>
-        <div class="plan pro"><img class="jump" src="../assets/img/cat-jump.webp" alt="" width="260" height="370" loading="lazy"><h3>MEOWSHIFT PRO (ABBONAMENTO)</h3><ul><li>Assistente Miao</li><li>Dal secondo lavoro in poi; turni per qualsiasi mese</li><li>Dettaglio straordinari, trattenute, netto e guadagno giornaliero</li><li>Lettura del cedolino da foto o file, verificato voce per voce per trovare paga mancante e trattenute in eccesso; verifica delle paghe passate e confronto mese per mese</li><li>Ti dice dove forse ti hanno pagato meno; aggiungi tu le voci mancanti</li><li>Saldi di ferie e permessi e promemoria di scadenza</li><li>Widget, Apple Watch, conto alla rovescia live nella Dynamic Island e nella schermata di blocco<span class="os">iOS</span></li><li>Traguardi, Obiettivo di risparmio, Il tuo anno con Miao</li><li>Grafico paga annuale, Magia dei ponti, Check sostituzione</li><li>Condividi i turni come immagine o PDF; report della paga in PDF ed Excel</li><li>Sincronizzazione cloud e backup automatico</li></ul></div>
+        <div class="plan reveal">
+          <h3>I primi 7 giorni</h3>
+          <div class="price">Gratis</div>
+          <p class="sub">Parte dopo il download</p>
+          <ul class="checks">
+            <li>Tutte le funzioni PRO aperte per 7 giorni</li>
+            <li>Senza pagamento e senza addebiti automatici</li>
+            <li>Poi serve PRO per continuare; i tuoi dati restano</li>
+          </ul>
+          <a class="btn ghost" href="#download">Scarica gratis</a>
+        </div>
+        <div class="plan reveal">
+          <h3>Mensile</h3>
+          <div class="price">PRO<small> / mese</small></div>
+          <p class="sub">Disdici quando vuoi dallo store</p>
+          <ul class="checks">
+            <li>Assistente Miao, verifica del cedolino con una foto</li>
+            <li>Più lavori, turni per qualsiasi mese</li>
+            <li>Saldi ferie, widget, Apple Watch</li>
+            <li>Sincronizzazione cloud e backup automatico</li>
+          </ul>
+          <a class="btn ghost" href="#download">Prova ora</a>
+        </div>
+        <div class="plan best reveal">
+          <img class="cat" src="../assets/img/cat-jump.webp" alt="" width="260" height="370" loading="lazy">
+          <h3>Annuale</h3>
+          <div class="price">PRO<small> / anno</small></div>
+          <p class="sub">Le stesse funzioni del mensile</p>
+          <ul class="checks">
+            <li>Assistente Miao, verifica del cedolino con una foto</li>
+            <li>Più lavori, turni per qualsiasi mese</li>
+            <li>Saldi ferie, widget, Apple Watch</li>
+            <li>Sincronizzazione cloud e backup automatico</li>
+          </ul>
+          <a class="btn red" href="#download">Prova ora</a>
+        </div>
+      </div>
+      <div class="seats reveal">
+        <img src="../assets/img/cat-hug.webp" alt="" width="220" height="396" loading="lazy">
+        <div><h4>Duo</h4><p>PRO in due, mensile o annuale.</p></div>
+        <div><h4>Famiglia (4 persone)</h4><p>Tutta la famiglia con PRO, mensile o annuale.</p></div>
       </div>
       <p class="fine">I prezzi variano in base al paese; vale quello mostrato su App Store o Google Play. L’abbonamento si rinnova automaticamente e puoi disdirlo in qualsiasi momento dallo store.<br>Le stime sono solo indicative: fa fede il cedolino del tuo datore di lavoro.</p>
     </div>
@@ -121,38 +360,94 @@
 
   <section class="block" id="privacy">
     <div class="wrap">
-      <h2>I tuoi dati, le tue scelte</h2>
-      <div class="trust"><div><span>📱</span>Turni, paga e ferie restano prima di tutto sul tuo telefono</div><div><span>☁️</span>La sincronizzazione cloud è inclusa in PRO e parte solo se la attivi tu</div><div><span>👋</span>Inizia senza creare un account</div><div><span>🗑️</span>Elimina l’account dall’app quando vuoi</div></div>
+      <div class="head reveal">
+        <h2>I tuoi dati, le tue scelte</h2>
+      </div>
+      <div class="trust reveal">
+        <div><b>📱</b><strong>Prima di tutto sul tuo telefono</strong><span>Turni, paga e ferie restano prima di tutto sul tuo telefono.</span></div>
+        <div><b>☁️</b><strong>Caricati solo se vuoi</strong><span>La sincronizzazione cloud è inclusa in PRO e parte solo se la attivi tu.</span></div>
+        <div><b>👋</b><strong>Senza creare un account</strong><span>Scarica, apri e inizia subito con i turni.</span></div>
+        <div><b>🗑️</b><strong>Elimina l’account quando vuoi</strong><span>Dall’app puoi eliminare per sempre account e dati.</span></div>
+      </div>
     </div>
   </section>
 
-  <section class="block end" id="download">
+  <section class="block alt" id="faq">
+    <div class="wrap">
+      <div class="head reveal">
+        <h2>Domande frequenti</h2>
+      </div>
+      <div class="faq reveal">
+        <details><summary>Che cos’è Meowshift?</summary><p>Meowshift è un’app per i turni di lavoro su iPhone e Android, fatta per chi lavora a turni. Turni, sveglie, straordinari e stipendio in un unico posto: vedi in che giorni lavori, a che ora stacchi e quanto guadagnerai più o meno questo mese.</p></details>
+        <details><summary>La prova costa qualcosa?</summary><p>No. Dopo il download tutte le funzioni PRO sono aperte per 7 giorni, senza pagamento e senza addebiti automatici.</p></details>
+        <details><summary>Cosa succede dopo i 7 giorni?</summary><p>Poi serve un abbonamento PRO per continuare a usare l’app; non c’è una versione gratuita per sempre. I tuoi dati restano salvati e tornano tutti appena ti abboni.</p></details>
+        <details><summary>L’app calcola con le regole della mia azienda?</summary><p>Sì. Durante la configurazione inserisci quello che vale nella tua azienda: giorni di ferie, giorni di malattia, giorno di paga, ore al giorno e come si pagano gli straordinari. L’app calcola con questi dati e puoi cambiare tutto dopo.</p></details>
+        <details><summary>Lavoro principale e secondo lavoro: posso tenere turni e paga separati?</summary><p>Sì. Ogni lavoro ha i suoi turni, il suo giorno di paga e le sue impostazioni di stipendio. Straordinari e assenze si registrano a parte, la paga si stima a parte e poi si somma. Se due lavori si sovrappongono, ricevi un avviso prima.</p></details>
+        <details><summary>Come funziona la verifica del cedolino?</summary><p>Fai una foto al cedolino o scegli un’immagine o un file. L’AI legge paga base, straordinari e trattenute e li confronta voce per voce con quello che l’app ha stimato dai tuoi turni. Vedi quanto manca e quale voce non torna.</p></details>
+        <details><summary>Che differenza c’è con una sveglia normale?</summary><p>La sveglia turni segue i tuoi turni: imposta l’ora in base al turno del giorno dopo, resta muta nei giorni di riposo e può suonare prima nei giorni di straordinario. Non devi cambiare niente prima di dormire.</p></details>
+        <details><summary>Come disdico l’abbonamento?</summary><p>L’abbonamento passa da App Store o Google Play. Puoi disdirlo quando vuoi nelle impostazioni degli abbonamenti del telefono.</p></details>
+      </div>
+      <div class="center"><a class="more" href="features.html">Tutte le funzioni →</a></div>
+    </div>
+  </section>
+
+  <section class="end" id="download">
     <div class="wrap">
       <img class="icon" src="../assets/img/icon-192.png" alt="" width="96" height="96">
-      <h2>Meowshift: turni di lavoro</h2>
-      <p class="sub">Turni, straordinari, stipendio</p>
+      <h2>Da oggi ai tuoi turni pensa Miao</h2>
+      <p>Tutte le funzioni gratis i primi 7 giorni, senza pagamento e senza addebiti automatici.</p>
       <div class="cta">
         <a class="store" href="https://apps.apple.com/app/id6817588985" rel="noopener" data-store="apple"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8s1.9.8 3.2.8c1.3 0 2.1-1.2 2.9-2.4.9-1.4 1.3-2.7 1.3-2.8-.1 0-2.4-.9-2.4-3.9zM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg><span><small>Scarica su</small><b>App Store</b></span></a>
         <a class="store" href="https://play.google.com/store/apps/details?id=com.lumilab.meowwork&amp;hl=it" rel="noopener" data-store="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34A853" d="M3.6 2.2 13.8 12 3.6 21.8c-.4-.2-.6-.6-.6-1.1V3.3c0-.5.2-.9.6-1.1z"/><path fill="#FBBC04" d="m17.2 8.6 3.4 2c.9.5.9 1.8 0 2.3l-3.4 2L13.8 12z"/><path fill="#4285F4" d="M3.6 2.2c.3-.2.8-.2 1.2 0l12.4 6.4-3.4 3.4z"/><path fill="#EA4335" d="m13.8 12 3.4 3.4-12.4 6.4c-.4.2-.9.2-1.2 0z"/></svg><span><small>Disponibile su</small><b>Google Play</b></span></a>
       </div>
     </div>
+    <img class="cat2" src="../assets/img/cat-peek.webp" alt="" width="360" height="251" loading="lazy">
     <img class="cat" src="../assets/img/cat-wave.webp" alt="" width="300" height="416" loading="lazy">
   </section>
+  </main>
 
   <footer>
     <div class="wrap">
-      <nav>
-        <a href="../privacy-it.html">Informativa sulla privacy</a>
-        <a href="../terms-it.html">Termini di servizio</a>
-        <a href="../support-it.html">Contatta l'assistenza</a>
-      </nav>
-      <span>© 2026 <a href="https://pocketjoystudio.com/" rel="noopener">Pocket Joy Studio</a></span>
+      <div>
+        <div class="brandf"><img src="../assets/img/icon-192.png" alt="" width="34" height="34">Meowshift</div>
+        <p>Turni · Sveglia · Straordinari · Stipendio</p>
+      </div>
+      <div><h5>L’app</h5><a href="features.html">Tutte le funzioni</a><a href="#plans">Abbonamento e prezzi</a><a href="#faq">Domande frequenti</a></div>
+      <div><h5>Nell’app</h5><a href="features.html#schedule">Turni</a><a href="features.html#pay">Stipendio</a><a href="features.html#assistant">Assistente Miao</a></div>
+      <div><h5>Assistenza</h5><a href="../support-it.html">Contatta l'assistenza</a><a href="../privacy-it.html">Informativa sulla privacy</a><a href="../terms-it.html">Termini di servizio</a></div>
+      <div class="copy"><span>Ultima versione 3.1.4 · aggiornata il 10/12/2026</span><span>© 2026 <a href="https://pocketjoystudio.com/" rel="noopener">Pocket Joy Studio</a></span></div>
     </div>
   </footer>
+
+  <div class="dock" id="dock">
+    <img src="../assets/img/icon-192.png" alt="" width="40" height="40">
+    <div><strong>Meowshift</strong><span>Tutte le funzioni gratis i primi 7 giorni</span></div>
+    <a class="btn red" id="dockbtn" href="#download">Scarica gratis</a>
+  </div>
+
   <script>
-    document.querySelectorAll('[data-lang]').forEach(function (a) {
-      a.addEventListener('click', function () { try { localStorage.setItem('meowshift-lang', a.getAttribute('data-lang')); } catch (e) {} });
-    });
+    (function () {
+      document.querySelectorAll('[data-lang]').forEach(function (a) {
+        a.addEventListener('click', function () { try { localStorage.setItem('meowshift-lang', a.getAttribute('data-lang')); } catch (e) {} });
+      });
+      var top = document.getElementById('top'), dock = document.getElementById('dock'), hero = document.querySelector('.hero, .fhero'), end = document.getElementById('download');
+      var ua = navigator.userAgent || '', btn = document.getElementById('dockbtn');
+      var a = document.querySelector('[data-store="apple"]'), p = document.querySelector('[data-store="play"]');
+      if (/iPhone|iPad|iPod/.test(ua) && a) btn.href = a.href; else if (/Android/.test(ua) && p) btn.href = p.href;
+      function onScroll() {
+        var y = window.scrollY;
+        top.classList.toggle('scrolled', y > 8);
+        if (dock && hero && end) {
+          var past = y > hero.offsetHeight - 80, atEnd = end.getBoundingClientRect().top < window.innerHeight;
+          dock.classList.toggle('show', past && !atEnd);
+        }
+      }
+      window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+      if ('IntersectionObserver' in window) {
+        var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }); }, { rootMargin: '0px 0px -8% 0px' });
+        document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
+      } else { document.querySelectorAll('.reveal').forEach(function (el) { el.classList.add('in'); }); }
+    })();
   </script>
 </body>
 </html>

@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Meowshift: Kalender Shift｜Jadwal, lembur, hari gajian</title>
-  <meta name="description" content="Kerja saja sudah capek, biar Meong yang urus jadwalnya! Meowshift dibuat untuk kamu yang kerja shift: perawat, caregiver, pekerja pabrik dan ritel, satpam, staf hotel dan restoran, juga pekerja paruh waktu. Masukkan shiftmu, lalu lihat hari apa kamu kerja, jam berapa pulang, dan kira-kira berapa gajimu bulan ini.">
+  <meta name="description" content="Aplikasi kalender shift untuk perawat, pabrik, ritel, satpam, dan hotel: jadwal shift, alarm shift, hitung lembur dan perkiraan gaji, cek slip gaji dari foto.">
   <meta name="theme-color" content="#8b4e2d">
   <link rel="canonical" href="https://meowshift.pocketjoystudio.com/id/">
   <link rel="alternate" hreflang="zh-Hant" href="https://meowshift.pocketjoystudio.com/">
@@ -30,7 +30,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Meowshift: Kalender Shift">
   <meta property="og:title" content="Meowshift: Kalender Shift｜Jadwal, lembur, hari gajian">
-  <meta property="og:description" content="Kerja saja sudah capek, biar Meong yang urus jadwalnya! Meowshift dibuat untuk kamu yang kerja shift: perawat, caregiver, pekerja pabrik dan ritel, satpam, staf hotel dan restoran, juga pekerja paruh waktu. Masukkan shiftmu, lalu lihat hari apa kamu kerja, jam berapa pulang, dan kira-kira berapa gajimu bulan ini.">
+  <meta property="og:description" content="Aplikasi kalender shift untuk perawat, pabrik, ritel, satpam, dan hotel: jadwal shift, alarm shift, hitung lembur dan perkiraan gaji, cek slip gaji dari foto.">
   <meta property="og:image" content="https://meowshift.pocketjoystudio.com/assets/img/og-id.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -38,121 +38,419 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="../assets/img/favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
-  <link rel="stylesheet" href="../assets/style.css">
+  <link rel="stylesheet" href="../assets/v2.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Meowshift: Kalender Shift",
+  "alternateName": "Meowshift",
+  "description": "Aplikasi kalender shift untuk perawat, pabrik, ritel, satpam, dan hotel: jadwal shift, alarm shift, hitung lembur dan perkiraan gaji, cek slip gaji dari foto.",
+  "url": "https://meowshift.pocketjoystudio.com/id/",
+  "inLanguage": "id",
+  "operatingSystem": "iOS, Android",
+  "applicationCategory": "BusinessApplication",
+  "image": "https://meowshift.pocketjoystudio.com/assets/img/icon-192.png",
+  "screenshot": "https://meowshift.pocketjoystudio.com/assets/shots/en/04-schedule.webp",
+  "downloadUrl": [
+    "https://apps.apple.com/app/id6817588985",
+    "https://play.google.com/store/apps/details?id=com.lumilab.meowwork&hl=id"
+  ],
+  "sameAs": [
+    "https://apps.apple.com/app/id6817588985",
+    "https://play.google.com/store/apps/details?id=com.lumilab.meowwork&hl=id"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "Pocket Joy Studio",
+    "url": "https://pocketjoystudio.com/"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Meowshift itu aplikasi apa?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Meowshift adalah aplikasi kalender shift untuk iPhone dan Android, dibuat untuk pekerja shift. Jadwal shift, alarm, uang lembur, dan cek slip gaji ada di satu tempat, jadi kamu tahu hari apa masuk, jam berapa pulang, dan kira-kira dapat berapa bulan ini."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "7 hari pertama bayar nggak?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nggak. Selama 7 hari setelah diunduh, semua fitur PRO terbuka, tanpa bayar dan tanpa tagihan otomatis."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Setelah 7 hari gimana?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Untuk lanjut pakai, kamu perlu berlangganan PRO; tidak ada versi gratis untuk jangka panjang. Datamu tetap ada, dan setelah berlangganan semuanya bisa dipakai lagi."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Apakah aplikasi ini mengikuti aturan di tempat kerjaku?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Kamu atur sendiri pengali lembur, cuti tahunan, jatah sakit, tanggal gajian, dan jam kerja sesuai kantormu, lalu aplikasi menghitung dari situ. Hasilnya perkiraan; slip gaji yang jadi patokan akhir."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Aku punya kerja utama dan sampingan. Jadwal dan gajinya bisa dipisah?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Bisa. Tiap pekerjaan punya jenis shift, tanggal gajian, dan pengaturan gaji sendiri. Jadwal, absensi, dan lembur dicatat terpisah, gaji dihitung terpisah lalu dijumlahkan, dan kamu diingatkan kalau jamnya bentrok."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Cek slip gaji itu cara kerjanya gimana?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Foto slip gaji atau pilih foto yang sudah ada. AI membaca gaji pokok, uang lembur, dan potongan, membandingkannya per baris dengan hitungan aplikasi dari jadwalmu, lalu memberi tahu selisihnya berapa dan baris mana yang nggak cocok."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Alarm shift bedanya apa dengan alarm biasa?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Alarm ini ikut jadwal: jam bangun diatur dari shift besok, libur seharian nggak bunyi, dan di hari lembur bisa bunyi lebih awal, jadi kamu nggak perlu ubah alarm tiap malam."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Cara batal berlangganan?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Langganan dikelola App Store atau Google Play, jadi bisa dibatalkan kapan saja di pengaturan langganan HP-mu."
+      }
+    }
+  ]
+}
+  </script>
+  <style>
+    /* Per-language additions: fonts and line wrapping (v2.css defaults to Traditional Chinese fonts) */
+    :root { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+    .hero h1 em { white-space: normal; }
+    .plan .price.t { font-size: 24px; letter-spacing: 0; margin: 14px 0 6px; }
+  </style>
 </head>
 <body>
-  <header class="top">
+  <header class="top" id="top">
     <div class="wrap">
-      <a class="brand" href="../id/"><img src="../assets/img/icon-192.png" alt="" width="38" height="38"><span>Meowshift</span></a>
+      <a class="brand" href="./"><img src="../assets/img/icon-192.png" alt="" width="38" height="38"><span>Meowshift</span></a>
+      <nav class="nav" aria-label="Menu utama">
+        <a href="features.html">Fitur</a>
+        <a href="#plans">Paket</a>
+        <a href="#faq">Tanya jawab</a>
+      </nav>
       <details class="langs">
         <summary aria-label="Language"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 12h18M12 2.8c2.6 2.6 3.8 5.7 3.8 9.2s-1.2 6.6-3.8 9.2c-2.6-2.6-3.8-5.7-3.8-9.2S9.4 5.4 12 2.8z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>Bahasa Indonesia</summary>
         <nav class="menu" aria-label="Language"><a href="../" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh">繁體中文</a><a href="../zh-Hans/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-Hans">简体中文</a><a href="../en/" hreflang="en" lang="en" data-lang="en">English</a><a href="../ja/" hreflang="ja" lang="ja" data-lang="ja">日本語</a><a href="../ko/" hreflang="ko" lang="ko" data-lang="ko">한국어</a><a href="../hi/" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a><a href="../vi/" hreflang="vi" lang="vi" data-lang="vi">Tiếng Việt</a><a href="../da/" hreflang="da" lang="da" data-lang="da">Dansk</a><a href="../ru/" hreflang="ru" lang="ru" data-lang="ru">Русский</a><a href="../id/" hreflang="id" lang="id" data-lang="id" aria-current="page">Bahasa Indonesia</a><a href="../tr/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a><a href="../de/" hreflang="de" lang="de" data-lang="de">Deutsch</a><a href="../fr/" hreflang="fr" lang="fr" data-lang="fr">Français</a><a href="../pl/" hreflang="pl" lang="pl" data-lang="pl">Polski</a><a href="../th/" hreflang="th" lang="th" data-lang="th">ไทย</a><a href="../it/" hreflang="it" lang="it" data-lang="it">Italiano</a><a href="../nl/" hreflang="nl" lang="nl" data-lang="nl">Nederlands</a><a href="../pt/" hreflang="pt-BR" lang="pt-BR" data-lang="pt">Português</a><a href="../es/" hreflang="es" lang="es" data-lang="es">Español</a></nav>
       </details>
+      <a class="btn red" href="#download">Gratis 7 hari</a>
     </div>
   </header>
 
+  <main>
   <section class="hero">
     <div class="wrap">
       <div>
-        <span class="eyebrow">Meowshift: Kalender Shift</span>
-        <h1>Kerja saja sudah capek, biar Meong yang urus jadwalnya!</h1>
-        <ul class="chips"><li>Jadwal</li><li>Lembur</li><li>Hari gajian</li></ul>
+        <span class="pill"><i>🐾</i>Teman kerja untuk pekerja shift</span>
+        <h1>Kerja aja udah capek,<br><em>jadwal shift biar Meong yang urus</em>!</h1>
+        <p class="lede">Jadwal shift, alarm, uang lembur, dan cek slip gaji di satu tempat. Begitu shift diisi, kamu langsung tahu hari apa masuk, jam berapa pulang, dan kira-kira dapat berapa bulan ini.</p>
         <div class="cta">
-        <a class="store" href="https://apps.apple.com/app/id6817588985" rel="noopener" data-store="apple"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8s1.9.8 3.2.8c1.3 0 2.1-1.2 2.9-2.4.9-1.4 1.3-2.7 1.3-2.8-.1 0-2.4-.9-2.4-3.9zM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg><span><small>Unduh di</small><b>App Store</b></span></a>
+          <a class="store" href="https://apps.apple.com/app/id6817588985" rel="noopener" data-store="apple"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8s1.9.8 3.2.8c1.3 0 2.1-1.2 2.9-2.4.9-1.4 1.3-2.7 1.3-2.8-.1 0-2.4-.9-2.4-3.9zM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg><span><small>Unduh di</small><b>App Store</b></span></a>
         <a class="store" href="https://play.google.com/store/apps/details?id=com.lumilab.meowwork&amp;hl=id" rel="noopener" data-store="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34A853" d="M3.6 2.2 13.8 12 3.6 21.8c-.4-.2-.6-.6-.6-1.1V3.3c0-.5.2-.9.6-1.1z"/><path fill="#FBBC04" d="m17.2 8.6 3.4 2c.9.5.9 1.8 0 2.3l-3.4 2L13.8 12z"/><path fill="#4285F4" d="M3.6 2.2c.3-.2.8-.2 1.2 0l12.4 6.4-3.4 3.4z"/><path fill="#EA4335" d="m13.8 12 3.4 3.4-12.4 6.4c-.4.2-.9.2-1.2 0z"/></svg><span><small>Dapatkan di</small><b>Google Play</b></span></a>
+        </div>
+        <ul class="note">
+          <li><svg class="ico" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Semua fitur PRO gratis 7 hari pertama</li>
+          <li><svg class="ico" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Tanpa bayar, tanpa tagihan otomatis</li>
+          <li><svg class="ico" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>iPhone · Android</li>
+        </ul>
+        <p class="jump"><a href="#all">Lihat dulu fiturnya ↓</a></p>
       </div>
-        <p class="gift">🎁 Semua PRO 7 hari pertama</p>
-      </div>
-      <div class="stage">
-        <img class="poster" src="../assets/shots/en/01-wall.webp" alt="" width="540" height="1173">
+      <div class="stage" aria-hidden="true">
+        <div class="disc"></div>
+        <div class="phone"><img src="../assets/shots/en/01-wall.webp" alt="Meowshift" width="540" height="1173"></div>
         <img class="cat" src="../assets/img/cat-tie.webp" alt="" width="420" height="505">
+        <div class="sticker s1"><b>⏰</b>Alarm ikut jadwal shift</div>
+        <div class="sticker s2"><b>💰</b>Uang lembur dihitung otomatis</div>
+        <div class="sticker s3"><b>🧾</b>Slip gaji dicek per baris</div>
       </div>
     </div>
   </section>
 
-  <section class="block" id="about">
+  <div class="who">
     <div class="wrap">
-      <h2>Apa itu Meowshift?</h2>
-      <div class="what"><img src="../assets/img/cat-peek.webp" alt="" width="360" height="251" loading="lazy"><p>Meowshift dibuat untuk kamu yang kerja shift: perawat, caregiver, pekerja pabrik dan ritel, satpam, staf hotel dan restoran, juga pekerja paruh waktu. Masukkan shiftmu, lalu lihat hari apa kamu kerja, jam berapa pulang, dan kira-kira berapa gajimu bulan ini.</p></div>
+      <span>Dibuat untuk pekerja shift</span>
+      <ul><li>Perawat</li><li>Caregiver</li><li>Pabrik</li><li>Satpam</li><li>Restoran</li><li>Ritel</li><li>Paruh waktu</li></ul>
     </div>
-  </section>
+  </div>
 
-  <section class="block alt" id="features">
+  <section class="block night" id="all">
     <div class="wrap">
-      <h2>Fitur utama</h2>
-      <div class="grid">
-        <div class="card"><img src="../assets/img/feat-schedule.jpg" alt="" width="640" height="400" loading="lazy"><div class="body"><h3>KALENDER SHIFT</h3><ul><li>Shift pagi, siang, malam, dan libur dalam satu kalender; pakai langsung pola 2 kerja 2 libur, 2-2-3, atau 5 hari seminggu, atau buat rotasi sesuai aturan perusahaanmu</li><li><b>Jam beda tiap hari</b>: ubah jam di hari mana pun; cuti setengah hari dan cuti per jam juga bisa dicatat</li><li>Pilih beberapa hari dan isi sekaligus (bisa diurungkan)</li></ul></div></div>
-        <div class="card"><img src="../assets/img/feat-pay.jpg" alt="" width="640" height="400" loading="lazy"><div class="body"><h3>GAJI</h3><ul><li>Gaji bulanan, per jam, dan paruh waktu; jam kerja dijumlahkan otomatis dari jadwal</li><li>Banyak pekerjaan, masing-masing dengan gaji dan hari gajian sendiri, terlihat di satu Kalender gajian</li><li>Lembur dengan tarif perusahaanmu sendiri</li></ul></div></div>
-        <div class="card"><img src="../assets/img/feat-leave.jpg" alt="" width="640" height="400" loading="lazy"><div class="body"><h3>CUTI</h3><ul><li>Cuti tahunan, cuti sakit, dan cuti pribadi sesuai perusahaanmu; saldo diperbarui otomatis, dengan pengingat sebelum cuti kedaluwarsa</li></ul></div></div>
-        <div class="card"><img src="../assets/img/feat-day.jpg" alt="" width="640" height="400" loading="lazy"><div class="body"><h3>SETIAP HARI</h3><ul><li>Alarm shift untuk shift pagi, siang, dan malam, otomatis dilewati saat libur</li><li>Asisten Meong milikmu sendiri: beri nama, lalu bicara atau ketik satu kalimat untuk atur shift, ambil cuti, catat lembur, atau ubah jam kerja; ia juga mau ngobrol soal kerjaan dan perasaanmu</li><li><b>Buku tukar shift</b>: hari apa kamu tukar shift dan siapa yang masih utang shift ke siapa</li></ul></div></div>
+      <div class="head reveal">
+        <h2>Apa saja yang bisa dibantu?</h2>
+        <p>Ketuk salah satu untuk melihat tampilan dan penjelasannya.</p>
       </div>
+      <div class="hub reveal">
+        <a href="features.html#schedule"><b>📅</b><strong>Jadwal shift</strong><span>Jenis shift sendiri, isi banyak hari sekaligus, peringatan bentrok</span></a>
+        <a href="features.html#attendance"><b>🗓️</b><strong>Lembur dan cuti</strong><span>Catat lembur dan cuti, sisa cuti dihitung otomatis</span></a>
+        <a href="features.html#pay"><b>💰</b><strong>Gaji</strong><span>Perkiraan gaji, cek slip gaji, ekspor laporan</span></a>
+        <a href="features.html#assistant"><b>💬</b><strong>Asisten Meong</strong><span>Satu kalimat untuk catat lembur, cuti, atau tukar shift</span></a>
+        <a href="features.html#alarm"><b>⏰</b><strong>Alarm dan widget</strong><span>Bunyi sesuai shift, shift hari ini langsung di layar utama</span></a>
+        <a href="features.html#more"><b>☁️</b><strong>Sinkron dan cadangan</strong><span>Ganti HP pun tinggal lanjut</span></a>
+        <a href="features.html#schedule"><b>💼</b><strong>Beberapa pekerjaan</strong><span>Tiap pekerjaan punya gaji dan tanggal gajian sendiri</span></a>
+        <a href="features.html#pay"><b>🧾</b><strong>Cek slip gaji</strong><span>Foto slip gaji, lalu cek per baris</span></a>
+      </div>
+      <div class="center"><a class="btn red big" href="features.html">Lihat semua fitur →</a></div>
     </div>
   </section>
 
-  <section class="block" id="screens">
+  <section class="block" id="features">
     <div class="wrap">
-      <h2>Lihat aplikasinya</h2>
-      <div class="shots">
-        <img src="../assets/shots/en/01-wall.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/en/02-chat.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/en/03-reconcile.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/en/04-schedule.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/en/05-jobs.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/en/06-realwage.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/en/07-swaps.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/en/08-moodbadge.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/en/09-wakeup.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/en/10-proopen.webp" alt="" width="540" height="1173" loading="lazy">
+      <div class="head reveal">
+        <h2>Semua yang kamu perlukan untuk kerja, ada di sini</h2>
+        <p>Nggak perlu lagi bongkar grup chat cari jadwal atau hitung lembur pakai kalkulator.</p>
+      </div>
+
+      <article class="feat reveal">
+        <div class="shot"><img src="../assets/shots/en/04-schedule.webp" alt="Tampilan jadwal: shift pagi, siang, dan malam di kalender bulanan" width="540" height="1173" loading="lazy"></div>
+        <div>
+          <span class="tag"><b>📅</b>Jadwal shift</span>
+          <h3>Jam kerja beda tiap hari?<br><span>Tetap gampang diatur</span></h3>
+          <ul class="checks">
+            <li>Pakai langsung pola 2 masuk 2 libur, 2-2-3, atau 5 hari kerja, atau buat rotasi sesuai kantormu</li>
+            <li>Geser jari di beberapa hari untuk mengisi shift yang sama sekaligus, bisa dibatalkan</li>
+            <li>Ubah jam di hari tertentu saja; cuti setengah hari dan cuti per jam juga bisa dicatat</li>
+          </ul>
+          <a class="more" href="features.html#schedule">Semua fitur jadwal →</a>
+        </div>
+      </article>
+      <article class="feat flip c2 reveal">
+        <div class="shot"><img src="../assets/shots/en/02-chat.webp" alt="Tampilan Asisten Meong: satu kalimat untuk tukar shift" width="540" height="1173" loading="lazy"></div>
+        <div>
+          <span class="tag"><b>💬</b>Asisten Meong</span>
+          <h3>Cukup satu kalimat,<br><span>shift langsung masuk jadwal</span></h3>
+          <ul class="checks">
+            <li>Ketik atau ucapkan untuk catat lembur, cuti, tukar shift, atau janji</li>
+            <li>Tanya “Kapan gajian?” atau “Bulan ini lembur berapa jam?” juga dijawab</li>
+            <li>Setiap perubahan ditunjukkan dulu, baru disimpan kalau kamu setuju</li>
+          </ul>
+          <a class="more" href="features.html#assistant">Apa saja yang bisa dilakukan Asisten Meong →</a>
+        </div>
+      </article>
+      <article class="feat c3 reveal">
+        <div class="shot"><img src="../assets/shots/en/03-reconcile.webp" alt="Tampilan cek slip gaji: uang lembur yang kurang dibayar" width="540" height="1173" loading="lazy"></div>
+        <div>
+          <span class="tag"><b>🧾</b>Cek slip gaji</span>
+          <h3>Uang lembur kurang dibayar?<br><span>Meong bantu cari</span></h3>
+          <ul class="checks">
+            <li>Foto slip gaji, cek gaji pokok, lembur, dan potongan per baris</li>
+            <li>Kelihatan selisihnya berapa dan baris mana yang nggak cocok</li>
+            <li>Uang lembur dihitung dengan pengali dari kantormu sendiri</li>
+          </ul>
+          <a class="more" href="features.html#pay">Semua fitur gaji →</a>
+        </div>
+      </article>
+      <article class="feat flip c4 reveal">
+        <div class="shot"><img src="../assets/shots/en/05-jobs.webp" alt="Tampilan beberapa pekerjaan: gaji dan tanggal gajian dua pekerjaan" width="540" height="1173" loading="lazy"></div>
+        <div>
+          <span class="tag"><b>💼</b>Beberapa pekerjaan</span>
+          <h3>Punya dua pekerjaan?<br><span>Gajinya dihitung terpisah</span></h3>
+          <ul class="checks">
+            <li>Kerja utama dan sampingan, masing-masing dengan jadwal, tanggal gajian, dan pengaturan gaji sendiri</li>
+            <li>Diingatkan kalau jam kedua pekerjaan bentrok</li>
+            <li>Satu Kalender gajian menunjukkan hari mana uang masuk</li>
+          </ul>
+          <a class="more" href="features.html#schedule">Cara pakai beberapa pekerjaan →</a>
+        </div>
+      </article>
+      <article class="feat c2 reveal">
+        <div class="shot"><img src="../assets/shots/en/09-wakeup.webp" alt="Tampilan alarm shift: jam bangun berbeda untuk tiap shift" width="540" height="1173" loading="lazy"></div>
+        <div>
+          <span class="tag"><b>⏰</b>Alarm shift</span>
+          <h3>Sebelum berangkat kerja,<br><span>Meong bangunin kamu</span></h3>
+          <ul class="checks">
+            <li>Besok shift pagi bunyi lebih awal, shift malam bunyi lebih siang, nggak perlu atur alarm sebelum tidur</li>
+            <li>Libur seharian nggak bunyi, hari lembur bisa bunyi lebih awal</li>
+            <li>Shift hari ini juga terlihat di widget dan Apple Watch</li>
+          </ul>
+          <a class="more" href="features.html#alarm">Lihat alarm dan widget →</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="block alt" id="extras">
+    <div class="wrap">
+      <div class="head reveal">
+        <h2>Fitur kecil yang praktis</h2>
+      </div>
+      <div class="minis">
+        <a class="mini reveal" href="features.html#attendance"><div class="pic"><img src="../assets/shots/en/07-swaps.webp" alt="Buku tukar shift" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>Buku tukar shift</h4><p>Tukar shift hari apa, siapa masih utang shift ke siapa, semua tercatat di satu buku.</p></div></a>
+        <a class="mini reveal" href="features.html#pay"><div class="pic"><img src="../assets/shots/en/06-realwage.webp" alt="Cek sebelum gantikan shift" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>Cek sebelum gantikan shift</h4><p>Sebelum mau menggantikan shift teman, hitung dulu dapatnya berapa, waktu perjalanan juga dihitung.</p></div></a>
+        <a class="mini reveal" href="features.html#more"><div class="pic"><img src="../assets/shots/en/08-moodbadge.webp" alt="Kartu mood dan pencapaian" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>Kartu mood dan pencapaian</h4><p>Di hari lembur muncul kartu “Hari ini lembur, kamu hebat”, dan bisa dibagikan ke teman.</p></div></a>
       </div>
     </div>
   </section>
 
   <section class="block alt" id="plans">
     <div class="wrap">
-      <h2>Gratis 7 hari, kalau cocok baru berlangganan</h2>
-      <p class="giftbox">🎁 Selama 7 hari ini semua fitur PRO terbuka, tanpa perlu bayar. Setelah itu berlangganan PRO untuk lanjut; datamu tetap tersimpan.</p>
-      <div class="plans">
-        <div class="plan"><h3>7 hari pertama gratis</h3><ul><li>Semua fitur PRO terbuka selama 7 hari</li><li>Tanpa bayar, tanpa tagihan otomatis</li><li>Setelah itu berlangganan PRO untuk lanjut; datamu tetap tersimpan</li></ul></div>
-        <div class="plan pro"><img class="jump" src="../assets/img/cat-jump.webp" alt="" width="260" height="370" loading="lazy"><h3>MEOWSHIFT PRO (LANGGANAN)</h3><ul><li>Asisten Meong</li><li>Pekerjaan kedua dan seterusnya; jadwal untuk bulan mana pun</li><li>Rincian lembur, potongan, gaji bersih, dan penghasilan per hari</li><li>Baca slip gaji dari foto atau file, dicek per baris untuk menemukan kurang bayar dan potongan berlebih; cek gaji lama dan perbandingan antarbulan</li><li>Menunjukkan bagian yang mungkin kurang dibayar; pos yang hilang bisa ditambah sendiri</li><li>Saldo cuti dan pengingat kedaluwarsa</li><li>Widget, Apple Watch, hitung mundur langsung di Dynamic Island dan Layar Kunci<span class="os">iOS</span></li><li>Penghargaan, Target tabungan, Kilas balik tahunan Meong</li><li>Grafik gaji tahunan, Sihir libur panjang, Cek sebelum gantikan shift</li><li>Bagikan jadwal sebagai gambar atau PDF; laporan gaji PDF dan Excel</li><li>Sinkron cloud dan cadangan otomatis</li></ul></div>
+      <div class="head reveal">
+        <h2>Gratis 7 hari, kalau cocok baru berlangganan</h2>
+        <p>Selama 7 hari ini semua fitur PRO terbuka, tanpa perlu bayar.</p>
       </div>
-      <p class="fine">Harga berbeda di tiap wilayah; yang berlaku adalah harga di App Store atau Google Play. Langganan diperpanjang otomatis dan bisa dibatalkan kapan saja di toko.<br>Perkiraan hanya sebagai acuan; slip gaji dari perusahaanmu yang menjadi patokan akhir.</p>
+      <div class="plans">
+        <div class="plan reveal">
+          <h3>7 hari pertama gratis</h3>
+          <div class="price">Gratis</div>
+          <p class="sub">Mulai otomatis begitu diunduh</p>
+          <ul class="checks">
+            <li>Semua fitur PRO terbuka selama 7 hari</li>
+            <li>Tanpa bayar, tanpa tagihan otomatis</li>
+            <li>Setelah itu berlangganan PRO untuk lanjut; datamu tetap tersimpan</li>
+          </ul>
+          <a class="btn ghost" href="#download">Unduh gratis</a>
+        </div>
+        <div class="plan reveal">
+          <h3>PRO bulanan</h3>
+          <div class="price t">Bayar tiap bulan</div>
+          <p class="sub">Bisa dibatalkan kapan saja di toko aplikasi</p>
+          <ul class="checks">
+            <li>Asisten Meong, cek slip gaji dari foto</li>
+            <li>Beberapa pekerjaan, jadwal untuk bulan apa saja</li>
+            <li>Sisa cuti, widget, Apple Watch</li>
+            <li>Sinkron cloud dan cadangan otomatis</li>
+          </ul>
+          <a class="btn ghost" href="#download">Mulai gratis</a>
+        </div>
+        <div class="plan best reveal">
+          <span class="flag">Lebih hemat per bulan</span>
+          <img class="cat" src="../assets/img/cat-jump.webp" alt="" width="260" height="370" loading="lazy">
+          <h3>PRO tahunan</h3>
+          <div class="price t">Bayar setahun sekali</div>
+          <p class="sub">Fitur sama dengan bulanan, per bulannya lebih murah</p>
+          <ul class="checks">
+            <li>Asisten Meong, cek slip gaji dari foto</li>
+            <li>Beberapa pekerjaan, jadwal untuk bulan apa saja</li>
+            <li>Sisa cuti, widget, Apple Watch</li>
+            <li>Sinkron cloud dan cadangan otomatis</li>
+          </ul>
+          <a class="btn red" href="#download">Mulai gratis</a>
+        </div>
+      </div>
+      <div class="seats reveal">
+        <img src="../assets/img/cat-hug.webp" alt="" width="220" height="396" loading="lazy">
+        <div><h4>Paket berdua</h4><p>Dua orang pakai PRO bersama.</p></div>
+        <div><h4>Paket keluarga (4 orang)</h4><p>Sekeluarga pakai PRO bersama.</p></div>
+      </div>
+      <p class="fine">Harga berbeda tiap wilayah; harga yang tampil di App Store atau Google Play yang berlaku. Langganan diperpanjang otomatis dan bisa dibatalkan kapan saja di toko aplikasi.<br>Aplikasi ini membantu mencatat dan memperkirakan gaji serta cuti; angkanya hanya sebagai acuan. Slip gaji dan kontrak dari kantor yang jadi patokan akhir.</p>
     </div>
   </section>
 
   <section class="block" id="privacy">
     <div class="wrap">
-      <h2>Datamu, kamu yang atur</h2>
-      <div class="trust"><div><span>📱</span>Jadwal, gaji, dan catatan cuti disimpan di HP-mu dulu</div><div><span>☁️</span>Sinkronisasi cloud perlu PRO dan baru jalan setelah kamu menyalakannya</div><div><span>👋</span>Bisa mulai tanpa akun</div><div><span>🗑️</span>Hapus akunmu dari aplikasi kapan saja</div></div>
+      <div class="head reveal">
+        <h2>Datamu, kamu yang atur</h2>
+      </div>
+      <div class="trust reveal">
+        <div><b>📱</b><strong>Disimpan di HP dulu</strong><span>Jadwal, gaji, dan cuti tetap di tanganmu.</span></div>
+        <div><b>☁️</b><strong>Diunggah hanya kalau kamu nyalakan</strong><span>Sinkron cloud adalah fitur PRO yang kamu nyalakan sendiri.</span></div>
+        <div><b>👋</b><strong>Tanpa perlu akun</strong><span>Unduh, buka, dan langsung isi shift.</span></div>
+        <div><b>🗑️</b><strong>Hapus akun kapan saja</strong><span>Hapus akun dan data secara permanen langsung di aplikasi.</span></div>
+      </div>
     </div>
   </section>
 
-  <section class="block end" id="download">
+  <section class="block alt" id="faq">
+    <div class="wrap">
+      <div class="head reveal">
+        <h2>Tanya jawab</h2>
+      </div>
+      <div class="faq reveal">
+        <details><summary>Meowshift itu aplikasi apa?</summary><p>Meowshift adalah aplikasi kalender shift untuk iPhone dan Android, dibuat untuk pekerja shift. Jadwal shift, alarm, uang lembur, dan cek slip gaji ada di satu tempat, jadi kamu tahu hari apa masuk, jam berapa pulang, dan kira-kira dapat berapa bulan ini.</p></details>
+        <details><summary>7 hari pertama bayar nggak?</summary><p>Nggak. Selama 7 hari setelah diunduh, semua fitur PRO terbuka, tanpa bayar dan tanpa tagihan otomatis.</p></details>
+        <details><summary>Setelah 7 hari gimana?</summary><p>Untuk lanjut pakai, kamu perlu berlangganan PRO; tidak ada versi gratis untuk jangka panjang. Datamu tetap ada, dan setelah berlangganan semuanya bisa dipakai lagi.</p></details>
+        <details><summary>Apakah aplikasi ini mengikuti aturan di tempat kerjaku?</summary><p>Kamu atur sendiri pengali lembur, cuti tahunan, jatah sakit, tanggal gajian, dan jam kerja sesuai kantormu, lalu aplikasi menghitung dari situ. Hasilnya perkiraan; slip gaji yang jadi patokan akhir.</p></details>
+        <details><summary>Aku punya kerja utama dan sampingan. Jadwal dan gajinya bisa dipisah?</summary><p>Bisa. Tiap pekerjaan punya jenis shift, tanggal gajian, dan pengaturan gaji sendiri. Jadwal, absensi, dan lembur dicatat terpisah, gaji dihitung terpisah lalu dijumlahkan, dan kamu diingatkan kalau jamnya bentrok.</p></details>
+        <details><summary>Cek slip gaji itu cara kerjanya gimana?</summary><p>Foto slip gaji atau pilih foto yang sudah ada. AI membaca gaji pokok, uang lembur, dan potongan, membandingkannya per baris dengan hitungan aplikasi dari jadwalmu, lalu memberi tahu selisihnya berapa dan baris mana yang nggak cocok.</p></details>
+        <details><summary>Alarm shift bedanya apa dengan alarm biasa?</summary><p>Alarm ini ikut jadwal: jam bangun diatur dari shift besok, libur seharian nggak bunyi, dan di hari lembur bisa bunyi lebih awal, jadi kamu nggak perlu ubah alarm tiap malam.</p></details>
+        <details><summary>Cara batal berlangganan?</summary><p>Langganan dikelola App Store atau Google Play, jadi bisa dibatalkan kapan saja di pengaturan langganan HP-mu.</p></details>
+      </div>
+      <div class="center"><a class="more" href="features.html">Lihat semua fitur →</a></div>
+    </div>
+  </section>
+
+  <section class="end" id="download">
     <div class="wrap">
       <img class="icon" src="../assets/img/icon-192.png" alt="" width="96" height="96">
-      <h2>Meowshift: Kalender Shift</h2>
-      <p class="sub">Jadwal, lembur, hari gajian</p>
+      <h2>Mulai hari ini, biar Meong yang jagain jadwalmu</h2>
+      <p>Semua fitur PRO gratis 7 hari pertama, tanpa bayar, tanpa tagihan otomatis.</p>
       <div class="cta">
         <a class="store" href="https://apps.apple.com/app/id6817588985" rel="noopener" data-store="apple"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8s1.9.8 3.2.8c1.3 0 2.1-1.2 2.9-2.4.9-1.4 1.3-2.7 1.3-2.8-.1 0-2.4-.9-2.4-3.9zM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg><span><small>Unduh di</small><b>App Store</b></span></a>
         <a class="store" href="https://play.google.com/store/apps/details?id=com.lumilab.meowwork&amp;hl=id" rel="noopener" data-store="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34A853" d="M3.6 2.2 13.8 12 3.6 21.8c-.4-.2-.6-.6-.6-1.1V3.3c0-.5.2-.9.6-1.1z"/><path fill="#FBBC04" d="m17.2 8.6 3.4 2c.9.5.9 1.8 0 2.3l-3.4 2L13.8 12z"/><path fill="#4285F4" d="M3.6 2.2c.3-.2.8-.2 1.2 0l12.4 6.4-3.4 3.4z"/><path fill="#EA4335" d="m13.8 12 3.4 3.4-12.4 6.4c-.4.2-.9.2-1.2 0z"/></svg><span><small>Dapatkan di</small><b>Google Play</b></span></a>
       </div>
     </div>
+    <img class="cat2" src="../assets/img/cat-peek.webp" alt="" width="360" height="251" loading="lazy">
     <img class="cat" src="../assets/img/cat-wave.webp" alt="" width="300" height="416" loading="lazy">
   </section>
+  </main>
 
   <footer>
     <div class="wrap">
-      <nav>
-        <a href="../privacy-id.html">Kebijakan Privasi</a>
-        <a href="../terms-id.html">Ketentuan Layanan</a>
-        <a href="../support-id.html">Hubungi dukungan</a>
-      </nav>
-      <span>© 2026 <a href="https://pocketjoystudio.com/" rel="noopener">Pocket Joy Studio</a></span>
+      <div>
+        <div class="brandf"><img src="../assets/img/icon-192.png" alt="" width="34" height="34">Meowshift</div>
+        <p>Jadwal shift · alarm · lembur · perkiraan gaji</p>
+      </div>
+      <div><h5>Aplikasi</h5><a href="features.html">Semua fitur</a><a href="#plans">Paket dan harga</a><a href="#faq">Tanya jawab</a></div>
+      <div><h5>Bantuan</h5><a href="../support-id.html">Hubungi kami</a><a href="../privacy-id.html">Kebijakan privasi</a><a href="../terms-id.html">Ketentuan layanan</a></div>
+      <div><h5>Lainnya</h5><a href="#privacy">Datamu</a><a href="https://pocketjoystudio.com/" rel="noopener">Pocket Joy Studio</a></div>
+      <div class="copy"><span>Versi terbaru v3.1.4 · diperbarui 2026-12-10</span><span>© 2026 <a href="https://pocketjoystudio.com/" rel="noopener">Pocket Joy Studio</a></span></div>
     </div>
   </footer>
+
+  <div class="dock" id="dock">
+    <img src="../assets/img/icon-192.png" alt="" width="40" height="40">
+    <div><strong>Meowshift</strong><span>Semua PRO gratis 7 hari</span></div>
+    <a class="btn red" id="dockbtn" href="#download">Unduh gratis</a>
+  </div>
+
   <script>
-    document.querySelectorAll('[data-lang]').forEach(function (a) {
-      a.addEventListener('click', function () { try { localStorage.setItem('meowshift-lang', a.getAttribute('data-lang')); } catch (e) {} });
-    });
+    (function () {
+      document.querySelectorAll('[data-lang]').forEach(function (a) {
+        a.addEventListener('click', function () { try { localStorage.setItem('meowshift-lang', a.getAttribute('data-lang')); } catch (e) {} });
+      });
+      var top = document.getElementById('top'), dock = document.getElementById('dock'), hero = document.querySelector('.hero, .fhero'), end = document.getElementById('download');
+      var ua = navigator.userAgent || '', btn = document.getElementById('dockbtn');
+      var a = document.querySelector('[data-store="apple"]'), p = document.querySelector('[data-store="play"]');
+      if (/iPhone|iPad|iPod/.test(ua) && a) btn.href = a.href; else if (/Android/.test(ua) && p) btn.href = p.href;
+      function onScroll() {
+        var y = window.scrollY;
+        top.classList.toggle('scrolled', y > 8);
+        if (dock && hero && end) {
+          var past = y > hero.offsetHeight - 80, atEnd = end.getBoundingClientRect().top < window.innerHeight;
+          dock.classList.toggle('show', past && !atEnd);
+        }
+      }
+      window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+      if ('IntersectionObserver' in window) {
+        var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }); }, { rootMargin: '0px 0px -8% 0px' });
+        document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
+      } else { document.querySelectorAll('.reveal').forEach(function (el) { el.classList.add('in'); }); }
+    })();
   </script>
 </body>
 </html>

@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Meowshift: grafik zmian｜Grafik, nadgodziny, wypłata</title>
-  <meta name="description" content="Praca i tak męczy, grafik zostaw Miau! Meowshift jest dla osób pracujących na zmiany: pielęgniarek, opiekunów, pracowników fabryk i sklepów, ochrony, hotelarstwa i gastronomii, a także dorabiających. Wpisz zmiany i zobacz, w które dni pracujesz, o której kończysz i ile mniej więcej zarobisz w tym miesiącu.">
+  <meta name="description" content="Aplikacja do grafiku pracy zmianowej dla pielęgniarek, opiekunów, fabryk i sklepów: grafik zmian, budzik zmianowy, nadgodziny, wypłata i pasek wypłaty.">
   <meta name="theme-color" content="#8b4e2d">
   <link rel="canonical" href="https://meowshift.pocketjoystudio.com/pl/">
   <link rel="alternate" hreflang="zh-Hant" href="https://meowshift.pocketjoystudio.com/">
@@ -30,7 +30,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Meowshift: grafik zmian">
   <meta property="og:title" content="Meowshift: grafik zmian｜Grafik, nadgodziny, wypłata">
-  <meta property="og:description" content="Praca i tak męczy, grafik zostaw Miau! Meowshift jest dla osób pracujących na zmiany: pielęgniarek, opiekunów, pracowników fabryk i sklepów, ochrony, hotelarstwa i gastronomii, a także dorabiających. Wpisz zmiany i zobacz, w które dni pracujesz, o której kończysz i ile mniej więcej zarobisz w tym miesiącu.">
+  <meta property="og:description" content="Aplikacja do grafiku pracy zmianowej dla pielęgniarek, opiekunów, fabryk i sklepów: grafik zmian, budzik zmianowy, nadgodziny, wypłata i pasek wypłaty.">
   <meta property="og:image" content="https://meowshift.pocketjoystudio.com/assets/img/og-pl.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -38,82 +38,321 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="../assets/img/favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
-  <link rel="stylesheet" href="../assets/style.css">
+  <link rel="stylesheet" href="../assets/v2.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Meowshift: grafik zmian",
+  "alternateName": "Meowshift",
+  "description": "Aplikacja do grafiku pracy zmianowej dla pielęgniarek, opiekunów, fabryk i sklepów: grafik zmian, budzik zmianowy, nadgodziny, wypłata i pasek wypłaty.",
+  "url": "https://meowshift.pocketjoystudio.com/pl/",
+  "inLanguage": "pl",
+  "operatingSystem": "iOS, Android",
+  "applicationCategory": "BusinessApplication",
+  "image": "https://meowshift.pocketjoystudio.com/assets/img/icon-192.png",
+  "screenshot": "https://meowshift.pocketjoystudio.com/assets/shots/en/04-schedule.webp",
+  "downloadUrl": [
+    "https://apps.apple.com/app/id6817588985",
+    "https://play.google.com/store/apps/details?id=com.lumilab.meowwork&hl=pl"
+  ],
+  "sameAs": [
+    "https://apps.apple.com/app/id6817588985",
+    "https://play.google.com/store/apps/details?id=com.lumilab.meowwork&hl=pl"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "Pocket Joy Studio",
+    "url": "https://pocketjoystudio.com/"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Czym jest Meowshift?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Meowshift to aplikacja do grafiku pracy zmianowej na iPhone’a i Androida. Grafik, budzik, nadgodziny i wypłata w jednym miejscu: widzisz, w które dni pracujesz, o której kończysz i ile mniej więcej zarobisz w tym miesiącu."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Czy okres próbny kosztuje?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nie. Po pobraniu przez 7 dni dostępne są wszystkie funkcje PRO, bez płatności i bez automatycznego obciążenia."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Co dzieje się po 7 dniach?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Potem do dalszego korzystania z aplikacji potrzebna jest subskrypcja PRO; nie ma wersji darmowej na zawsze. Dane zostają zapisane i po wykupieniu subskrypcji wszystko wraca."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Czy aplikacja liczy według zasad mojej firmy?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tak. Przy konfiguracji wpisujesz, co obowiązuje w twojej firmie: dni urlopu, dni chorobowe, dzień wypłaty, godziny pracy dziennie i sposób płacenia za nadgodziny. Aplikacja liczy według tego, a wszystko możesz później zmienić."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Etat i praca dorywcza: czy grafik i wypłatę da się prowadzić osobno?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tak. Każda praca ma własne zmiany, własny dzień wypłaty i własne ustawienia wynagrodzenia. Nadgodziny i nieobecności liczą się osobno, wypłata jest szacowana osobno, a potem sumowana. Gdy dwie prace nachodzą na siebie, aplikacja ostrzega wcześniej."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jak działa sprawdzanie paska wypłaty?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Zrób zdjęcie paska wypłaty albo wybierz obraz lub plik. AI odczytuje pensję zasadniczą, nadgodziny i potrącenia i porównuje je pozycja po pozycji z tym, co aplikacja oszacowała na podstawie grafiku. Widzisz, ile brakuje i która pozycja się nie zgadza."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Czym różni się od zwykłego budzika?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Budzik zmianowy działa według grafiku: ustawia godzinę pobudki według zmiany na następny dzień, w dni wolne milczy, a w dni z nadgodzinami może zadzwonić wcześniej. Przed snem nie trzeba niczego przestawiać."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jak anulować subskrypcję?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Subskrypcja działa przez App Store lub Google Play. Możesz ją anulować w każdej chwili w ustawieniach subskrypcji w telefonie."
+      }
+    }
+  ]
+}
+  </script>
 </head>
 <body>
-  <header class="top">
+  <header class="top" id="top">
     <div class="wrap">
-      <a class="brand" href="../pl/"><img src="../assets/img/icon-192.png" alt="" width="38" height="38"><span>Meowshift</span></a>
+      <a class="brand" href="./"><img src="../assets/img/icon-192.png" alt="" width="38" height="38"><span>Meowshift</span></a>
+      <nav class="nav" aria-label="Menu główne">
+        <a href="features.html">Funkcje</a>
+        <a href="#plans">Subskrypcja</a>
+        <a href="#faq">Pytania</a>
+      </nav>
       <details class="langs">
         <summary aria-label="Language"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 12h18M12 2.8c2.6 2.6 3.8 5.7 3.8 9.2s-1.2 6.6-3.8 9.2c-2.6-2.6-3.8-5.7-3.8-9.2S9.4 5.4 12 2.8z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>Polski</summary>
         <nav class="menu" aria-label="Language"><a href="../" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh">繁體中文</a><a href="../zh-Hans/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-Hans">简体中文</a><a href="../en/" hreflang="en" lang="en" data-lang="en">English</a><a href="../ja/" hreflang="ja" lang="ja" data-lang="ja">日本語</a><a href="../ko/" hreflang="ko" lang="ko" data-lang="ko">한국어</a><a href="../hi/" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a><a href="../vi/" hreflang="vi" lang="vi" data-lang="vi">Tiếng Việt</a><a href="../da/" hreflang="da" lang="da" data-lang="da">Dansk</a><a href="../ru/" hreflang="ru" lang="ru" data-lang="ru">Русский</a><a href="../id/" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a><a href="../tr/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a><a href="../de/" hreflang="de" lang="de" data-lang="de">Deutsch</a><a href="../fr/" hreflang="fr" lang="fr" data-lang="fr">Français</a><a href="../pl/" hreflang="pl" lang="pl" data-lang="pl" aria-current="page">Polski</a><a href="../th/" hreflang="th" lang="th" data-lang="th">ไทย</a><a href="../it/" hreflang="it" lang="it" data-lang="it">Italiano</a><a href="../nl/" hreflang="nl" lang="nl" data-lang="nl">Nederlands</a><a href="../pt/" hreflang="pt-BR" lang="pt-BR" data-lang="pt">Português</a><a href="../es/" hreflang="es" lang="es" data-lang="es">Español</a></nav>
       </details>
+      <a class="btn red" href="#download">7 dni za darmo</a>
     </div>
   </header>
 
+  <main>
   <section class="hero">
     <div class="wrap">
       <div>
-        <span class="eyebrow">Meowshift: grafik zmian</span>
-        <h1>Praca i tak męczy, grafik zostaw Miau!</h1>
-        <ul class="chips"><li>Grafik</li><li>Nadgodziny</li><li>Wypłata</li></ul>
+        <span class="pill"><i>🐾</i>Dla osób pracujących na zmiany</span>
+        <h1>Praca i tak męczy,<br><em>grafik zostaw Miau</em>!</h1>
+        <p class="lede">Grafik, budzik, nadgodziny i wypłata w jednym miejscu. Wpisz zmiany i zobacz, w które dni pracujesz, o której kończysz i ile mniej więcej zarobisz w tym miesiącu.</p>
         <div class="cta">
-        <a class="store" href="https://apps.apple.com/app/id6817588985" rel="noopener" data-store="apple"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8s1.9.8 3.2.8c1.3 0 2.1-1.2 2.9-2.4.9-1.4 1.3-2.7 1.3-2.8-.1 0-2.4-.9-2.4-3.9zM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg><span><small>Pobierz w</small><b>App Store</b></span></a>
-        <a class="store" href="https://play.google.com/store/apps/details?id=com.lumilab.meowwork&amp;hl=pl" rel="noopener" data-store="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34A853" d="M3.6 2.2 13.8 12 3.6 21.8c-.4-.2-.6-.6-.6-1.1V3.3c0-.5.2-.9.6-1.1z"/><path fill="#FBBC04" d="m17.2 8.6 3.4 2c.9.5.9 1.8 0 2.3l-3.4 2L13.8 12z"/><path fill="#4285F4" d="M3.6 2.2c.3-.2.8-.2 1.2 0l12.4 6.4-3.4 3.4z"/><path fill="#EA4335" d="m13.8 12 3.4 3.4-12.4 6.4c-.4.2-.9.2-1.2 0z"/></svg><span><small>Pobierz z</small><b>Google Play</b></span></a>
+          <a class="store" href="https://apps.apple.com/app/id6817588985" rel="noopener" data-store="apple"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8s1.9.8 3.2.8c1.3 0 2.1-1.2 2.9-2.4.9-1.4 1.3-2.7 1.3-2.8-.1 0-2.4-.9-2.4-3.9zM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg><span><small>Pobierz w</small><b>App Store</b></span></a>
+          <a class="store" href="https://play.google.com/store/apps/details?id=com.lumilab.meowwork&amp;hl=pl" rel="noopener" data-store="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34A853" d="M3.6 2.2 13.8 12 3.6 21.8c-.4-.2-.6-.6-.6-1.1V3.3c0-.5.2-.9.6-1.1z"/><path fill="#FBBC04" d="m17.2 8.6 3.4 2c.9.5.9 1.8 0 2.3l-3.4 2L13.8 12z"/><path fill="#4285F4" d="M3.6 2.2c.3-.2.8-.2 1.2 0l12.4 6.4-3.4 3.4z"/><path fill="#EA4335" d="m13.8 12 3.4 3.4-12.4 6.4c-.4.2-.9.2-1.2 0z"/></svg><span><small>Pobierz z</small><b>Google Play</b></span></a>
+        </div>
+        <ul class="note">
+          <li><svg class="ico" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Przez pierwsze 7 dni wszystkie funkcje za darmo</li>
+          <li><svg class="ico" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Bez płatności i bez automatycznego obciążenia</li>
+          <li><svg class="ico" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>iPhone · Android</li>
+        </ul>
+        <p class="jump"><a href="#all">Najpierw zobacz, co potrafi aplikacja ↓</a></p>
       </div>
-        <p class="gift">🎁 Całe PRO przez pierwsze 7 dni</p>
-      </div>
-      <div class="stage">
-        <img class="poster" src="../assets/shots/en/01-wall.webp" alt="" width="540" height="1173">
+      <div class="stage" aria-hidden="true">
+        <div class="disc"></div>
+        <div class="phone"><img src="../assets/shots/en/01-wall.webp" alt="Meowshift" width="540" height="1173"></div>
         <img class="cat" src="../assets/img/cat-tie.webp" alt="" width="420" height="505">
+        <div class="sticker s1"><b>⏰</b>Budzik według grafiku</div>
+        <div class="sticker s2"><b>💰</b>Nadgodziny policzone</div>
+        <div class="sticker s3"><b>🧾</b>Pasek wypłaty sprawdzony</div>
       </div>
     </div>
   </section>
 
-  <section class="block" id="about">
+  <div class="who">
     <div class="wrap">
-      <h2>Czym jest Meowshift?</h2>
-      <div class="what"><img src="../assets/img/cat-peek.webp" alt="" width="360" height="251" loading="lazy"><p>Meowshift jest dla osób pracujących na zmiany: pielęgniarek, opiekunów, pracowników fabryk i sklepów, ochrony, hotelarstwa i gastronomii, a także dorabiających. Wpisz zmiany i zobacz, w które dni pracujesz, o której kończysz i ile mniej więcej zarobisz w tym miesiącu.</p></div>
+      <span>Stworzona do pracy zmianowej</span>
+      <ul><li>Pielęgniarki</li><li>Opiekunowie</li><li>Fabryka</li><li>Sklep</li><li>Ochrona</li><li>Hotelarstwo i gastronomia</li><li>Dorabiający</li></ul>
     </div>
-  </section>
+  </div>
 
-  <section class="block alt" id="features">
+  <section class="block night" id="all">
     <div class="wrap">
-      <h2>Co potrafi aplikacja</h2>
-      <div class="grid">
-        <div class="card"><img src="../assets/img/feat-schedule.jpg" alt="" width="640" height="400" loading="lazy"><div class="body"><h3>GRAFIK ZMIAN</h3><ul><li>Zmiany ranne, popołudniowe, nocne i dni wolne w jednym kalendarzu; gotowe 2 dni pracy 2 wolne, 2-2-3 i 5-dniowy tydzień albo własny cykl jak w twojej firmie</li><li><b>Inne godziny każdego dnia</b>: zmień godziny dowolnego dnia; także pół dnia wolnego i urlop na godziny</li><li>Zaznacz kilka dni i wypełnij je naraz (z cofaniem)</li></ul></div></div>
-        <div class="card"><img src="../assets/img/feat-pay.jpg" alt="" width="640" height="400" loading="lazy"><div class="body"><h3>WYPŁATA</h3><ul><li>Pensja miesięczna, stawka godzinowa i praca dorywcza; godziny liczą się z grafiku</li><li>Kilka prac, każda z własną wypłatą i dniem wypłaty, w jednym kalendarzu wypłat</li><li>Nadgodziny według stawek twojej firmy</li></ul></div></div>
-        <div class="card"><img src="../assets/img/feat-leave.jpg" alt="" width="640" height="400" loading="lazy"><div class="body"><h3>URLOPY</h3><ul><li>Urlop wypoczynkowy, chorobowy i osobisty według zasad firmy; saldo aktualizuje się samo, a przed wygaśnięciem urlopu dostaniesz przypomnienie</li></ul></div></div>
-        <div class="card"><img src="../assets/img/feat-day.jpg" alt="" width="640" height="400" loading="lazy"><div class="body"><h3>NA CO DZIEŃ</h3><ul><li>Budzik zmianowy dla zmiany rannej, popołudniowej i nocnej, w dni wolne milczy</li><li><b>Twój własny Asystent Miau</b>: nadaj mu imię i jednym zdaniem, głosem lub tekstem, wpisuj zmiany, urlopy, nadgodziny albo nowe godziny; pogada też z tobą o pracy i nastroju</li><li><b>Rejestr zamian</b>: którego dnia była zamiana i kto komu jest winien zmianę</li></ul></div></div>
+      <div class="head reveal">
+        <h2>W czym pomaga aplikacja?</h2>
+        <p>Stuknij w dział, żeby zobaczyć ekrany i opis.</p>
       </div>
+      <div class="hub reveal">
+        <a href="features.html#schedule"><b>📅</b><strong>Grafik</strong><span>Rodzaje zmian, kilka dni naraz, ostrzeżenie o nakładaniu się</span></a>
+        <a href="features.html#attendance"><b>🗓️</b><strong>Czas pracy i urlopy</strong><span>Nadgodziny, nieobecności i saldo urlopu</span></a>
+        <a href="features.html#pay"><b>💰</b><strong>Wypłata</strong><span>Szacunek, potrącenia, raporty w PDF i Excelu</span></a>
+        <a href="features.html#assistant"><b>💬</b><strong>Asystent Miau</strong><span>Jednym zdaniem wpiszesz nadgodziny, urlop albo nowe godziny</span></a>
+        <a href="features.html#alarm"><b>⏰</b><strong>Budzik i widżety</strong><span>Dzwoni według grafiku, zmiana na ekranie głównym</span></a>
+        <a href="features.html#more"><b>☁️</b><strong>Synchronizacja i kopia</strong><span>Po zmianie telefonu wszystko wraca</span></a>
+        <a href="features.html#pay"><b>🧾</b><strong>Sprawdzanie paska wypłaty</strong><span>Zdjęcie paska, porównane pozycja po pozycji</span></a>
+        <a href="features.html#schedule"><b>💼</b><strong>Kilka prac</strong><span>Etat i praca dorywcza, każda z własną wypłatą i dniem wypłaty</span></a>
+      </div>
+      <div class="center"><a class="btn red big" href="features.html">Zobacz wszystkie funkcje →</a></div>
     </div>
   </section>
 
-  <section class="block" id="screens">
+  <section class="block" id="features">
     <div class="wrap">
-      <h2>Zobacz aplikację</h2>
-      <div class="shots">
-        <img src="../assets/shots/en/01-wall.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/en/02-chat.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/en/03-reconcile.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/en/04-schedule.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/en/05-jobs.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/en/06-realwage.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/en/07-swaps.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/en/08-moodbadge.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/en/09-wakeup.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/en/10-proopen.webp" alt="" width="540" height="1173" loading="lazy">
+      <div class="head reveal">
+        <h2>Wszystko, czego potrzebujesz w pracy</h2>
+        <p>Koniec szukania grafiku na czacie grupowym i liczenia nadgodzin na kalkulatorze.</p>
+      </div>
+
+      <article class="feat reveal">
+        <div class="shot"><img src="../assets/shots/en/04-schedule.webp" alt="Grafik: zmiany ranne, popołudniowe i nocne w kalendarzu miesiąca" width="540" height="1173" loading="lazy"></div>
+        <div>
+          <span class="tag"><b>📅</b>Grafik</span>
+          <h3>Codziennie inne godziny?<br><span>Żaden problem</span></h3>
+          <ul class="checks">
+            <li>Gotowe 2 dni pracy 2 wolne, 2-2-3 i 5-dniowy tydzień albo własny cykl jak w twojej firmie</li>
+            <li>Zaznacz kilka dni i wypełnij je naraz, z cofaniem</li>
+            <li>Zmień godziny dowolnego dnia; także pół dnia wolnego i urlop na godziny</li>
+          </ul>
+          <a class="more" href="features.html#schedule">Wszystko o grafiku →</a>
+        </div>
+      </article>
+
+      <article class="feat flip c2 reveal">
+        <div class="shot"><img src="../assets/shots/en/02-chat.webp" alt="Asystent Miau: jedno zdanie i zmiana jest poprawiona" width="540" height="1173" loading="lazy"></div>
+        <div>
+          <span class="tag"><b>💬</b>Asystent Miau</span>
+          <h3>Jedno zdanie<br><span>i już wpisane</span></h3>
+          <ul class="checks">
+            <li>Tekstem lub głosem: wpisz nadgodziny, urlop, zamianę zmiany albo spotkanie</li>
+            <li>Odpowiada też na pytania typu „Kiedy następna wypłata?” albo „Ile nadgodzin w tym miesiącu?”</li>
+            <li>Każdą zmianę najpierw ci pokazuje; zapisuje dopiero po twojej zgodzie</li>
+          </ul>
+          <a class="more" href="features.html#assistant">Co potrafi Asystent Miau →</a>
+        </div>
+      </article>
+
+      <article class="feat c3 reveal">
+        <div class="shot"><img src="../assets/shots/en/03-reconcile.webp" alt="Sprawdzanie paska wypłaty: Miau znajduje niedopłacone nadgodziny" width="540" height="1173" loading="lazy"></div>
+        <div>
+          <span class="tag"><b>🧾</b>Sprawdzanie paska wypłaty</span>
+          <h3>Za mało za nadgodziny?<br><span>Miau to znajdzie</span></h3>
+          <ul class="checks">
+            <li>Zrób zdjęcie paska wypłaty albo wczytaj plik i sprawdź go pozycja po pozycji</li>
+            <li>Widzisz, ile brakuje i która pozycja się nie zgadza</li>
+            <li>Porównanie jest z szacunkiem z twojego grafiku i stawek twojej firmy</li>
+          </ul>
+          <a class="more" href="features.html#pay">Wszystko o wypłacie →</a>
+        </div>
+      </article>
+
+      <article class="feat flip c4 reveal">
+        <div class="shot"><img src="../assets/shots/en/05-jobs.webp" alt="Kilka prac: wypłata i dzień wypłaty z dwóch prac" width="540" height="1173" loading="lazy"></div>
+        <div>
+          <span class="tag"><b>💼</b>Kilka prac</span>
+          <h3>Dwie prace,<br><span>każda wypłata osobno</span></h3>
+          <ul class="checks">
+            <li>Etat i praca dorywcza, każda z własnym grafikiem, dniem wypłaty i wynagrodzeniem</li>
+            <li>Gdy dwie prace nachodzą na siebie, aplikacja uprzedza wcześniej</li>
+            <li>W kalendarzu wypłat od razu widać, kiedy wpłyną pieniądze</li>
+          </ul>
+          <a class="more" href="features.html#schedule">Jak korzystać z kilku prac →</a>
+        </div>
+      </article>
+
+      <article class="feat c2 reveal">
+        <div class="shot"><img src="../assets/shots/en/09-wakeup.webp" alt="Budzik zmianowy: osobna godzina pobudki dla każdej zmiany" width="540" height="1173" loading="lazy"></div>
+        <div>
+          <span class="tag"><b>⏰</b>Budzik zmianowy</span>
+          <h3>Przed zmianą<br><span>obudzi cię Miau</span></h3>
+          <ul class="checks">
+            <li>Jutro ranna zmiana? Dzwoni wcześniej. Nocna? Później. Przed snem nic nie przestawiasz</li>
+            <li>W dni wolne milczy, w dni z nadgodzinami dzwoni wcześniej</li>
+            <li>Widżety i Apple Watch pokazują dzisiejszą zmianę</li>
+          </ul>
+          <a class="more" href="features.html#alarm">Budzik i widżety →</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="block alt" id="extras">
+    <div class="wrap">
+      <div class="head reveal">
+        <h2>Inne przydatne drobiazgi</h2>
+      </div>
+      <div class="minis">
+        <a class="mini reveal" href="features.html#attendance"><div class="pic"><img src="../assets/shots/en/07-swaps.webp" alt="Rejestr zamian" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>Rejestr zamian</h4><p>Którego dnia była zamiana i kto komu jest winien zmianę.</p></div></a>
+        <a class="mini reveal" href="features.html#attendance"><div class="pic"><img src="../assets/shots/en/06-realwage.webp" alt="Policz przed zastępstwem" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>Policz przed zastępstwem</h4><p>Zanim kogoś zastąpisz, zobacz, ile zarobisz więcej.</p></div></a>
+        <a class="mini reveal" href="features.html#more"><div class="pic"><img src="../assets/shots/en/08-moodbadge.webp" alt="Karty nastroju i osiągnięcia" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>Karty nastroju i osiągnięcia</h4><p>W dni z nadgodzinami pojawia się karta, którą możesz wysłać znajomym.</p></div></a>
       </div>
     </div>
   </section>
 
   <section class="block alt" id="plans">
     <div class="wrap">
-      <h2>Najpierw 7 dni za darmo, potem decydujesz</h2>
-      <p class="giftbox">🎁 W okresie próbnym wszystkie funkcje PRO są dostępne, bez płacenia. Potem do dalszego korzystania potrzebne jest PRO; dane zostają.</p>
+      <div class="head reveal">
+        <h2>Najpierw 7 dni za darmo, potem decydujesz</h2>
+        <p>W okresie próbnym wszystkie funkcje PRO są dostępne, bez płacenia.</p>
+      </div>
       <div class="plans">
-        <div class="plan"><h3>Pierwsze 7 dni</h3><ul><li>Wszystkie funkcje PRO dostępne przez 7 dni</li><li>Bez płatności i bez automatycznego obciążenia</li><li>Potem do dalszego korzystania potrzebne jest PRO; dane zostają</li></ul></div>
-        <div class="plan pro"><img class="jump" src="../assets/img/cat-jump.webp" alt="" width="260" height="370" loading="lazy"><h3>MEOWSHIFT PRO (SUBSKRYPCJA)</h3><ul><li>Asystent Miau</li><li>Druga praca i kolejne; grafik na dowolny miesiąc</li><li>Szczegóły nadgodzin, potrącenia, wypłata na rękę i zarobek dzienny</li><li>Odczyt paska wypłaty ze zdjęcia lub pliku i sprawdzanie pozycja po pozycji, by wyłapać zaniżoną wypłatę i zbyt wysokie potrącenia; sprawdzanie dawnych wypłat i porównanie miesięcy</li><li>Pokazuje, gdzie może brakować pieniędzy; brakujące pozycje dodasz sam</li><li>Saldo urlopów i przypomnienia o wygaśnięciu</li><li>Widżety, Apple Watch, odliczanie na żywo w Dynamic Island i na ekranie blokady<span class="os">iOS</span></li><li>Osiągnięcia, Cel oszczędnościowy, Podsumowanie roku z Miau</li><li>Wykres wypłat w roku, Magia długiego wolnego, Policz przed zastępstwem</li><li>Udostępnianie grafiku jako obrazu lub PDF; raporty wypłat w PDF i Excelu</li><li>Synchronizacja w chmurze i automatyczna kopia zapasowa</li></ul></div>
+        <div class="plan reveal">
+          <h3>Pierwsze 7 dni</h3>
+          <div class="price">Za darmo</div>
+          <p class="sub">Startuje po pobraniu</p>
+          <ul class="checks">
+            <li>Wszystkie funkcje PRO dostępne przez 7 dni</li>
+            <li>Bez płatności i bez automatycznego obciążenia</li>
+            <li>Potem do dalszego korzystania potrzebne jest PRO; dane zostają</li>
+          </ul>
+          <a class="btn ghost" href="#download">Pobierz za darmo</a>
+        </div>
+        <div class="plan reveal">
+          <h3>Miesięcznie</h3>
+          <div class="price">PRO<small> / miesiąc</small></div>
+          <p class="sub">Anulujesz w sklepie w każdej chwili</p>
+          <ul class="checks">
+            <li>Asystent Miau, sprawdzanie paska wypłaty ze zdjęcia</li>
+            <li>Kilka prac, grafik na dowolny miesiąc</li>
+            <li>Saldo urlopów, widżety, Apple Watch</li>
+            <li>Synchronizacja w chmurze i automatyczna kopia</li>
+          </ul>
+          <a class="btn ghost" href="#download">Wypróbuj</a>
+        </div>
+        <div class="plan best reveal">
+          <img class="cat" src="../assets/img/cat-jump.webp" alt="" width="260" height="370" loading="lazy">
+          <h3>Rocznie</h3>
+          <div class="price">PRO<small> / rok</small></div>
+          <p class="sub">Te same funkcje co w wersji miesięcznej</p>
+          <ul class="checks">
+            <li>Asystent Miau, sprawdzanie paska wypłaty ze zdjęcia</li>
+            <li>Kilka prac, grafik na dowolny miesiąc</li>
+            <li>Saldo urlopów, widżety, Apple Watch</li>
+            <li>Synchronizacja w chmurze i automatyczna kopia</li>
+          </ul>
+          <a class="btn red" href="#download">Wypróbuj</a>
+        </div>
+      </div>
+      <div class="seats reveal">
+        <img src="../assets/img/cat-hug.webp" alt="" width="220" height="396" loading="lazy">
+        <div><h4>Duo</h4><p>PRO dla dwóch osób, miesięcznie lub rocznie.</p></div>
+        <div><h4>Rodzinny (4 osoby)</h4><p>Cała rodzina z PRO, miesięcznie lub rocznie.</p></div>
       </div>
       <p class="fine">Ceny zależą od kraju; obowiązuje cena widoczna w App Store lub Google Play. Subskrypcja odnawia się automatycznie i możesz ją anulować w sklepie w każdej chwili.<br>Wyliczenia mają charakter orientacyjny; wiążący jest pasek wypłaty od pracodawcy.</p>
     </div>
@@ -121,38 +360,94 @@
 
   <section class="block" id="privacy">
     <div class="wrap">
-      <h2>Twoje dane, twoja decyzja</h2>
-      <div class="trust"><div><span>📱</span>Grafik, wypłata i urlopy są najpierw zapisywane na twoim telefonie</div><div><span>☁️</span>Synchronizacja z chmurą jest w PRO i działa dopiero, gdy ją włączysz</div><div><span>👋</span>Zacznij bez zakładania konta</div><div><span>🗑️</span>Usuń konto w aplikacji w dowolnej chwili</div></div>
+      <div class="head reveal">
+        <h2>Twoje dane, twoja decyzja</h2>
+      </div>
+      <div class="trust reveal">
+        <div><b>📱</b><strong>Najpierw na twoim telefonie</strong><span>Grafik, wypłata i urlopy są najpierw zapisywane na twoim telefonie.</span></div>
+        <div><b>☁️</b><strong>Do chmury tylko na twoje życzenie</strong><span>Synchronizacja z chmurą jest w PRO i działa dopiero, gdy ją włączysz.</span></div>
+        <div><b>👋</b><strong>Bez zakładania konta</strong><span>Pobierz, otwórz i od razu ułóż grafik.</span></div>
+        <div><b>🗑️</b><strong>Usuń konto w każdej chwili</strong><span>W aplikacji usuniesz na stałe konto i dane.</span></div>
+      </div>
     </div>
   </section>
 
-  <section class="block end" id="download">
+  <section class="block alt" id="faq">
+    <div class="wrap">
+      <div class="head reveal">
+        <h2>Częste pytania</h2>
+      </div>
+      <div class="faq reveal">
+        <details><summary>Czym jest Meowshift?</summary><p>Meowshift to aplikacja do grafiku pracy zmianowej na iPhone’a i Androida. Grafik, budzik, nadgodziny i wypłata w jednym miejscu: widzisz, w które dni pracujesz, o której kończysz i ile mniej więcej zarobisz w tym miesiącu.</p></details>
+        <details><summary>Czy okres próbny kosztuje?</summary><p>Nie. Po pobraniu przez 7 dni dostępne są wszystkie funkcje PRO, bez płatności i bez automatycznego obciążenia.</p></details>
+        <details><summary>Co dzieje się po 7 dniach?</summary><p>Potem do dalszego korzystania z aplikacji potrzebna jest subskrypcja PRO; nie ma wersji darmowej na zawsze. Dane zostają zapisane i po wykupieniu subskrypcji wszystko wraca.</p></details>
+        <details><summary>Czy aplikacja liczy według zasad mojej firmy?</summary><p>Tak. Przy konfiguracji wpisujesz, co obowiązuje w twojej firmie: dni urlopu, dni chorobowe, dzień wypłaty, godziny pracy dziennie i sposób płacenia za nadgodziny. Aplikacja liczy według tego, a wszystko możesz później zmienić.</p></details>
+        <details><summary>Etat i praca dorywcza: czy grafik i wypłatę da się prowadzić osobno?</summary><p>Tak. Każda praca ma własne zmiany, własny dzień wypłaty i własne ustawienia wynagrodzenia. Nadgodziny i nieobecności liczą się osobno, wypłata jest szacowana osobno, a potem sumowana. Gdy dwie prace nachodzą na siebie, aplikacja ostrzega wcześniej.</p></details>
+        <details><summary>Jak działa sprawdzanie paska wypłaty?</summary><p>Zrób zdjęcie paska wypłaty albo wybierz obraz lub plik. AI odczytuje pensję zasadniczą, nadgodziny i potrącenia i porównuje je pozycja po pozycji z tym, co aplikacja oszacowała na podstawie grafiku. Widzisz, ile brakuje i która pozycja się nie zgadza.</p></details>
+        <details><summary>Czym różni się od zwykłego budzika?</summary><p>Budzik zmianowy działa według grafiku: ustawia godzinę pobudki według zmiany na następny dzień, w dni wolne milczy, a w dni z nadgodzinami może zadzwonić wcześniej. Przed snem nie trzeba niczego przestawiać.</p></details>
+        <details><summary>Jak anulować subskrypcję?</summary><p>Subskrypcja działa przez App Store lub Google Play. Możesz ją anulować w każdej chwili w ustawieniach subskrypcji w telefonie.</p></details>
+      </div>
+      <div class="center"><a class="more" href="features.html">Wszystkie funkcje →</a></div>
+    </div>
+  </section>
+
+  <section class="end" id="download">
     <div class="wrap">
       <img class="icon" src="../assets/img/icon-192.png" alt="" width="96" height="96">
-      <h2>Meowshift: grafik zmian</h2>
-      <p class="sub">Grafik, nadgodziny, wypłata</p>
+      <h2>Od dziś grafikiem zajmuje się Miau</h2>
+      <p>Przez pierwsze 7 dni wszystkie funkcje za darmo, bez płatności i bez automatycznego obciążenia.</p>
       <div class="cta">
         <a class="store" href="https://apps.apple.com/app/id6817588985" rel="noopener" data-store="apple"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8s1.9.8 3.2.8c1.3 0 2.1-1.2 2.9-2.4.9-1.4 1.3-2.7 1.3-2.8-.1 0-2.4-.9-2.4-3.9zM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg><span><small>Pobierz w</small><b>App Store</b></span></a>
         <a class="store" href="https://play.google.com/store/apps/details?id=com.lumilab.meowwork&amp;hl=pl" rel="noopener" data-store="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34A853" d="M3.6 2.2 13.8 12 3.6 21.8c-.4-.2-.6-.6-.6-1.1V3.3c0-.5.2-.9.6-1.1z"/><path fill="#FBBC04" d="m17.2 8.6 3.4 2c.9.5.9 1.8 0 2.3l-3.4 2L13.8 12z"/><path fill="#4285F4" d="M3.6 2.2c.3-.2.8-.2 1.2 0l12.4 6.4-3.4 3.4z"/><path fill="#EA4335" d="m13.8 12 3.4 3.4-12.4 6.4c-.4.2-.9.2-1.2 0z"/></svg><span><small>Pobierz z</small><b>Google Play</b></span></a>
       </div>
     </div>
+    <img class="cat2" src="../assets/img/cat-peek.webp" alt="" width="360" height="251" loading="lazy">
     <img class="cat" src="../assets/img/cat-wave.webp" alt="" width="300" height="416" loading="lazy">
   </section>
+  </main>
 
   <footer>
     <div class="wrap">
-      <nav>
-        <a href="../privacy-pl.html">Polityka prywatności</a>
-        <a href="../terms-pl.html">Regulamin</a>
-        <a href="../support-pl.html">Kontakt z pomocą</a>
-      </nav>
-      <span>© 2026 <a href="https://pocketjoystudio.com/" rel="noopener">Pocket Joy Studio</a></span>
+      <div>
+        <div class="brandf"><img src="../assets/img/icon-192.png" alt="" width="34" height="34">Meowshift</div>
+        <p>Grafik · Budzik · Nadgodziny · Wypłata</p>
+      </div>
+      <div><h5>Aplikacja</h5><a href="features.html">Wszystkie funkcje</a><a href="#plans">Subskrypcja i ceny</a><a href="#faq">Częste pytania</a></div>
+      <div><h5>W aplikacji</h5><a href="features.html#schedule">Grafik</a><a href="features.html#pay">Wypłata</a><a href="features.html#assistant">Asystent Miau</a></div>
+      <div><h5>Pomoc</h5><a href="../support-pl.html">Kontakt z pomocą</a><a href="../privacy-pl.html">Polityka prywatności</a><a href="../terms-pl.html">Regulamin</a></div>
+      <div class="copy"><span>Najnowsza wersja 3.1.4 · aktualizacja 10.12.2026</span><span>© 2026 <a href="https://pocketjoystudio.com/" rel="noopener">Pocket Joy Studio</a></span></div>
     </div>
   </footer>
+
+  <div class="dock" id="dock">
+    <img src="../assets/img/icon-192.png" alt="" width="40" height="40">
+    <div><strong>Meowshift</strong><span>Przez pierwsze 7 dni wszystkie funkcje za darmo</span></div>
+    <a class="btn red" id="dockbtn" href="#download">Pobierz za darmo</a>
+  </div>
+
   <script>
-    document.querySelectorAll('[data-lang]').forEach(function (a) {
-      a.addEventListener('click', function () { try { localStorage.setItem('meowshift-lang', a.getAttribute('data-lang')); } catch (e) {} });
-    });
+    (function () {
+      document.querySelectorAll('[data-lang]').forEach(function (a) {
+        a.addEventListener('click', function () { try { localStorage.setItem('meowshift-lang', a.getAttribute('data-lang')); } catch (e) {} });
+      });
+      var top = document.getElementById('top'), dock = document.getElementById('dock'), hero = document.querySelector('.hero, .fhero'), end = document.getElementById('download');
+      var ua = navigator.userAgent || '', btn = document.getElementById('dockbtn');
+      var a = document.querySelector('[data-store="apple"]'), p = document.querySelector('[data-store="play"]');
+      if (/iPhone|iPad|iPod/.test(ua) && a) btn.href = a.href; else if (/Android/.test(ua) && p) btn.href = p.href;
+      function onScroll() {
+        var y = window.scrollY;
+        top.classList.toggle('scrolled', y > 8);
+        if (dock && hero && end) {
+          var past = y > hero.offsetHeight - 80, atEnd = end.getBoundingClientRect().top < window.innerHeight;
+          dock.classList.toggle('show', past && !atEnd);
+        }
+      }
+      window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+      if ('IntersectionObserver' in window) {
+        var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }); }, { rootMargin: '0px 0px -8% 0px' });
+        document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
+      } else { document.querySelectorAll('.reveal').forEach(function (el) { el.classList.add('in'); }); }
+    })();
   </script>
 </body>
 </html>

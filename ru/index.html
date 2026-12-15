@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Meowshift: график смен｜Смены, переработки, зарплата</title>
-  <meta name="description" content="Работа и так выматывает — график оставь Мяу! Meowshift сделан для тех, кто работает по сменам: медсёстры, сиделки, сотрудники заводов и магазинов, охрана, гостиницы и рестораны, а также подработка. Внеси смены — и сразу видно, в какие дни работать, во сколько заканчиваешь и сколько примерно получишь в этом месяце.">
+  <meta name="description" content="Приложение для графика смен: медсёстры, заводы, магазины, охрана. Смены, будильник по графику, переработки, примерная зарплата и проверка расчётного листка.">
   <meta name="theme-color" content="#8b4e2d">
   <link rel="canonical" href="https://meowshift.pocketjoystudio.com/ru/">
   <link rel="alternate" hreflang="zh-Hant" href="https://meowshift.pocketjoystudio.com/">
@@ -30,7 +30,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Meowshift: график смен">
   <meta property="og:title" content="Meowshift: график смен｜Смены, переработки, зарплата">
-  <meta property="og:description" content="Работа и так выматывает — график оставь Мяу! Meowshift сделан для тех, кто работает по сменам: медсёстры, сиделки, сотрудники заводов и магазинов, охрана, гостиницы и рестораны, а также подработка. Внеси смены — и сразу видно, в какие дни работать, во сколько заканчиваешь и сколько примерно получишь в этом месяце.">
+  <meta property="og:description" content="Приложение для графика смен: медсёстры, заводы, магазины, охрана. Смены, будильник по графику, переработки, примерная зарплата и проверка расчётного листка.">
   <meta property="og:image" content="https://meowshift.pocketjoystudio.com/assets/img/og-ru.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -38,121 +38,419 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="../assets/img/favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
-  <link rel="stylesheet" href="../assets/style.css">
+  <link rel="stylesheet" href="../assets/v2.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Meowshift: график смен",
+  "alternateName": "Meowshift",
+  "description": "Приложение для графика смен: медсёстры, заводы, магазины, охрана. Смены, будильник по графику, переработки, примерная зарплата и проверка расчётного листка.",
+  "url": "https://meowshift.pocketjoystudio.com/ru/",
+  "inLanguage": "ru",
+  "operatingSystem": "iOS, Android",
+  "applicationCategory": "BusinessApplication",
+  "image": "https://meowshift.pocketjoystudio.com/assets/img/icon-192.png",
+  "screenshot": "https://meowshift.pocketjoystudio.com/assets/shots/en/04-schedule.webp",
+  "downloadUrl": [
+    "https://apps.apple.com/app/id6817588985",
+    "https://play.google.com/store/apps/details?id=com.lumilab.meowwork&hl=ru"
+  ],
+  "sameAs": [
+    "https://apps.apple.com/app/id6817588985",
+    "https://play.google.com/store/apps/details?id=com.lumilab.meowwork&hl=ru"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "Pocket Joy Studio",
+    "url": "https://pocketjoystudio.com/"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Что такое Meowshift?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Meowshift — приложение для графика смен на iPhone и Android, для тех, кто работает по сменам. Смены, будильники, переработки и проверка расчётного листка в одном месте: видно, в какие дни работать, во сколько заканчиваешь и сколько примерно получишь в этом месяце."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Первые 7 дней платные?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Нет. 7 дней после установки открыты все функции PRO, без оплаты и без автоматического списания."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Что будет через 7 дней?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Чтобы пользоваться дальше, нужна подписка PRO; бесплатной версии для постоянного использования нет. Твои данные сохраняются, и после оформления подписки всё снова доступно."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Приложение учитывает правила моей работы?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ставки за переработку, ежегодный отпуск, больничные, день выплаты и рабочие часы ты задаёшь самостоятельно, как на твоей работе, а приложение считает по ним. Результаты приблизительные; окончательные цифры — в расчётном листке."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "У меня основная работа и подработка. Можно вести графики и зарплату отдельно?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Да. У каждой работы свои смены, день выплаты и настройки зарплаты. Смены, отметки и переработки ведутся отдельно, зарплата считается по каждой работе и потом складывается, а если часы накладываются, приложение предупредит."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Как работает проверка расчётного листка?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Сфотографируй листок или выбери снимок из галереи. AI считывает оклад, переработки и удержания, сверяет их построчно с тем, что приложение насчитало по твоему графику, и показывает, на сколько расходится и какая строка не сходится."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Чем будильник смен отличается от обычного?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Он идёт по графику: время подъёма ставится по завтрашней смене, в полный выходной будильник молчит, а в дни переработки может зазвонить раньше. Не нужно каждый вечер переставлять будильник."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Как отменить подписку?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Подписками управляют App Store и Google Play, отменить можно в любой момент в настройках подписок на телефоне."
+      }
+    }
+  ]
+}
+  </script>
+  <style>
+    /* Per-language additions: fonts and line wrapping (v2.css defaults to Traditional Chinese fonts) */
+    :root { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+    .hero h1 em { white-space: normal; }
+    .plan .price.t { font-size: 24px; letter-spacing: 0; margin: 14px 0 6px; }
+  </style>
 </head>
 <body>
-  <header class="top">
+  <header class="top" id="top">
     <div class="wrap">
-      <a class="brand" href="../ru/"><img src="../assets/img/icon-192.png" alt="" width="38" height="38"><span>Meowshift</span></a>
+      <a class="brand" href="./"><img src="../assets/img/icon-192.png" alt="" width="38" height="38"><span>Meowshift</span></a>
+      <nav class="nav" aria-label="Главное меню">
+        <a href="features.html">Функции</a>
+        <a href="#plans">Тарифы</a>
+        <a href="#faq">Вопросы</a>
+      </nav>
       <details class="langs">
         <summary aria-label="Language"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 12h18M12 2.8c2.6 2.6 3.8 5.7 3.8 9.2s-1.2 6.6-3.8 9.2c-2.6-2.6-3.8-5.7-3.8-9.2S9.4 5.4 12 2.8z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>Русский</summary>
         <nav class="menu" aria-label="Language"><a href="../" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh">繁體中文</a><a href="../zh-Hans/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-Hans">简体中文</a><a href="../en/" hreflang="en" lang="en" data-lang="en">English</a><a href="../ja/" hreflang="ja" lang="ja" data-lang="ja">日本語</a><a href="../ko/" hreflang="ko" lang="ko" data-lang="ko">한국어</a><a href="../hi/" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a><a href="../vi/" hreflang="vi" lang="vi" data-lang="vi">Tiếng Việt</a><a href="../da/" hreflang="da" lang="da" data-lang="da">Dansk</a><a href="../ru/" hreflang="ru" lang="ru" data-lang="ru" aria-current="page">Русский</a><a href="../id/" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a><a href="../tr/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a><a href="../de/" hreflang="de" lang="de" data-lang="de">Deutsch</a><a href="../fr/" hreflang="fr" lang="fr" data-lang="fr">Français</a><a href="../pl/" hreflang="pl" lang="pl" data-lang="pl">Polski</a><a href="../th/" hreflang="th" lang="th" data-lang="th">ไทย</a><a href="../it/" hreflang="it" lang="it" data-lang="it">Italiano</a><a href="../nl/" hreflang="nl" lang="nl" data-lang="nl">Nederlands</a><a href="../pt/" hreflang="pt-BR" lang="pt-BR" data-lang="pt">Português</a><a href="../es/" hreflang="es" lang="es" data-lang="es">Español</a></nav>
       </details>
+      <a class="btn red" href="#download">7 дней бесплатно</a>
     </div>
   </header>
 
+  <main>
   <section class="hero">
     <div class="wrap">
       <div>
-        <span class="eyebrow">Meowshift: график смен</span>
-        <h1>Работа и так выматывает — график оставь Мяу!</h1>
-        <ul class="chips"><li>Смены</li><li>Переработки</li><li>Зарплата</li></ul>
+        <span class="pill"><i>🐾</i>Помощник для тех, кто работает по сменам</span>
+        <h1>Работа и так выматывает —<br><em>график оставь Мяу</em>!</h1>
+        <p class="lede">Смены, будильники, переработки и проверка расчётного листка в одном месте. Внеси смены — и сразу видно, в какие дни работать, во сколько заканчиваешь и сколько примерно получишь в этом месяце.</p>
         <div class="cta">
-        <a class="store" href="https://apps.apple.com/app/id6817588985" rel="noopener" data-store="apple"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8s1.9.8 3.2.8c1.3 0 2.1-1.2 2.9-2.4.9-1.4 1.3-2.7 1.3-2.8-.1 0-2.4-.9-2.4-3.9zM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg><span><small>Загрузите в</small><b>App Store</b></span></a>
+          <a class="store" href="https://apps.apple.com/app/id6817588985" rel="noopener" data-store="apple"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8s1.9.8 3.2.8c1.3 0 2.1-1.2 2.9-2.4.9-1.4 1.3-2.7 1.3-2.8-.1 0-2.4-.9-2.4-3.9zM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg><span><small>Загрузите в</small><b>App Store</b></span></a>
         <a class="store" href="https://play.google.com/store/apps/details?id=com.lumilab.meowwork&amp;hl=ru" rel="noopener" data-store="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34A853" d="M3.6 2.2 13.8 12 3.6 21.8c-.4-.2-.6-.6-.6-1.1V3.3c0-.5.2-.9.6-1.1z"/><path fill="#FBBC04" d="m17.2 8.6 3.4 2c.9.5.9 1.8 0 2.3l-3.4 2L13.8 12z"/><path fill="#4285F4" d="M3.6 2.2c.3-.2.8-.2 1.2 0l12.4 6.4-3.4 3.4z"/><path fill="#EA4335" d="m13.8 12 3.4 3.4-12.4 6.4c-.4.2-.9.2-1.2 0z"/></svg><span><small>Доступно в</small><b>Google Play</b></span></a>
+        </div>
+        <ul class="note">
+          <li><svg class="ico" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Весь PRO бесплатно первые 7 дней</li>
+          <li><svg class="ico" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Без оплаты и без автоматического списания</li>
+          <li><svg class="ico" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>iPhone · Android</li>
+        </ul>
+        <p class="jump"><a href="#all">Посмотреть, что умеет приложение ↓</a></p>
       </div>
-        <p class="gift">🎁 Весь PRO первые 7 дней</p>
-      </div>
-      <div class="stage">
-        <img class="poster" src="../assets/shots/en/01-wall.webp" alt="" width="540" height="1173">
+      <div class="stage" aria-hidden="true">
+        <div class="disc"></div>
+        <div class="phone"><img src="../assets/shots/en/01-wall.webp" alt="Meowshift" width="540" height="1173"></div>
         <img class="cat" src="../assets/img/cat-tie.webp" alt="" width="420" height="505">
+        <div class="sticker s1"><b>⏰</b>Будильник по графику смен</div>
+        <div class="sticker s2"><b>💰</b>Переработки считаются сами</div>
+        <div class="sticker s3"><b>🧾</b>Расчётный листок построчно</div>
       </div>
     </div>
   </section>
 
-  <section class="block" id="about">
+  <div class="who">
     <div class="wrap">
-      <h2>Что такое Meowshift?</h2>
-      <div class="what"><img src="../assets/img/cat-peek.webp" alt="" width="360" height="251" loading="lazy"><p>Meowshift сделан для тех, кто работает по сменам: медсёстры, сиделки, сотрудники заводов и магазинов, охрана, гостиницы и рестораны, а также подработка. Внеси смены — и сразу видно, в какие дни работать, во сколько заканчиваешь и сколько примерно получишь в этом месяце.</p></div>
+      <span>Для тех, кто работает по сменам</span>
+      <ul><li>Медсёстры</li><li>Сиделки</li><li>Заводы</li><li>Охрана</li><li>Рестораны</li><li>Магазины</li><li>Подработка</li></ul>
     </div>
-  </section>
+  </div>
 
-  <section class="block alt" id="features">
+  <section class="block night" id="all">
     <div class="wrap">
-      <h2>Что умеет приложение</h2>
-      <div class="grid">
-        <div class="card"><img src="../assets/img/feat-schedule.jpg" alt="" width="640" height="400" loading="lazy"><div class="body"><h3>ГРАФИК СМЕН</h3><ul><li>Утренние, вечерние, ночные смены и выходные в одном календаре; готовые 2 через 2, 2-2-3 и пятидневка или свой цикл, как у тебя на работе</li><li><b>Разное время каждый день</b>: меняй часы любого отдельного дня; отгулы на полдня и почасовые тоже</li><li>Выбери несколько дней и заполни их разом (с отменой)</li></ul></div></div>
-        <div class="card"><img src="../assets/img/feat-pay.jpg" alt="" width="640" height="400" loading="lazy"><div class="body"><h3>ЗАРПЛАТА</h3><ul><li>Оклад, почасовая оплата и подработка; часы считаются по графику</li><li>Несколько работ, у каждой своя зарплата и свой день выплаты, всё в одном календаре выплат</li><li>Переработки по ставкам твоей работы</li></ul></div></div>
-        <div class="card"><img src="../assets/img/feat-leave.jpg" alt="" width="640" height="400" loading="lazy"><div class="body"><h3>ОТПУСК И ОТГУЛЫ</h3><ul><li>Ежегодный отпуск, больничный и личные отгулы, как у тебя на работе; остатки обновляются сами, а до окончания срока отпуска придёт напоминание</li></ul></div></div>
-        <div class="card"><img src="../assets/img/feat-day.jpg" alt="" width="640" height="400" loading="lazy"><div class="body"><h3>КАЖДЫЙ ДЕНЬ</h3><ul><li>Будильники для утренних, вечерних и ночных смен, в выходные молчат</li><li><b>Свой Мяу-помощник</b>: дай ему имя и одной фразой, голосом или текстом, вноси смены, отгулы, переработки или меняй время; он ещё и поболтает с тобой о работе и настроении</li><li><b>Учёт обменов сменами</b>: в какой день поменялись и кто кому должен смену</li></ul></div></div>
+      <div class="head reveal">
+        <h2>Чем приложение поможет?</h2>
+        <p>Нажми на тему, чтобы увидеть экраны и подробности.</p>
       </div>
+      <div class="hub reveal">
+        <a href="features.html#schedule"><b>📅</b><strong>График смен</strong><span>Свои смены, заполнение разом, предупреждение о накладках</span></a>
+        <a href="features.html#attendance"><b>🗓️</b><strong>Переработки и отгулы</strong><span>Учёт переработок и отгулов, остатки считаются сами</span></a>
+        <a href="features.html#pay"><b>💰</b><strong>Зарплата</strong><span>Расчёт зарплаты, проверка листка, отчёты</span></a>
+        <a href="features.html#assistant"><b>💬</b><strong>Мяу-помощник</strong><span>Переработка, отгул или обмен сменой одной фразой</span></a>
+        <a href="features.html#alarm"><b>⏰</b><strong>Будильники и виджеты</strong><span>Звонит по графику, смена дня на главном экране</span></a>
+        <a href="features.html#more"><b>☁️</b><strong>Синхронизация и копии</strong><span>Новый телефон — продолжаешь с того же места</span></a>
+        <a href="features.html#schedule"><b>💼</b><strong>Несколько работ</strong><span>У каждой своя зарплата и свой день выплаты</span></a>
+        <a href="features.html#pay"><b>🧾</b><strong>Проверка листка</strong><span>Сфотографируй расчётный листок и сверь построчно</span></a>
+      </div>
+      <div class="center"><a class="btn red big" href="features.html">Все функции →</a></div>
     </div>
   </section>
 
-  <section class="block" id="screens">
+  <section class="block" id="features">
     <div class="wrap">
-      <h2>Как это выглядит</h2>
-      <div class="shots">
-        <img src="../assets/shots/en/01-wall.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/en/02-chat.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/en/03-reconcile.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/en/04-schedule.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/en/05-jobs.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/en/06-realwage.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/en/07-swaps.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/en/08-moodbadge.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/en/09-wakeup.webp" alt="" width="540" height="1173" loading="lazy">
-        <img src="../assets/shots/en/10-proopen.webp" alt="" width="540" height="1173" loading="lazy">
+      <div class="head reveal">
+        <h2>Всё, что нужно для работы, — в одном месте</h2>
+        <p>Больше не надо искать график в рабочем чате или считать переработки на калькуляторе.</p>
+      </div>
+
+      <article class="feat reveal">
+        <div class="shot"><img src="../assets/shots/en/04-schedule.webp" alt="Экран графика: утренние, вечерние и ночные смены в календаре на месяц" width="540" height="1173" loading="lazy"></div>
+        <div>
+          <span class="tag"><b>📅</b>График смен</span>
+          <h3>Каждый день разное время?<br><span>Всё равно легко спланировать</span></h3>
+          <ul class="checks">
+            <li>Готовые 2 через 2, 2-2-3 и пятидневка или свой цикл, как у тебя на работе</li>
+            <li>Проведи пальцем по нескольким дням, чтобы поставить одну смену разом, с отменой</li>
+            <li>Меняй часы любого отдельного дня; отгулы на полдня и почасовые тоже</li>
+          </ul>
+          <a class="more" href="features.html#schedule">Все функции графика →</a>
+        </div>
+      </article>
+      <article class="feat flip c2 reveal">
+        <div class="shot"><img src="../assets/shots/en/02-chat.webp" alt="Экран Мяу-помощника: смена поменялась одной фразой" width="540" height="1173" loading="lazy"></div>
+        <div>
+          <span class="tag"><b>💬</b>Мяу-помощник</span>
+          <h3>Скажи одну фразу —<br><span>и смена уже в графике</span></h3>
+          <ul class="checks">
+            <li>Текстом или голосом вноси переработки, отгулы, обмены сменами и планы</li>
+            <li>Можно спросить «Когда зарплата?» или «Сколько переработок в этом месяце?»</li>
+            <li>Каждое изменение сначала показывается тебе и сохраняется только после твоего «да»</li>
+          </ul>
+          <a class="more" href="features.html#assistant">Что умеет Мяу-помощник →</a>
+        </div>
+      </article>
+      <article class="feat c3 reveal">
+        <div class="shot"><img src="../assets/shots/en/03-reconcile.webp" alt="Экран проверки листка: недоплаченные переработки" width="540" height="1173" loading="lazy"></div>
+        <div>
+          <span class="tag"><b>🧾</b>Проверка листка</span>
+          <h3>Недоплатили за переработки?<br><span>Мяу найдёт</span></h3>
+          <ul class="checks">
+            <li>Сфотографируй расчётный листок и сверь оклад, переработки и удержания построчно</li>
+            <li>Видно, на сколько расходится и какая строка не сходится</li>
+            <li>Переработки по ставкам твоей работы</li>
+          </ul>
+          <a class="more" href="features.html#pay">Все функции зарплаты →</a>
+        </div>
+      </article>
+      <article class="feat flip c4 reveal">
+        <div class="shot"><img src="../assets/shots/en/05-jobs.webp" alt="Экран нескольких работ: зарплата и дни выплат двух работ" width="540" height="1173" loading="lazy"></div>
+        <div>
+          <span class="tag"><b>💼</b>Несколько работ</span>
+          <h3>Две работы?<br><span>Зарплата считается отдельно</span></h3>
+          <ul class="checks">
+            <li>Основная работа и подработка, у каждой свой график, день выплаты и настройки зарплаты</li>
+            <li>Предупредит, если часы двух работ накладываются</li>
+            <li>Один календарь выплат показывает, в какие дни приходят деньги</li>
+          </ul>
+          <a class="more" href="features.html#schedule">Как работают несколько работ →</a>
+        </div>
+      </article>
+      <article class="feat c2 reveal">
+        <div class="shot"><img src="../assets/shots/en/09-wakeup.webp" alt="Экран будильника смен: своё время подъёма для каждой смены" width="540" height="1173" loading="lazy"></div>
+        <div>
+          <span class="tag"><b>⏰</b>Будильник смен</span>
+          <h3>Перед работой<br><span>Мяу тебя разбудит</span></h3>
+          <ul class="checks">
+            <li>Завтра утренняя — зазвонит раньше, ночная — позже, и не надо перед сном переставлять будильник</li>
+            <li>В полный выходной молчит, в дни переработки может зазвонить раньше</li>
+            <li>Смена на сегодня видна и в виджетах, и на Apple Watch</li>
+          </ul>
+          <a class="more" href="features.html#alarm">Будильники и виджеты →</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="block alt" id="extras">
+    <div class="wrap">
+      <div class="head reveal">
+        <h2>Небольшие, но удобные функции</h2>
+      </div>
+      <div class="minis">
+        <a class="mini reveal" href="features.html#attendance"><div class="pic"><img src="../assets/shots/en/07-swaps.webp" alt="Учёт обменов сменами" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>Учёт обменов сменами</h4><p>В какой день поменялись и кто кому должен смену — всё в одной книжке.</p></div></a>
+        <a class="mini reveal" href="features.html#pay"><div class="pic"><img src="../assets/shots/en/06-realwage.webp" alt="Проверка подмены" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>Проверка подмены</h4><p>Прежде чем согласиться подменить коллегу, посмотри, сколько выйдет, с учётом времени на дорогу.</p></div></a>
+        <a class="mini reveal" href="features.html#more"><div class="pic"><img src="../assets/shots/en/08-moodbadge.webp" alt="Карточки настроения и награды" width="540" height="1173" loading="lazy"></div><div class="txt"><h4>Карточки настроения и награды</h4><p>В дни переработки появляется карточка «Сегодня была переработка — ты молодец», ею можно поделиться с друзьями.</p></div></a>
       </div>
     </div>
   </section>
 
   <section class="block alt" id="plans">
     <div class="wrap">
-      <h2>7 дней бесплатно, а дальше — подписка, если понравится</h2>
-      <p class="giftbox">🎁 Все 7 дней открыты все функции PRO, без оплаты. Потом, чтобы продолжить, нужна подписка PRO; твои данные сохраняются.</p>
-      <div class="plans">
-        <div class="plan"><h3>Первые 7 дней бесплатно</h3><ul><li>Все функции PRO на 7 дней</li><li>Без оплаты и без автоматического списания</li><li>Потом, чтобы продолжить, нужна подписка PRO; твои данные сохраняются</li></ul></div>
-        <div class="plan pro"><img class="jump" src="../assets/img/cat-jump.webp" alt="" width="260" height="370" loading="lazy"><h3>MEOWSHIFT PRO (ПОДПИСКА)</h3><ul><li>Мяу-помощник</li><li>Вторая работа и больше; график на любой месяц</li><li>Подробности переработок, удержания, сумма на руки и заработок за день</li><li>Чтение расчётного листка по фото или файлу и построчная проверка, чтобы найти недоплату и лишние удержания; проверка прошлых зарплат и сравнение по месяцам</li><li>Сверка покажет, где вам могли недоплатить; несошедшиеся строки можно добавить самому — они останутся в истории и выгрузке</li><li>Остатки отпусков и напоминания о сроках</li><li>Виджеты, Apple Watch, живой отсчёт в Dynamic Island и на экране блокировки<span class="os">iOS</span></li><li>Награды, «Цель накоплений», «Итоги года с Мяу»</li><li>График зарплаты за год, магия длинных выходных, проверка подмены</li><li>Отправка графика картинкой или в PDF; отчёты о зарплате в PDF и Excel</li><li>Облачная синхронизация и автоматическое резервное копирование</li></ul></div>
+      <div class="head reveal">
+        <h2>7 дней бесплатно, а дальше — подписка, если понравится</h2>
+        <p>Все 7 дней открыты все функции PRO, без оплаты.</p>
       </div>
-      <p class="fine">Цены зависят от региона; актуальная цена указана в App Store или Google Play. Подписка продлевается автоматически, отменить её можно в магазине в любой момент.<br>Расчёты носят справочный характер; окончательные цифры — в расчётном листке от работодателя.</p>
+      <div class="plans">
+        <div class="plan reveal">
+          <h3>Первые 7 дней бесплатно</h3>
+          <div class="price">Бесплатно</div>
+          <p class="sub">Начинается сразу после установки</p>
+          <ul class="checks">
+            <li>Все функции PRO на 7 дней</li>
+            <li>Без оплаты и без автоматического списания</li>
+            <li>Потом, чтобы продолжить, нужна подписка PRO; твои данные сохраняются</li>
+          </ul>
+          <a class="btn ghost" href="#download">Скачать бесплатно</a>
+        </div>
+        <div class="plan reveal">
+          <h3>PRO на месяц</h3>
+          <div class="price t">Оплата помесячно</div>
+          <p class="sub">Отменить можно в магазине в любой момент</p>
+          <ul class="checks">
+            <li>Мяу-помощник, проверка листка по фото</li>
+            <li>Несколько работ, график на любой месяц</li>
+            <li>Остатки отпусков, виджеты, Apple Watch</li>
+            <li>Облачная синхронизация и автоматическое резервное копирование</li>
+          </ul>
+          <a class="btn ghost" href="#download">Начать бесплатно</a>
+        </div>
+        <div class="plan best reveal">
+          <span class="flag">Дешевле в месяц</span>
+          <img class="cat" src="../assets/img/cat-jump.webp" alt="" width="260" height="370" loading="lazy">
+          <h3>PRO на год</h3>
+          <div class="price t">Оплата раз в год</div>
+          <p class="sub">Те же функции, что в месячной, но в пересчёте на месяц дешевле</p>
+          <ul class="checks">
+            <li>Мяу-помощник, проверка листка по фото</li>
+            <li>Несколько работ, график на любой месяц</li>
+            <li>Остатки отпусков, виджеты, Apple Watch</li>
+            <li>Облачная синхронизация и автоматическое резервное копирование</li>
+          </ul>
+          <a class="btn red" href="#download">Начать бесплатно</a>
+        </div>
+      </div>
+      <div class="seats reveal">
+        <img src="../assets/img/cat-hug.webp" alt="" width="220" height="396" loading="lazy">
+        <div><h4>Тариф на двоих</h4><p>PRO для двух человек.</p></div>
+        <div><h4>Семейный тариф (4 человека)</h4><p>PRO для всей семьи.</p></div>
+      </div>
+      <p class="fine">Цены зависят от региона; актуальная цена указана в App Store или Google Play. Подписка продлевается автоматически, отменить её можно в магазине в любой момент.<br>Приложение помогает вести учёт зарплаты и отпусков; расчёты носят справочный характер. Окончательные цифры — в расчётном листке и договоре с работодателем.</p>
     </div>
   </section>
 
   <section class="block" id="privacy">
     <div class="wrap">
-      <h2>Ваши данные под вашим контролем</h2>
-      <div class="trust"><div><span>📱</span>Смены, зарплата и отпуска сначала хранятся на вашем телефоне</div><div><span>☁️</span>Синхронизация с облаком — в PRO и только после того, как вы её включите</div><div><span>👋</span>Можно начать без аккаунта</div><div><span>🗑️</span>Аккаунт можно удалить в приложении в любой момент</div></div>
+      <div class="head reveal">
+        <h2>Твои данные — под твоим контролем</h2>
+      </div>
+      <div class="trust reveal">
+        <div><b>📱</b><strong>Сначала на телефоне</strong><span>Смены, зарплата и отпуска остаются у тебя.</span></div>
+        <div><b>☁️</b><strong>В облако — только если включишь</strong><span>Синхронизация с облаком — функция PRO, и включается она только по твоему решению.</span></div>
+        <div><b>👋</b><strong>Без аккаунта</strong><span>Скачай, открой и сразу вноси смены.</span></div>
+        <div><b>🗑️</b><strong>Удалить аккаунт в любой момент</strong><span>Аккаунт и данные удаляются навсегда прямо в приложении.</span></div>
+      </div>
     </div>
   </section>
 
-  <section class="block end" id="download">
+  <section class="block alt" id="faq">
+    <div class="wrap">
+      <div class="head reveal">
+        <h2>Частые вопросы</h2>
+      </div>
+      <div class="faq reveal">
+        <details><summary>Что такое Meowshift?</summary><p>Meowshift — приложение для графика смен на iPhone и Android, для тех, кто работает по сменам. Смены, будильники, переработки и проверка расчётного листка в одном месте: видно, в какие дни работать, во сколько заканчиваешь и сколько примерно получишь в этом месяце.</p></details>
+        <details><summary>Первые 7 дней платные?</summary><p>Нет. 7 дней после установки открыты все функции PRO, без оплаты и без автоматического списания.</p></details>
+        <details><summary>Что будет через 7 дней?</summary><p>Чтобы пользоваться дальше, нужна подписка PRO; бесплатной версии для постоянного использования нет. Твои данные сохраняются, и после оформления подписки всё снова доступно.</p></details>
+        <details><summary>Приложение учитывает правила моей работы?</summary><p>Ставки за переработку, ежегодный отпуск, больничные, день выплаты и рабочие часы ты задаёшь самостоятельно, как на твоей работе, а приложение считает по ним. Результаты приблизительные; окончательные цифры — в расчётном листке.</p></details>
+        <details><summary>У меня основная работа и подработка. Можно вести графики и зарплату отдельно?</summary><p>Да. У каждой работы свои смены, день выплаты и настройки зарплаты. Смены, отметки и переработки ведутся отдельно, зарплата считается по каждой работе и потом складывается, а если часы накладываются, приложение предупредит.</p></details>
+        <details><summary>Как работает проверка расчётного листка?</summary><p>Сфотографируй листок или выбери снимок из галереи. AI считывает оклад, переработки и удержания, сверяет их построчно с тем, что приложение насчитало по твоему графику, и показывает, на сколько расходится и какая строка не сходится.</p></details>
+        <details><summary>Чем будильник смен отличается от обычного?</summary><p>Он идёт по графику: время подъёма ставится по завтрашней смене, в полный выходной будильник молчит, а в дни переработки может зазвонить раньше. Не нужно каждый вечер переставлять будильник.</p></details>
+        <details><summary>Как отменить подписку?</summary><p>Подписками управляют App Store и Google Play, отменить можно в любой момент в настройках подписок на телефоне.</p></details>
+      </div>
+      <div class="center"><a class="more" href="features.html">Все функции →</a></div>
+    </div>
+  </section>
+
+  <section class="end" id="download">
     <div class="wrap">
       <img class="icon" src="../assets/img/icon-192.png" alt="" width="96" height="96">
-      <h2>Meowshift: график смен</h2>
-      <p class="sub">Смены, переработки, зарплата</p>
+      <h2>С сегодняшнего дня график — забота Мяу</h2>
+      <p>Весь PRO бесплатно первые 7 дней, без оплаты и без автоматического списания.</p>
       <div class="cta">
         <a class="store" href="https://apps.apple.com/app/id6817588985" rel="noopener" data-store="apple"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8s1.9.8 3.2.8c1.3 0 2.1-1.2 2.9-2.4.9-1.4 1.3-2.7 1.3-2.8-.1 0-2.4-.9-2.4-3.9zM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg><span><small>Загрузите в</small><b>App Store</b></span></a>
         <a class="store" href="https://play.google.com/store/apps/details?id=com.lumilab.meowwork&amp;hl=ru" rel="noopener" data-store="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34A853" d="M3.6 2.2 13.8 12 3.6 21.8c-.4-.2-.6-.6-.6-1.1V3.3c0-.5.2-.9.6-1.1z"/><path fill="#FBBC04" d="m17.2 8.6 3.4 2c.9.5.9 1.8 0 2.3l-3.4 2L13.8 12z"/><path fill="#4285F4" d="M3.6 2.2c.3-.2.8-.2 1.2 0l12.4 6.4-3.4 3.4z"/><path fill="#EA4335" d="m13.8 12 3.4 3.4-12.4 6.4c-.4.2-.9.2-1.2 0z"/></svg><span><small>Доступно в</small><b>Google Play</b></span></a>
       </div>
     </div>
+    <img class="cat2" src="../assets/img/cat-peek.webp" alt="" width="360" height="251" loading="lazy">
     <img class="cat" src="../assets/img/cat-wave.webp" alt="" width="300" height="416" loading="lazy">
   </section>
+  </main>
 
   <footer>
     <div class="wrap">
-      <nav>
-        <a href="../privacy-ru.html">Политика конфиденциальности</a>
-        <a href="../terms-ru.html">Условия использования</a>
-        <a href="../support-ru.html">Связаться с поддержкой</a>
-      </nav>
-      <span>© 2026 <a href="https://pocketjoystudio.com/" rel="noopener">Pocket Joy Studio</a></span>
+      <div>
+        <div class="brandf"><img src="../assets/img/icon-192.png" alt="" width="34" height="34">Meowshift</div>
+        <p>График смен · будильник · переработки · расчёт зарплаты</p>
+      </div>
+      <div><h5>Приложение</h5><a href="features.html">Все функции</a><a href="#plans">Тарифы и цены</a><a href="#faq">Частые вопросы</a></div>
+      <div><h5>Поддержка</h5><a href="../support-ru.html">Написать в поддержку</a><a href="../privacy-ru.html">Политика конфиденциальности</a><a href="../terms-ru.html">Условия использования</a></div>
+      <div><h5>Ещё</h5><a href="#privacy">Твои данные</a><a href="https://pocketjoystudio.com/" rel="noopener">Pocket Joy Studio</a></div>
+      <div class="copy"><span>Последняя версия v3.1.4 · обновлено 2026-12-10</span><span>© 2026 <a href="https://pocketjoystudio.com/" rel="noopener">Pocket Joy Studio</a></span></div>
     </div>
   </footer>
+
+  <div class="dock" id="dock">
+    <img src="../assets/img/icon-192.png" alt="" width="40" height="40">
+    <div><strong>Meowshift</strong><span>Весь PRO 7 дней бесплатно</span></div>
+    <a class="btn red" id="dockbtn" href="#download">Скачать бесплатно</a>
+  </div>
+
   <script>
-    document.querySelectorAll('[data-lang]').forEach(function (a) {
-      a.addEventListener('click', function () { try { localStorage.setItem('meowshift-lang', a.getAttribute('data-lang')); } catch (e) {} });
-    });
+    (function () {
+      document.querySelectorAll('[data-lang]').forEach(function (a) {
+        a.addEventListener('click', function () { try { localStorage.setItem('meowshift-lang', a.getAttribute('data-lang')); } catch (e) {} });
+      });
+      var top = document.getElementById('top'), dock = document.getElementById('dock'), hero = document.querySelector('.hero, .fhero'), end = document.getElementById('download');
+      var ua = navigator.userAgent || '', btn = document.getElementById('dockbtn');
+      var a = document.querySelector('[data-store="apple"]'), p = document.querySelector('[data-store="play"]');
+      if (/iPhone|iPad|iPod/.test(ua) && a) btn.href = a.href; else if (/Android/.test(ua) && p) btn.href = p.href;
+      function onScroll() {
+        var y = window.scrollY;
+        top.classList.toggle('scrolled', y > 8);
+        if (dock && hero && end) {
+          var past = y > hero.offsetHeight - 80, atEnd = end.getBoundingClientRect().top < window.innerHeight;
+          dock.classList.toggle('show', past && !atEnd);
+        }
+      }
+      window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+      if ('IntersectionObserver' in window) {
+        var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }); }, { rootMargin: '0px 0px -8% 0px' });
+        document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
+      } else { document.querySelectorAll('.reveal').forEach(function (el) { el.classList.add('in'); }); }
+    })();
   </script>
 </body>
 </html>
