@@ -23,6 +23,18 @@
 - After that, a PRO subscription (monthly or yearly) is needed to keep using the app; there is no long-term free version.
 - Taiwan prices: NT$99 per month, NT$790 per year. Other regions: the price shown in the App Store or Google Play.
 
+## 中文重點（台灣）
+- 《喵的，又要上班了》是給輪班族的排班表 App：班表、輪班鬧鐘、加班費與薪資計算、特休計算、薪資單拍照對帳都在一起。
+- 常見問法：排班 App、輪班 App、班表 App、護理師班表、四班三輪、做二休二、加班費怎麼算、特休怎麼算、薪資計算 App。
+- 台灣價格：前 7 天全部功能免費；之後訂閱 PRO，NT$99／月或 NT$790／年。
+
+## Guides (Traditional Chinese)
+- [護理師班表怎麼排？白班、小夜、大夜與換班間隔](https://meowshift.pocketjoystudio.com/nurse-shift-schedule.html): nurse shift patterns and the 11-hour rest rule, with sources from Taiwan's Ministry of Health and Welfare.
+- [輪班排班常見問題](https://meowshift.pocketjoystudio.com/shift-schedule-faq.html): rotation types, rest days, shift-change gaps, attendance records.
+- [加班費怎麼算](https://meowshift.pocketjoystudio.com/overtime-pay.html): overtime pay on weekdays, rest days and national holidays in Taiwan.
+- [特休怎麼算](https://meowshift.pocketjoystudio.com/annual-leave.html): annual leave days by seniority in Taiwan.
+- [功能總覽](https://meowshift.pocketjoystudio.com/features.html): every feature, in Traditional Chinese.
+
 ## Links
 - Website (Traditional Chinese): https://meowshift.pocketjoystudio.com/
 - Website (English): https://meowshift.pocketjoystudio.com/en/
